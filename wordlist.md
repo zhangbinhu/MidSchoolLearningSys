@@ -98,160 +98,161 @@
 | 七年级上 | Unit 2 | bye | /bai/ | interj. | (=goodbye)再见 | b-y-e (y=/aɪ/) | 👋 挥手告别=bye |
 | 七年级上 | Unit 2 | son | /sʌn/ | n. | 儿子 | s-o-n (o=/ʌ/) | 👦 小男孩=son |
 | 七年级上 | Unit 2 | cousin | /'kʌzn/ | n. | 堂兄(弟、姐、妹);表兄 | cous-in (ou=/ʌ/) | 👨‍👩‍👧‍👦 亲戚家同龄人=cousin |
-| 七年级上 | Unit 2 | grandpa | /'grænpa:/ | n. | (外)祖父;爷爷;外公mom /mɔm/, /ma:m/ n. (=mum)妈妈 |  |  |
-| 七年级上 | Unit 2 | aunt | /a:nt/ | n. | 姑母;姨母;伯母;婶母;舅母 |  |  |
-| 七年级上 | Unit 2 | grandma | /'grænma:/ | n. | (外)祖母;奶奶;外婆; |  |  |
-| 七年级上 | Unit 2 | dad | /dæd/ | n. | 爸爸 |  |  |
-| 七年级上 | Unit 2 | uncle | /'ʌŋkl/ | n. | 舅父;叔父;伯父;姑父;舅父 |  |  |
-| 七年级上 | Unit 2 | daughter | /'dɔ:tə/ | n. | 女儿 |  |  |
-| 七年级上 | Unit 2 | here | /hiə/ | adv. | (用以介绍人或物)这就是;在这里 |  |  |
-| 七年级上 | Unit 2 | photo | /'fəutəu/ | n. | 照片 |  |  |
-| 七年级上 | Unit 2 | of | /ɔv, əv/ | prep. | 属于(人或物);关于(人或物) |  |  |
-| 七年级上 | Unit 2 | next | /nekst/ | adj. | &n. 下一个(的);接下来(的) |  |  |
-| 七年级上 | Unit 2 | picture | /'piktʃə/ | n. | 照片;图画 |  |  |
-| 七年级上 | Unit 2 | girl | /gə:l/ | n. | 女孩 |  |  |
-| 七年级上 | Unit 2 | dog | /dɔg/ | n. | 狗 |  |  |
-| 七年级上 | Unit 3 | pencil | /'pensl/ | n. | 铅笔 |  |  |
-| 七年级上 | Unit 3 | book | /buk/ | n. | 书 |  |  |
-| 七年级上 | Unit 3 | eraser | /i'reizə/ | n. | 橡皮 |  |  |
-| 七年级上 | Unit 3 | box | /bɒks/ | n. | 箱;盒 |  |  |
-| 七年级上 | Unit 3 | schoolbag | /'sku:lbæg/ | n. | 书包 |  |  |
-| 七年级上 | Unit 3 | dictionary | /'dikʃənəri/ | n. | 词典;字典 |  |  |
-| 七年级上 | Unit 3 | his | /hiz/ | pron. | 他的 |  |  |
-| 七年级上 | Unit 3 | mine | /main/ | pron. | 我的 |  |  |
-| 七年级上 | Unit 3 | hers | /hə:z/ | pron. | 她的 |  |  |
-| 七年级上 | Unit 3 | excuse | /ik'skju:z/ | v. | 原谅;宽恕 |  |  |
-| 七年级上 | Unit 3 | me | /mi:/ | pron. | (I的宾格)我 |  |  |
-| 七年级上 | Unit 3 | thank | /θæŋk/ | v. | 感谢;谢谢 |  |  |
-| 七年级上 | Unit 3 | teacher | /'ti:tʃə/ | n. | 老师;教师 |  |  |
-| 七年级上 | Unit 3 | about / | /ə'baut/ | prep. | 关于 |  |  |
-| 七年级上 | Unit 3 | yours | /jɔ:z/ | pron. | 你的;你们的 |  |  |
-| 七年级上 | Unit 3 | for | /fɔ:/ | prep. | 为了;给;对 |  |  |
-| 七年级上 | Unit 3 | help | /help/ | v. | &n. 帮助;援助 |  |  |
-| 七年级上 | Unit 3 | welcome | /'welkəm/ | adj. | 受欢迎的 |  |  |
-| 七年级上 | Unit 3 | baseball | /'beisbɔ:l/ | n. | 棒球 |  |  |
-| 七年级上 | Unit 3 | watch | /wɒtʃ/ | n. | 表;手表 |  |  |
-| 七年级上 | Unit 3 | computer | /kəm'pju:tə/ | n. | 计算机;电脑 |  |  |
-| 七年级上 | Unit 3 | game | /geim/ | n. | 游戏;运动;比赛 |  |  |
-| 七年级上 | Unit 3 | card | /kɑ:d/ | n. | 卡片 |  |  |
-| 七年级上 | Unit 3 | notebook | /'nəutbuk/ | n. | 笔记本 |  |  |
-| 七年级上 | Unit 3 | ring | /riŋ/ | n. | 戒指 |  |  |
-| 七年级上 | Unit 3 | bag | /bæg/ | n. | 袋;包 |  |  |
-| 七年级上 | Unit 3 | in | /in/ | prep. | 在......里 |  |  |
-| 七年级上 | Unit 3 | library | /'laibrəri/ | n. | 图书馆 |  |  |
-| 七年级上 | Unit 3 | ask | /ɑ:sk/ | v. | 请求;要求;询问 |  |  |
-| 七年级上 | Unit 3 | find | /faind/ | v. | (过去分词 found)找到;发现 |  |  |
-| 七年级上 | Unit 3 | some | /sʌm/ | adj. | 一些;某些 |  |  |
-| 七年级上 | Unit 3 | classroom | /'klɑ:sru:m/ | n. | 教室 |  |  |
-| 七年级上 | Unit 3 | e-mail | /'emeil/ | n. | (=email)电子邮件 |  |  |
-| 七年级上 | Unit 3 | at | /æt/ | prep. | 按照;根据;在(某处、某时间时刻) |  |  |
-| 七年级上 | Unit 3 | call | /kɔ:l/ | v. | (给......)打电话 |  |  |
-| 七年级上 | Unit 3 | lost | /lɒst/ | v. | (动词lose的过去式)遗失;丢失 |  |  |
-| 七年级上 | Unit 3 | must | /mʌst/ | modal v. | 必须 |  |  |
-| 七年级上 | Unit 3 | set | /set/ | n. | 一套;一副;一组 |  |  |
-| 七年级上 | Unit 4 | where | /weə/ | adv. | 在哪里;到哪里 |  |  |
-| 七年级上 | Unit 4 | table | /'teibl/ | n. | 桌子 |  |  |
-| 七年级上 | Unit 4 | bed | /bed/ | n. | 床 |  |  |
-| 七年级上 | Unit 4 | bookcase | /'bukkeis/ | n. | 书架;书柜 |  |  |
-| 七年级上 | Unit 4 | sofa | /'səufə/ | n. | 沙发 |  |  |
-| 七年级上 | Unit 4 | chair | /tʃeə/ | n. | 椅子 |  |  |
-| 七年级上 | Unit 4 | on | /ɔn/ | prep. | 在.......上 |  |  |
-| 七年级上 | Unit 4 | under | /'ʌndə/ | prep. | 在.......下 |  |  |
-| 七年级上 | Unit 4 | come | /kʌm/ | v. | 来;来到 |  |  |
-| 七年级上 | Unit 4 | desk | /desk/ | n. | 书桌 |  |  |
-| 七年级上 | Unit 4 | think | /θiŋk/ | n. | 认为;想;思考 |  |  |
-| 七年级上 | Unit 4 | room | /ru:m/ | n. | 房间 |  |  |
-| 七年级上 | Unit 4 | their | /ðeə/ | pron. | 他(她、它)们的 |  |  |
-| 七年级上 | Unit 4 | hat | /hæt/ | n. | 帽子 |  |  |
-| 七年级上 | Unit 4 | head | /hed/ | n. | 头 |  |  |
-| 七年级上 | Unit 4 | yeah | /jeə/ | interj. | 是的;对 |  |  |
-| 七年级上 | Unit 4 | know | /nəu/ | v. | 知道;了解 |  |  |
-| 七年级上 | Unit 4 | radio | /'reidiəu/ | n. | 收音机;无线电广播 |  |  |
-| 七年级上 | Unit 4 | clock | /klɔk/ | n. | 时钟 |  |  |
-| 七年级上 | Unit 4 | tape | /teip/ | n. | 磁带;录音带;录像带 |  |  |
-| 七年级上 | Unit 4 | player | /pleiə/ | n. | 播放机 |  |  |
-| 七年级上 | Unit 4 | model | /'mɔdl/ | n. | 模型 |  |  |
-| 七年级上 | Unit 4 | plane | /plein/ | n. | 飞机 |  |  |
-| 七年级上 | Unit 4 | tidy | /'taidi/ | adj. | 整洁的;井井有条的 |  |  |
-| 七年级上 | Unit 4 | but | /bʌt/ | conj. | 但是 |  |  |
-| 七年级上 | Unit 4 | our | /'auə/ | pron. | 我们的 |  |  |
-| 七年级上 | Unit 4 | everywhere | /'evriweə/ | adv. | 处处;到处;各地 |  |  |
-| 七年级上 | Unit 4 | always | /'ɔ:lweiz/ | adv. | 总是 |  |  |
-| 七年级上 | Unit 5 | do | /du:/ | aux v. | &v. 用于否定句疑问句;做;干 |  |  |
-| 七年级上 | Unit 5 | have | /hæv/ | v. | 有 |  |  |
-| 七年级上 | Unit 5 | tennis | /'tenis/ | n. | 网球 |  |  |
-| 七年级上 | Unit 5 | ball | /bɔ:l/ | n. | 球 |  |  |
-| 七年级上 | Unit 5 | ping-pong | /'piŋpɔŋ/ | n. | 乒乓球 |  |  |
-| 七年级上 | Unit 5 | bat | /bæt/ | n. | 球棒;球拍 |  |  |
-| 七年级上 | Unit 5 | soccer | /'sɔkə/ | n. | (英式)足球 |  |  |
-| 七年级上 | Unit 5 | volleyball | /'vɔlibɔ:l/ | n. | 排球 |  |  |
-| 七年级上 | Unit 5 | basketball | /'ba:skitbɔ:l/ | n. | 篮球 |  |  |
-| 七年级上 | Unit 5 | hey | /hei/ | interj. | 嘿;喂 |  |  |
-| 七年级上 | Unit 5 | let | /let/ | v. | 允许;让 |  |  |
-| 七年级上 | Unit 5 | us | /ʌs/ | pron. | (we的宾格)我们 |  |  |
-| 七年级上 | Unit 5 | go | /gəu/ | v. | 去;走 |  |  |
-| 七年级上 | Unit 5 | we | /wi:/ | pron. | 我们 |  |  |
-| 七年级上 | Unit 5 | late | /leit/ | adj. | 迟到 |  |  |
-| 七年级上 | Unit 5 | has | /hæz/ | v. | (have的第三人称单数形式)有 |  |  |
-| 七年级上 | Unit 5 | get | /get/ | v. | 去取(或带来);得到 |  |  |
-| 七年级上 | Unit 5 | great | /greit/ | adj. | 美妙的;伟大的 |  |  |
-| 七年级上 | Unit 5 | play | /plei/ | v. | 参加(比赛或运动);玩耍 |  |  |
-| 七年级上 | Unit 5 | sound | /saund/ | v. | 听起来好像 |  |  |
-| 七年级上 | Unit 5 | interesting | /'intrəstiŋ/ | adj. | 有趣的 |  |  |
-| 七年级上 | Unit 5 | boring | /'bɔ:riŋ/ | adj. | 没趣的;令人厌倦的 |  |  |
-| 七年级上 | Unit 5 | fun | /fʌn/ | adj. | 有趣的;使人快乐的n.乐趣;快乐 |  |  |
-| 七年级上 | Unit 5 | difficult | /'difikəlt/ | adj. | 困难的 |  |  |
-| 七年级上 | Unit 5 | relaxing | /ri'læksiŋ/ | adj. | 轻松的;令人放松的 |  |  |
-| 七年级上 | Unit 5 | watch | /wɔtʃ/ | v. | 注视;观看 |  |  |
-| 七年级上 | Unit 5 | TV | /ti:'vi:/ | n. | (=television) 电视;电视机 |  |  |
-| 七年级上 | Unit 5 | same | /seim/ | adj. | 相同的 |  |  |
-| 七年级上 | Unit 5 | love | /lʌv/ | v. | &n. 爱;喜爱 |  |  |
-| 七年级上 | Unit 5 | with | /wið/ | prep. | 和......在一起;带有;使用 |  |  |
-| 七年级上 | Unit 5 | sport | /spɔ:t/ | n. | 体育运动 |  |  |
-| 七年级上 | Unit 5 | them | /ðem/ | pron. | (they的宾格)他(她、它)们 |  |  |
-| 七年级上 | Unit 5 | only | /'əunli/ | adv. | 只;仅 |  |  |
-| 七年级上 | Unit 5 | like | /laik/ | v. | 喜欢;喜爱 |  |  |
-| 七年级上 | Unit 5 | easy | /'i:zi/ | adj. | 容易的;不费力的 |  |  |
-| 七年级上 | Unit 5 | after | /'a:ftə/ | prep. | 在......以后 |  |  |
-| 七年级上 | Unit 5 | class | /kla:s/ | n. | 班级;课 |  |  |
-| 七年级上 | Unit 5 | classmate | /'kla:smeit/ | n. | 同班同学 |  |  |
-| 七年级上 | Unit 6 | banana | /bə'na:nə/ | n. | 香蕉 |  |  |
-| 七年级上 | Unit 6 | hamburger | /'hæmbə:gə/ | n. | 汉堡包 |  |  |
-| 七年级上 | Unit 6 | tomato | /tə'ma:təu/ | n. | 西红柿 |  |  |
-| 七年级上 | Unit 6 | ice-cream | /ais'kri:m/ | n. | 冰激凌 |  |  |
-| 七年级上 | Unit 6 | salad | /'sæləd/ | n. | 沙拉 |  |  |
-| 七年级上 | Unit 6 | strawberry | /'strɔ:bəri/ | n. | 草莓 |  |  |
-| 七年级上 | Unit 6 | pear | /peə/ | n. | 梨 |  |  |
-| 七年级上 | Unit 6 | milk | /milk/ | n. | 牛奶 |  |  |
-| 七年级上 | Unit 6 | bread | /bred/ | n. | 面包 |  |  |
-| 七年级上 | Unit 6 | birthday | /'bə:θdai/ | n. | 生日 |  |  |
-| 七年级上 | Unit 6 | dinner | /'dinə/ | n. | (中午或晚上吃的)正餐 |  |  |
-| 七年级上 | Unit 6 | week | /wi:k/ | n. | 周;星期 |  |  |
-| 七年级上 | Unit 6 | food | /fu:d/ | n. | 食物 |  |  |
-| 七年级上 | Unit 6 | sure | /ʃuə/ | adv. | 当然;肯定;一定 |  |  |
-| 七年级上 | Unit 6 | burger | /'bə:gə/ | n. | (=hamburger)汉堡包 |  |  |
-| 七年级上 | Unit 6 | vegetable | /'vedʒtəbl/ | n. | 蔬菜 |  |  |
-| 七年级上 | Unit 6 | fruit | /fru:t/ | n. | 水果 |  |  |
-| 七年级上 | Unit 6 | right | /rait/ | adj. | 正确的;适当的 |  |  |
-| 七年级上 | Unit 6 | apple | /'æpl/ | n. | 苹果 |  |  |
-| 七年级上 | Unit 6 | then | /ðen/ | adv. | 那么 |  |  |
-| 七年级上 | Unit 6 | egg | /eg/ | n. | 蛋;鸡蛋 |  |  |
-| 七年级上 | Unit 6 | carrot | /'kærət/ | n. | 胡萝卜 |  |  |
-| 七年级上 | Unit 6 | rice | /rais/ | n. | 大米;米饭 |  |  |
-| 七年级上 | Unit 6 | chicken | /'tʃikin/ | n. | 鸡肉 |  |  |
-| 七年级上 | Unit 6 | so | /səu/ | conj. | (引出评论或问题)那么 |  |  |
-| 七年级上 | Unit 6 | breakfast | /'brekfəst/ | n. | 早餐;早饭 |  |  |
-| 七年级上 | Unit 6 | lunch | /lʌntʃ/ | n. | 午餐 |  |  |
-| 七年级上 | Unit 6 | star | /sta:/ | n. | 明星;星星 |  |  |
-| 七年级上 | Unit 6 | eat | /i:t/ | v. | 吃 |  |  |
-| 七年级上 | Unit 6 | well | /wel/ | adv. | 好;令人满意地 |  |  |
-| 七年级上 | Unit 6 | habit | /'hæbit/ | n. | 习惯 |  |  |
-| 七年级上 | Unit 6 | healthy | /'helθi/ | adj. | 健康的 |  |  |
-| 七年级上 | Unit 6 | really | /'ri:əli/ | adv. | 真正地 |  |  |
-| 七年级上 | Unit 6 | question | /'kwestʃən/ | n. | 问题 |  |  |
-| 七年级上 | Unit 6 | want | /wɔnt/ | v. | 需要;想要 |  |  |
-| 七年级上 | Unit 6 | be | /bi:/ | v. | 变成 |  |  |
-| 七年级上 | Unit 6 | fat | /fæt/ | adj. | 肥的;肥胖的 |  |  |
+| 七年级上 | Unit 2 | grandpa | /'grænpa:/ | n. | (外)祖父;爷爷;外公 | grand-pa (a=/æ/) | 👴 “grand”家族+pa=爸爸→爷爷/外公 |
+| 七年级上 | Unit 2 | mom | /mɔm/, /ma:m/ | n. | (=mum)妈妈 | m-o-m (o=/ɒ/或/ɑ/) | 👩‍👧 “m”像两只手抱着妈妈= mom |
+| 七年级上 | Unit 2 | aunt | /a:nt/ | n. | 姑母;姨母;伯母;婶母;舅母 | a-u-nt (au=/ɑ:/) | 👩‍🦱 亲戚里的阿姨=aunt |
+| 七年级上 | Unit 2 | grandma | /'grænma:/ | n. | (外)祖母;奶奶;外婆; | grand-ma | 👵 ma=妈妈→grandma=外婆/奶奶 |
+| 七年级上 | Unit 2 | dad | /dæd/ | n. | 爸爸 | d-a-d (a=/æ/) | 👨 dad=爸爸的口语 |
+| 七年级上 | Unit 2 | uncle | /'ʌŋkl/ | n. | 舅父;叔父;伯父;姑父 | un-cle (un=/ʌn/) | 👨‍🦰 亲戚里的叔叔/舅舅=uncle |
+| 七年级上 | Unit 2 | daughter | /'dɔ:tə/ | n. | 女儿 | daugh-ter (augh=/ɔ:/) | 👧 爸妈的女儿=daughter |
+| 七年级上 | Unit 2 | here | /hiə/ | adv. | (用以介绍人或物)这就是;在这里 | h-e-re (ere=/ɪə/) | 📍 定位针=here |
+| 七年级上 | Unit 2 | photo | /'fəutəu/ | n. | 照片 | pho-to (ph=/f/) | 📷 相机拍照=photo |
+| 七年级上 | Unit 2 | of | /ɔv, əv/ | prep. | 属于(人或物);关于(人或物) | o-f (weak /əv/) | 🔗 A of B=“属于/关于”连接 |
+| 七年级上 | Unit 2 | next | /nekst/ | adj. | &n. 下一个(的);接下来(的) | n-e-x-t | ⏭️ 下一首/下一步=next |
+| 七年级上 | Unit 2 | picture | /'piktʃə/ | n. | 照片;图画 | pic-ture (ture=/tʃə/) | 🖼️ 相框里的画=picture |
+| 七年级上 | Unit 2 | girl | /gə:l/ | n. | 女孩 | g-ir-l (ir=/ɜ:/) | 👧 女孩=girl |
+| 七年级上 | Unit 2 | dog | /dɔg/ | n. | 狗 | d-o-g (o=/ɒ/) | 🐶 小狗=dog |
+| 七年级上 | Unit 3 | pencil | /'pensl/ | n. | 铅笔 | pen-cil (en=/e/) | ✏️ 写字的铅笔=pencil |
+| 七年级上 | Unit 3 | book | /buk/ | n. | 书 | b-oo-k (oo=/ʊ/) | 📚 书本=book |
+| 七年级上 | Unit 3 | eraser | /i'reizə/ | n. | 橡皮 | e-ra-ser (a=/eɪ/) | 🧽 擦掉铅笔字=eraser |
+| 七年级上 | Unit 3 | box | /bɒks/ | n. | 箱;盒 | b-o-x (o=/ɒ/) | 📦 盒子=box |
+| 七年级上 | Unit 3 | schoolbag | /'sku:lbæg/ | n. | 书包 | school-bag | 🎒 上学背的包=schoolbag |
+| 七年级上 | Unit 3 | dictionary | /'dikʃənəri/ | n. | 词典;字典 | dic-tion-ar-y (tion=/ʃən/) | 📖 查单词的书=dictionary |
+| 七年级上 | Unit 3 | his | /hiz/ | pron. | 他的 | h-i-s | 👦➡️ 男生的东西=his |
+| 七年级上 | Unit 3 | mine | /main/ | pron. | 我的 | m-i-ne (i_e=/aɪ/) | 🫳 护住“我的”=mine |
+| 七年级上 | Unit 3 | hers | /hə:z/ | pron. | 她的 | h-er-s (er=/ɜ:/) | 👧➡️ 女生的东西=hers |
+| 七年级上 | Unit 3 | excuse | /ik'skju:z/ | v. | 原谅;宽恕 | ex-cuse (c=/k/) | 🙇 “Excuse me”先道歉=excuse |
+| 七年级上 | Unit 3 | me | /mi:/ | pron. | (I的宾格)我 | m-e (e=/i:/) | 🙋‍♂️ 指自己“me” |
+| 七年级上 | Unit 3 | thank | /θæŋk/ | v. | 感谢;谢谢 | th-a-nk (th=/θ/) | 🙏 感谢动作=thank |
+| 七年级上 | Unit 3 | teacher | /'ti:tʃə/ | n. | 老师;教师 | teach-er (ea=/i:/) | 👩‍🏫 黑板前的人=teacher |
+| 七年级上 | Unit 3 | about | /ə'baut/ | prep. | 关于 | a-bout (ou=/aʊ/) | 🔄 话题绕着转=about |
+| 七年级上 | Unit 3 | yours | /jɔ:z/ | pron. | 你的;你们的 | your-s | 👉📦 递给你：This is yours.=yours |
+| 七年级上 | Unit 3 | for | /fɔ:/ | prep. | 为了;给;对 | f-or (or=/ɔ:/) | 🎁 “for you”=给你 |
+| 七年级上 | Unit 3 | help | /help/ | v. | &n. 帮助;援助 | h-e-l-p | 🆘 求助按钮=help |
+| 七年级上 | Unit 3 | welcome | /'welkəm/ | adj. | 受欢迎的 | wel-come | 🚪 欢迎进来=welcome |
+| 七年级上 | Unit 3 | baseball | /'beisbɔ:l/ | n. | 棒球 | base-ball (a=/eɪ/) | ⚾️ 棒球运动=baseball |
+| 七年级上 | Unit 3 | watch | /wɒtʃ/ | n. | 表;手表 | w-a-tch (tch=/tʃ/) | ⌚ 手腕上的表=watch |
+| 七年级上 | Unit 3 | computer | /kəm'pju:tə/ | n. | 计算机;电脑 | com-pu-ter (u=/ju:/) | 💻 电脑屏幕=computer |
+| 七年级上 | Unit 3 | game | /geim/ | n. | 游戏;运动;比赛 | g-a-me (a_e=/eɪ/) | 🎮 手柄游戏=game |
+| 七年级上 | Unit 3 | card | /kɑ:d/ | n. | 卡片 | c-ar-d (ar=/ɑ:/) | 🪪 卡片/证件=card |
+| 七年级上 | Unit 3 | notebook | /'nəutbuk/ | n. | 笔记本 | note-book (o_e=/əʊ/) | 📓 记笔记的本=notebook |
+| 七年级上 | Unit 3 | ring | /riŋ/ | n. | 戒指 | r-i-ng (i=/ɪ/) | 💍 手指上的环=ring |
+| 七年级上 | Unit 3 | bag | /bæg/ | n. | 袋;包 | b-a-g (a=/æ/) | 👜 装东西的包=bag |
+| 七年级上 | Unit 3 | in | /in/ | prep. | 在......里 | i-n (i=/ɪ/) | 📦 在盒子里=in |
+| 七年级上 | Unit 3 | library | /'laibrəri/ | n. | 图书馆 | li-brar-y (i=/aɪ/) | 📚 安静看书的地方=library |
+| 七年级上 | Unit 3 | ask | /ɑ:sk/ | v. | 请求;要求;询问 | a-sk | 🙋 举手提问=ask |
+| 七年级上 | Unit 3 | find | /faind/ | v. | (过去分词 found)找到;发现 | f-i-nd (i=/aɪ/) | 🔎 放大镜=find |
+| 七年级上 | Unit 3 | some | /sʌm/ | adj. | 一些;某些 | s-o-me (o=/ʌ/) | 🍬 抓“一把糖”=some |
+| 七年级上 | Unit 3 | classroom | /'klɑ:sru:m/ | n. | 教室 | class-room | 🏫 教室门牌=classroom |
+| 七年级上 | Unit 3 | e-mail | /'emeil/ | n. | (=email)电子邮件 | e-mail (ai=/eɪ/) | ✉️📧 发邮件= e-mail |
+| 七年级上 | Unit 3 | at | /æt/ | prep. | 按照;根据;在(某处、某时间时刻) | a-t (a=/æ/) | 📍 在某点=at |
+| 七年级上 | Unit 3 | call | /kɔ:l/ | v. | (给......)打电话 | c-a-ll (all=/ɔ:/) | 📞 打电话=call |
+| 七年级上 | Unit 3 | lost | /lɒst/ | v. | (动词lose的过去式)遗失;丢失 | l-o-st (o=/ɒ/) | 😟 找不到东西=lost |
+| 七年级上 | Unit 3 | must | /mʌst/ | modal v. | 必须 | m-u-st (u=/ʌ/) | 🚨 必须做=must |
+| 七年级上 | Unit 3 | set | /set/ | n. | 一套;一副;一组 | s-e-t | 🧩 一整套= set |
+| 七年级上 | Unit 4 | where | /weə/ | adv. | 在哪里;到哪里 | wh-e-re (wh=/w/, ere=/eə/) | 🗺️ 地图上找位置=where |
+| 七年级上 | Unit 4 | table | /'teibl/ | n. | 桌子 | ta-ble (a=/eɪ/) | 🪑🍽️ 吃饭写作业的桌子=table |
+| 七年级上 | Unit 4 | bed | /bed/ | n. | 床 | b-e-d | 🛏️ 睡觉的床=bed |
+| 七年级上 | Unit 4 | bookcase | /'bukkeis/ | n. | 书架;书柜 | book-case (oo=/ʊ/) | 📚🗄️ 放书的柜子=bookcase |
+| 七年级上 | Unit 4 | sofa | /'səufə/ | n. | 沙发 | so-fa (o=/əʊ/) | 🛋️ 客厅沙发=sofa |
+| 七年级上 | Unit 4 | chair | /tʃeə/ | n. | 椅子 | ch-ai-r (ch=/tʃ/, ai=/eə/) | 🪑 坐的椅子=chair |
+| 七年级上 | Unit 4 | on | /ɔn/ | prep. | 在.......上 | o-n | 📗 在桌“上”=on |
+| 七年级上 | Unit 4 | under | /'ʌndə/ | prep. | 在.......下 | un-der (u=/ʌ/) | 🐱 躲在桌子下=under |
+| 七年级上 | Unit 4 | come | /kʌm/ | v. | 来;来到 | c-o-me (o=/ʌ/) | 👋 伸手招呼“来”=come |
+| 七年级上 | Unit 4 | desk | /desk/ | n. | 书桌 | d-e-sk | 📝 写作业的书桌=desk |
+| 七年级上 | Unit 4 | think | /θiŋk/ | v./n. | 认为;想;思考 | th-i-nk (th=/θ/) | 🧠 头上冒泡=think |
+| 七年级上 | Unit 4 | room | /ru:m/ | n. | 房间 | r-oo-m (oo=/u:/) | 🚪 房间门=room |
+| 七年级上 | Unit 4 | their | /ðeə/ | pron. | 他(她、它)们的 | th-eir (th=/ð/, ei=/eə/) | 👥➡️ 一群人的=their |
+| 七年级上 | Unit 4 | hat | /hæt/ | n. | 帽子 | h-a-t (a=/æ/) | 🧢 头上戴=hat |
+| 七年级上 | Unit 4 | head | /hed/ | n. | 头 | h-ea-d (ea=/e/) | 🙂 脸+头=head |
+| 七年级上 | Unit 4 | yeah | /jeə/ | interj. | 是的;对 | y-ea-h (ea=/eə/) | 👍 口语“对呀”=yeah |
+| 七年级上 | Unit 4 | know | /nəu/ | v. | 知道;了解 | kn-ow (kn不发音k, ow=/əʊ/) | 💡 脑袋亮灯=know |
+| 七年级上 | Unit 4 | radio | /'reidiəu/ | n. | 收音机;无线电广播 | ra-di-o (a=/eɪ/) | 📻 听广播=radio |
+| 七年级上 | Unit 4 | clock | /klɔk/ | n. | 时钟 | cl-o-ck (ck=/k/) | 🕰️ 看时间=clock |
+| 七年级上 | Unit 4 | tape | /teip/ | n. | 磁带;录音带;录像带 | ta-pe (a=/eɪ/) | 📼 盒装磁带=tape |
+| 七年级上 | Unit 4 | player | /pleiə/ | n. | 播放机 | play-er (ay=/eɪ/) | ▶️ 能播放的机器=player |
+| 七年级上 | Unit 4 | model | /'mɔdl/ | n. | 模型 | mod-el (o=/ɒ/≈/ɔ/) | 🧩 小比例模型=model |
+| 七年级上 | Unit 4 | plane | /plein/ | n. | 飞机 | pl-a-ne (a_e=/eɪ/) | ✈️ 飞机=plane |
+| 七年级上 | Unit 4 | tidy | /'taidi/ | adj. | 整洁的;井井有条的 | ti-dy (i=/aɪ/) | 🧺 整齐收纳=tidy |
+| 七年级上 | Unit 4 | but | /bʌt/ | conj. | 但是 | b-u-t (u=/ʌ/) | ↩️ 转折=but |
+| 七年级上 | Unit 4 | our | /'auə/ | pron. | 我们的 | o-ur (our=/aʊə/) | 👥🏷️ 我们的标签=our |
+| 七年级上 | Unit 4 | everywhere | /'evriweə/ | adv. | 处处;到处;各地 | ev-ery-where | 🌍 到处都是=everywhere |
+| 七年级上 | Unit 4 | always | /'ɔ:lweiz/ | adv. | 总是 | al-ways (al=/ɔ:/) | 🔁 循环符号=always |
+| 七年级上 | Unit 5 | do | /du:/ | aux v. | &v. 用于否定句疑问句;做;干 | d-o (o=/u:/) | ✅ “Do you…?”提问开关=do |
+| 七年级上 | Unit 5 | have | /hæv/ | v. | 有 | h-a-ve | 🎒 我有一个包=have |
+| 七年级上 | Unit 5 | tennis | /'tenis/ | n. | 网球 | ten-nis (e=/e/) | 🎾 网球=tennis |
+| 七年级上 | Unit 5 | ball | /bɔ:l/ | n. | 球 | b-a-ll (all=/ɔ:/) | ⚽️ 任何球都叫ball |
+| 七年级上 | Unit 5 | ping-pong | /'piŋpɔŋ/ | n. | 乒乓球 | ping-pong (ng=/ŋ/) | 🏓 乒乓声=ping-pong |
+| 七年级上 | Unit 5 | bat | /bæt/ | n. | 球棒;球拍 | b-a-t | 🏏/🏓 拍子=bat |
+| 七年级上 | Unit 5 | soccer | /'sɔkə/ | n. | (英式)足球 | soc-cer (o=/ɒ/) | ⚽️ 足球= soccer |
+| 七年级上 | Unit 5 | volleyball | /'vɔlibɔ:l/ | n. | 排球 | vol-ley-ball | 🏐 排球=volleyball |
+| 七年级上 | Unit 5 | basketball | /'ba:skitbɔ:l/ | n. | 篮球 | bas-ket-ball | 🏀 篮球= basketball |
+| 七年级上 | Unit 5 | hey | /hei/ | interj. | 嘿;喂 | h-ey (ey=/eɪ/) | 👋 大声招呼=hey |
+| 七年级上 | Unit 5 | let | /let/ | v. | 允许;让 | l-e-t | 🟢 放行=let |
+| 七年级上 | Unit 5 | us | /ʌs/ | pron. | (we的宾格)我们 | u-s (u=/ʌ/) | 👥 “let us”=让我们 |
+| 七年级上 | Unit 5 | go | /gəu/ | v. | 去;走 | g-o (o=/əʊ/) | 🏃 出发=go |
+| 七年级上 | Unit 5 | we | /wi:/ | pron. | 我们 | w-e (e=/i:/) | 👥 我们一起=we |
+| 七年级上 | Unit 5 | late | /leit/ | adj. | 迟到 | l-a-te (a_e=/eɪ/) | ⏰ 红色迟到提示=late |
+| 七年级上 | Unit 5 | has | /hæz/ | v. | (have的第三人称单数形式)有 | h-a-s (a=/æ/) | 👤➡️ he/she has…=has |
+| 七年级上 | Unit 5 | get | /get/ | v. | 去取(或带来);得到 | g-e-t | 🎁 收到= get |
+| 七年级上 | Unit 5 | great | /greit/ | adj. | 美妙的;伟大的 | gr-ea-t (ea=/eɪ/) | ⭐ 五星好评=great |
+| 七年级上 | Unit 5 | play | /plei/ | v. | 参加(比赛或运动);玩耍 | pl-ay (ay=/eɪ/) | 🎮/⚽️ 玩/比赛=play |
+| 七年级上 | Unit 5 | sound | /saund/ | v. | 听起来好像 | s-ou-nd (ou=/aʊ/) | 🔊 声音图标=sound |
+| 七年级上 | Unit 5 | interesting | /'intrəstiŋ/ | adj. | 有趣的 | in-ter-est-ing | 👀 眼睛发亮=interesting |
+| 七年级上 | Unit 5 | boring | /'bɔ:riŋ/ | adj. | 没趣的;令人厌倦的 | bor-ing (or=/ɔ:/) | 😴 打哈欠=boring |
+| 七年级上 | Unit 5 | fun | /fʌn/ | adj. | 有趣的;使人快乐的n.乐趣;快乐 | f-u-n (u=/ʌ/) | 😄 玩得开心=fun |
+| 七年级上 | Unit 5 | difficult | /'difikəlt/ | adj. | 困难的 | dif-fi-cult | 🧗 爬山难= difficult |
+| 七年级上 | Unit 5 | relaxing | /ri'læksiŋ/ | adj. | 轻松的;令人放松的 | re-lax-ing (a=/æ/) | 🛀 泡澡放松=relaxing |
+| 七年级上 | Unit 5 | watch | /wɔtʃ/ | v. | 注视;观看 | w-a-tch (tch=/tʃ/) | 👀 盯着看=watch |
+| 七年级上 | Unit 5 | TV | /ti:'vi:/ | n. | (=television) 电视;电视机 | T-V (字母读音) | 📺 电视机=TV |
+| 七年级上 | Unit 5 | same | /seim/ | adj. | 相同的 | s-a-me (a_e=/eɪ/) | 🟰 两个一样= same |
+| 七年级上 | Unit 5 | love | /lʌv/ | v. | &n. 爱;喜爱 | l-o-ve (o=/ʌ/) | ❤️ 爱心=love |
+| 七年级上 | Unit 5 | with | /wið/ | prep. | 和......在一起;带有;使用 | w-i-th (th=/ð/) | 🤝 在一起=with |
+| 七年级上 | Unit 5 | sport | /spɔ:t/ | n. | 体育运动 | sp-or-t (or=/ɔ:/) | 🏃 运动= sport |
+| 七年级上 | Unit 5 | them | /ðem/ | pron. | (they的宾格)他(她、它)们 | th-e-m (th=/ð/) | 👥➡️ 指那群人=them |
+| 七年级上 | Unit 5 | only | /'əunli/ | adv. | 只;仅 | on-ly (o=/əʊ/) | 1️⃣ 只有一个=only |
+| 七年级上 | Unit 5 | like | /laik/ | v. | 喜欢;喜爱 | l-i-ke (i_e=/aɪ/) | 👍 点赞=like |
+| 七年级上 | Unit 5 | easy | /'i:zi/ | adj. | 容易的;不费力的 | ea-sy (ea=/i:/) | ✅ 轻松过关=easy |
+| 七年级上 | Unit 5 | after | /'a:ftə/ | prep. | 在......以后 | af-ter | ⏭️ after class=下课后 |
+| 七年级上 | Unit 5 | class | /kla:s/ | n. | 班级;课 | cl-a-ss (a=/ɑ:/≈/a:/) | 🧑‍🏫 上课=class |
+| 七年级上 | Unit 5 | classmate | /'kla:smeit/ | n. | 同班同学 | class-mate (a=/eɪ/) | 👩‍🎓👨‍🎓 同班的人=classmate |
+| 七年级上 | Unit 6 | banana | /bə'na:nə/ | n. | 香蕉 | ba-na-na (a=/ɑ:/) | 🍌 像弯月亮的香蕉=banana |
+| 七年级上 | Unit 6 | hamburger | /'hæmbə:gə/ | n. | 汉堡包 | ham-bur-ger | 🍔 汉堡=hamburger |
+| 七年级上 | Unit 6 | tomato | /tə'ma:təu/ | n. | 西红柿 | to-ma-to (a=/ɑ:/) | 🍅 红红的西红柿=tomato |
+| 七年级上 | Unit 6 | ice-cream | /ais'kri:m/ | n. | 冰激凌 | ice-cream (i=/aɪ/) | 🍦 冰淇淋=ice-cream |
+| 七年级上 | Unit 6 | salad | /'sæləd/ | n. | 沙拉 | sa-lad (a=/æ/) | 🥗 一碗蔬菜沙拉=salad |
+| 七年级上 | Unit 6 | strawberry | /'strɔ:bəri/ | n. | 草莓 | straw-ber-ry (aw=/ɔ:/) | 🍓 草莓=strawberry |
+| 七年级上 | Unit 6 | pear | /peə/ | n. | 梨 | p-ear (ear=/eə/) | 🍐 梨子=pear |
+| 七年级上 | Unit 6 | milk | /milk/ | n. | 牛奶 | m-i-lk (i=/ɪ/) | 🥛 牛奶杯=milk |
+| 七年级上 | Unit 6 | bread | /bred/ | n. | 面包 | br-ea-d (ea=/e/) | 🍞 面包= bread |
+| 七年级上 | Unit 6 | birthday | /'bə:θdai/ | n. | 生日 | birth-day (th=/θ/) | 🎂 蜡烛蛋糕=birthday |
+| 七年级上 | Unit 6 | dinner | /'dinə/ | n. | (中午或晚上吃的)正餐 | din-ner (i=/ɪ/) | 🍽️ 晚餐桌=dinner |
+| 七年级上 | Unit 6 | week | /wi:k/ | n. | 周;星期 | w-ee-k (ee=/i:/) | 📅 一周日历=week |
+| 七年级上 | Unit 6 | food | /fu:d/ | n. | 食物 | f-oo-d (oo=/u:/) | 🍱 吃的都是food |
+| 七年级上 | Unit 6 | sure | /ʃuə/ | adv. | 当然;肯定;一定 | sh-ure (sh=/ʃ/) | ✅ 点头确认=sure |
+| 七年级上 | Unit 6 | burger | /'bə:gə/ | n. | (=hamburger)汉堡包 | bur-ger (ur=/ɜ:/) | 🍔 “汉堡”短说=burger |
+| 七年级上 | Unit 6 | vegetable | /'vedʒtəbl/ | n. | 蔬菜 | ve-ge-ta-ble (ge=/dʒ/) | 🥦🥕 一堆蔬菜=vegetable |
+| 七年级上 | Unit 6 | fruit | /fru:t/ | n. | 水果 | fr-ui-t (ui=/u:/) | 🍎🍌🍓 水果拼盘=fruit |
+| 七年级上 | Unit 6 | right | /rait/ | adj. | 正确的;适当的 | r-igh-t (igh=/aɪ/) | ✅ 打勾=right(对的) |
+| 七年级上 | Unit 6 | apple | /'æpl/ | n. | 苹果 | ap-ple (a=/æ/) | 🍎 红苹果=apple |
+| 七年级上 | Unit 6 | then | /ðen/ | adv. | 那么 | th-e-n (th=/ð/) | ➡️ “先…然后…”=then |
+| 七年级上 | Unit 6 | egg | /eg/ | n. | 蛋;鸡蛋 | e-gg (e=/e/) | 🥚 鸡蛋=egg |
+| 七年级上 | Unit 6 | carrot | /'kærət/ | n. | 胡萝卜 | car-rot (a=/æ/) | 🥕 胡萝卜=carrot |
+| 七年级上 | Unit 6 | rice | /rais/ | n. | 大米;米饭 | r-i-ce (i_e=/aɪ/) | 🍚 一碗米饭=rice |
+| 七年级上 | Unit 6 | chicken | /'tʃikin/ | n. | 鸡肉 | chick-en (ch=/tʃ/) | 🍗 鸡肉=chicken |
+| 七年级上 | Unit 6 | so | /səu/ | conj. | (引出评论或问题)那么 | s-o (o=/əʊ/) | ➡️ 所以/那么=so |
+| 七年级上 | Unit 6 | breakfast | /'brekfəst/ | n. | 早餐;早饭 | break-fast | 🌅🍳 早上第一餐=breakfast |
+| 七年级上 | Unit 6 | lunch | /lʌntʃ/ | n. | 午餐 | l-u-nch (u=/ʌ/, nch=/ntʃ/) | 🥪 中午吃=lunch |
+| 七年级上 | Unit 6 | star | /sta:/ | n. | 明星;星星 | st-ar (ar=/ɑ:/) | ⭐ 星星=star |
+| 七年级上 | Unit 6 | eat | /i:t/ | v. | 吃 | e-a-t (ea=/i:/) | 🍽️ 吃东西=eat |
+| 七年级上 | Unit 6 | well | /wel/ | adv. | 好;令人满意地 | w-e-ll | 👍 做得好=well |
+| 七年级上 | Unit 6 | habit | /'hæbit/ | n. | 习惯 | hab-it (a=/æ/) | 🔁 每天重复=habit |
+| 七年级上 | Unit 6 | healthy | /'helθi/ | adj. | 健康的 | health-y (th=/θ/) | 🥦💪 健康饮食+运动=healthy |
+| 七年级上 | Unit 6 | really | /'ri:əli/ | adv. | 真正地 | re-al-ly (ea=/i:/) | ❗ 强调“真的”=really |
+| 七年级上 | Unit 6 | question | /'kwestʃən/ | n. | 问题 | ques-tion (tion=/tʃən/) | ❓ 问号=question |
+| 七年级上 | Unit 6 | want | /wɔnt/ | v. | 需要;想要 | w-a-nt (a=/ɒ/≈/ɔ/) | 🫴 伸手要=want |
+| 七年级上 | Unit 6 | be | /bi:/ | v. | 变成 | b-e (e=/i:/) | ➡️ “变成/是”=be |
+| 七年级上 | Unit 6 | fat | /fæt/ | adj. | 肥的;肥胖的 | f-a-t (a=/æ/) | 🍟 吃太多油炸→fat |
 | 七年级上 | Unit 7 | much | /mʌtʃ/ | pron. | &adj. 许多;大量;多少 |  |  |
 | 七年级上 | Unit 7 | sock | /sɔk/ | n. | 短袜 |  |  |
 | 七年级上 | Unit 7 | T-shirt | /'ti:ʃə:t/ | n. | T恤衫 |  |  |
