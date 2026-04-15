@@ -49,36 +49,36 @@
 | 七年级上 | Starter Unit 3 | can | /kæn/ | modal v. | 能;会 | c-a-n (a=/æ/) | 💪 有力量=can |
 | 七年级上 | Starter Unit 3 | say | /sei/ | v. | 说;讲 | s-a-y (ay=/eɪ/) | 🗣️ 说话气泡=say |
 | 七年级上 | Starter Unit 3 | my | /mai/ | pron. | 我的 | m-y (y=/aɪ/) | 🏷️ 我的标签=my |
-| 七年级上 | Unit 1 | name | /neim/ | n. | 名字;名称 |  |  |
-| 七年级上 | Unit 1 | nice | /nais/ | adj. | 令人愉快的;宜人的 |  |  |
-| 七年级上 | Unit 1 | meet | /mi:t/ | v. | 遇见;相逢 |  |  |
-| 七年级上 | Unit 1 | too | /tu:/ | adv. | 也;又;太 |  |  |
-| 七年级上 | Unit 1 | your | /jɔ:/ | pron. | 你的;你们的 |  |  |
-| 七年级上 | Unit 1 | his | /hiz/ | pron. | 他的 |  |  |
-| 七年级上 | Unit 1 | and | /ænd/ | conj. | 和;又;而 |  |  |
-| 七年级上 | Unit 1 | yes | /jes/ | interj. | 是的;可以 |  |  |
-| 七年级上 | Unit 1 | she | /ʃi:/ | pron. | 她 |  |  |
-| 七年级上 | Unit 1 | he | /hi:/ | pron. | 他 |  |  |
-| 七年级上 | Unit 1 | no | /nəu/ | interj. | 不;没有;不是 |  |  |
-| 七年级上 | Unit 1 | not | /nɔt/ | adv. | 不;没有 |  |  |
-| 七年级上 | Unit 1 | zero | /'ziərəu/ | num. | 零 |  |  |
-| 七年级上 | Unit 1 | one | /wʌn/ | num. | 一 |  |  |
-| 七年级上 | Unit 1 | two | /tu:/ | num. | 二 |  |  |
-| 七年级上 | Unit 1 | three | /θri:/ | num. | 三 |  |  |
-| 七年级上 | Unit 1 | four | /fɔ:/ | num. | 四 |  |  |
-| 七年级上 | Unit 1 | five | /faiv/ | num. | 五 |  |  |
-| 七年级上 | Unit 1 | six | /siks/ | num. | 六 |  |  |
-| 七年级上 | Unit 1 | seven | /'sevn/ | num. | 七 |  |  |
-| 七年级上 | Unit 1 | eight | /eit/ | num. | 八 |  |  |
-| 七年级上 | Unit 1 | nine | /nain/ | num. | 九 |  |  |
-| 七年级上 | Unit 1 | telephone | /'telifəun/ | n. | 电话;电话机 |  |  |
-| 七年级上 | Unit 1 | number | /'nʌmbə/ | n. | 号码;数字 |  |  |
-| 七年级上 | Unit 1 | phone | /fəun/ | n. | 电话;电话机 |  |  |
-| 七年级上 | Unit 1 | first | /fə:st/ | adj. | 第一 |  |  |
-| 七年级上 | Unit 1 | last | /la:st/ | adj. | 最后的;末尾的 |  |  |
-| 七年级上 | Unit 1 | friend | /frend/ | n. | 朋友 |  |  |
-| 七年级上 | Unit 1 | middle | /'midl/ | adj. | 中间的;中间 |  |  |
-| 七年级上 | Unit 1 | school | /sku:l/ | n. | 学校 |  |  |
+| 七年级上 | Unit 1 | name | /neim/ | n. | 名字;名称 | n-a-me (a_e=/eɪ/) | 🏷️ 胸牌/名牌= name |
+| 七年级上 | Unit 1 | nice | /nais/ | adj. | 令人愉快的;宜人的 | n-i-ce (i_e=/aɪ/) | 🙂 友好微笑=nice |
+| 七年级上 | Unit 1 | meet | /mi:t/ | v. | 遇见;相逢 | m-ee-t (ee=/i:/) | 🤝 握手见面=meet |
+| 七年级上 | Unit 1 | too | /tu:/ | adv. | 也;又;太 | t-oo (oo=/u:/) | ➕ “me too”=我也 |
+| 七年级上 | Unit 1 | your | /jɔ:/ | pron. | 你的;你们的 | y-our (our=/ɔ:/) | 👉➡️ 指对方的东西=your |
+| 七年级上 | Unit 1 | his | /hiz/ | pron. | 他的 | h-i-s (i=/ɪ/) | 👦➡️ 指男生=his |
+| 七年级上 | Unit 1 | and | /ænd/ | conj. | 和;又;而 | a-n-d (a=/æ/) | 🔗 两个东西连起来=and |
+| 七年级上 | Unit 1 | yes | /jes/ | interj. | 是的;可以 | y-e-s (e=/e/) | ✅ 点头=yes |
+| 七年级上 | Unit 1 | she | /ʃi:/ | pron. | 她 | sh-e (sh=/ʃ/) | 👧 指女生=she |
+| 七年级上 | Unit 1 | he | /hi:/ | pron. | 他 | h-e (e=/i:/) | 👦 指男生=he |
+| 七年级上 | Unit 1 | no | /nəu/ | interj. | 不;没有;不是 | n-o (o=/əʊ/) | ❌ 摇头=no |
+| 七年级上 | Unit 1 | not | /nɔt/ | adv. | 不;没有 | n-o-t (o=/ɒ/≈/ɔ/) | 🚫 not=“禁止/不是”标志 |
+| 七年级上 | Unit 1 | zero | /'ziərəu/ | num. | 零 | z-e-r-o (o=/əʊ/) | 0️⃣ 圆圈=zero |
+| 七年级上 | Unit 1 | one | /wʌn/ | num. | 一 | o-ne (magic e) | 1️⃣ 一根手指=one |
+| 七年级上 | Unit 1 | two | /tu:/ | num. | 二 | t-w-o (w不发音) | ✌️ 两根手指=two |
+| 七年级上 | Unit 1 | three | /θri:/ | num. | 三 | th-r-ee (th=/θ/, ee=/i:/) | 3️⃣ 三个点/三根手指=three |
+| 七年级上 | Unit 1 | four | /fɔ:/ | num. | 四 | f-ou-r (ou=/ɔ:/) | 4️⃣ 四个角=four |
+| 七年级上 | Unit 1 | five | /faiv/ | num. | 五 | f-i-ve (i=/aɪ/) | 🖐️ 一只手=five |
+| 七年级上 | Unit 1 | six | /siks/ | num. | 六 | s-i-x (i=/ɪ/) | 🎲 骰子6点= six |
+| 七年级上 | Unit 1 | seven | /'sevn/ | num. | 七 | s-e-v-en (e=/e/) | 7️⃣ “7”数字形=seven |
+| 七年级上 | Unit 1 | eight | /eit/ | num. | 八 | eigh-t (eigh=/eɪ/) | 8️⃣ “8”像雪人= eight |
+| 七年级上 | Unit 1 | nine | /nain/ | num. | 九 | n-i-ne (i_e=/aɪ/) | 9️⃣ “9”像气球= nine |
+| 七年级上 | Unit 1 | telephone | /'telifəun/ | n. | 电话;电话机 | tel-e-phone (ph=/f/) | 📞 电话机=telephone |
+| 七年级上 | Unit 1 | number | /'nʌmbə/ | n. | 号码;数字 | num-ber (u=/ʌ/) | #️⃣ 号码符号=# number |
+| 七年级上 | Unit 1 | phone | /fəun/ | n. | 电话;电话机 | ph-one (ph=/f/, o_e=/əʊ/) | 📱 手机=phone |
+| 七年级上 | Unit 1 | first | /fə:st/ | adj. | 第一 | f-ir-st (ir=/ɜ:/) | 🥇 第一名=first |
+| 七年级上 | Unit 1 | last | /la:st/ | adj. | 最后的;末尾的 | l-a-st (a=/ɑ:/≈/a:/) | 🏁 终点线=last |
+| 七年级上 | Unit 1 | friend | /frend/ | n. | 朋友 | fr-ie-nd (ie=/e/) | 👯 一起玩的人=friend |
+| 七年级上 | Unit 1 | middle | /'midl/ | adj. | 中间的;中间 | mid-dle (dd=/d/) | 🎯 靶心=middle |
+| 七年级上 | Unit 1 | school | /sku:l/ | n. | 学校 | sch-oo-l (sch=/sk/, oo=/u:/) | 🏫 学校建筑=school |
 | 七年级上 | Unit 2 | sister | /'sistə/ | n. | 姐;妹 |  |  |
 | 七年级上 | Unit 2 | mother | /'mʌðə/ | n. | 母亲;妈妈 |  |  |
 | 七年级上 | Unit 2 | father | /'fa:ðə/ | n. | 父亲;爸爸 |  |  |
