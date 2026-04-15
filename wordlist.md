@@ -79,25 +79,25 @@
 | 七年级上 | Unit 1 | friend | /frend/ | n. | 朋友 | fr-ie-nd (ie=/e/) | 👯 一起玩的人=friend |
 | 七年级上 | Unit 1 | middle | /'midl/ | adj. | 中间的;中间 | mid-dle (dd=/d/) | 🎯 靶心=middle |
 | 七年级上 | Unit 1 | school | /sku:l/ | n. | 学校 | sch-oo-l (sch=/sk/, oo=/u:/) | 🏫 学校建筑=school |
-| 七年级上 | Unit 2 | sister | /'sistə/ | n. | 姐;妹 |  |  |
-| 七年级上 | Unit 2 | mother | /'mʌðə/ | n. | 母亲;妈妈 |  |  |
-| 七年级上 | Unit 2 | father | /'fa:ðə/ | n. | 父亲;爸爸 |  |  |
-| 七年级上 | Unit 2 | parent | /'peərənt/ | n. | 父(母)亲 |  |  |
-| 七年级上 | Unit 2 | brother | /'brʌðə/ | n. | 兄;弟 |  |  |
-| 七年级上 | Unit 2 | grandmother | /'grænmʌðə/ | n. | (外) |  |  |
-| 七年级上 | Unit 2 | grandfather | /'grænfa:ðə/ | n. | (外)祖父;爷爷; |  |  |
-| 七年级上 | Unit 2 | grandparent | /'grænpeərənt/ | n. | 祖父(母); |  |  |
-| 七年级上 | Unit 2 | family | /'fæməli/ | n. | 家;家庭 |  |  |
-| 七年级上 | Unit 2 | those | /ðəuz/ | pron. | 那些 |  |  |
-| 七年级上 | Unit 2 | who | /hu:/ | pron. | 谁;什么人 |  |  |
-| 七年级上 | Unit 2 | oh | /əu/ | interj. | 哦;啊 |  |  |
-| 七年级上 | Unit 2 | these | /ði:z/ | pron. | 这些 |  |  |
-| 七年级上 | Unit 2 | they | /ðei/ | pron. | 他(她、它)们 |  |  |
-| 七年级上 | Unit 2 | well | /wel/ | interj. | 嗯;好吧 |  |  |
-| 七年级上 | Unit 2 | have | /hæv/ | v. | 经受;经历 |  |  |
-| 七年级上 | Unit 2 | bye | /bai/ | interj. | (=goodbye)再见 |  |  |
-| 七年级上 | Unit 2 | son | /sʌn/ | n. | 儿子 |  |  |
-| 七年级上 | Unit 2 | cousin | /'kʌzn/ | n. | 堂兄(弟、姐、妹);表兄 |  |  |
+| 七年级上 | Unit 2 | sister | /'sistə/ | n. | 姐;妹 | s-i-s-ter (i=/ɪ/) | 👧👧 姐妹合照=sister |
+| 七年级上 | Unit 2 | mother | /'mʌðə/ | n. | 母亲;妈妈 | moth-er (th=/ð/) | 👩‍👧 妈妈牵手=mother |
+| 七年级上 | Unit 2 | father | /'fa:ðə/ | n. | 父亲;爸爸 | fa-ther (th=/ð/) | 👨‍👧 爸爸抱肩=father |
+| 七年级上 | Unit 2 | parent | /'peərənt/ | n. | 父(母)亲 | par-ent (ar=/eə/) | 👨‍👩‍👧 家长=parents里的一个=parent |
+| 七年级上 | Unit 2 | brother | /'brʌðə/ | n. | 兄;弟 | br-o-ther (th=/ð/) | 👦👦 兄弟击掌=brother |
+| 七年级上 | Unit 2 | grandmother | /'grænmʌðə/ | n. | (外)祖母;奶奶;外婆 | grand-moth-er (th=/ð/) | 👵 头发花白的奶奶=grandmother |
+| 七年级上 | Unit 2 | grandfather | /'grænfa:ðə/ | n. | (外)祖父;爷爷;外公 | grand-fa-ther (th=/ð/) | 👴 拄拐杖的爷爷=grandfather |
+| 七年级上 | Unit 2 | grandparent | /'grænpeərənt/ | n. | 祖父(母); | grand-par-ent | 👵👴 两位老人=grandparents |
+| 七年级上 | Unit 2 | family | /'fæməli/ | n. | 家;家庭 | fam-i-ly (a=/æ/) | 🏠 一家人合影=family |
+| 七年级上 | Unit 2 | those | /ðəuz/ | pron. | 那些 | th-o-se (th=/ð/) | 👉👉 指远处一堆=those |
+| 七年级上 | Unit 2 | who | /hu:/ | pron. | 谁;什么人 | wh-o (wh=/h/) | 👀 “是谁？”=who |
+| 七年级上 | Unit 2 | oh | /əu/ | interj. | 哦;啊 | o-h (o=/əʊ/) | 😮 惊讶表情=oh |
+| 七年级上 | Unit 2 | these | /ði:z/ | pron. | 这些 | th-e-se (th=/ð/) | 👇👇 指近处一堆=these |
+| 七年级上 | Unit 2 | they | /ðei/ | pron. | 他(她、它)们 | th-ey (th=/ð/, ey=/eɪ/) | 👥 一群人=they |
+| 七年级上 | Unit 2 | well | /wel/ | interj. | 嗯;好吧 | w-e-ll | 🤔 “well…”想一想再说 |
+| 七年级上 | Unit 2 | have | /hæv/ | v. | 有;拥有 | h-a-ve (a=/æ/) | 🎒 “我有…”背着拥有=have |
+| 七年级上 | Unit 2 | bye | /bai/ | interj. | (=goodbye)再见 | b-y-e (y=/aɪ/) | 👋 挥手告别=bye |
+| 七年级上 | Unit 2 | son | /sʌn/ | n. | 儿子 | s-o-n (o=/ʌ/) | 👦 小男孩=son |
+| 七年级上 | Unit 2 | cousin | /'kʌzn/ | n. | 堂兄(弟、姐、妹);表兄 | cous-in (ou=/ʌ/) | 👨‍👩‍👧‍👦 亲戚家同龄人=cousin |
 | 七年级上 | Unit 2 | grandpa | /'grænpa:/ | n. | (外)祖父;爷爷;外公mom /mɔm/, /ma:m/ n. (=mum)妈妈 |  |  |
 | 七年级上 | Unit 2 | aunt | /a:nt/ | n. | 姑母;姨母;伯母;婶母;舅母 |  |  |
 | 七年级上 | Unit 2 | grandma | /'grænma:/ | n. | (外)祖母;奶奶;外婆; |  |  |
