@@ -1,0 +1,1211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英语单词学习系统</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #f0f8ff 0%, #e6f7ff 100%);
+            min-height: 100vh;
+            padding: 12px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 16px;
+        }
+        
+        .container {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 24px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            width: 100%;
+            max-width: 500px;
+            padding: 20px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            border: 1px solid #e0e0e0;
+        }
+        
+        h1 {
+            color: #007aff;
+            margin: 10px 0 15px;
+            font-size: 1.6rem;
+            font-weight: 600;
+            letter-spacing: -0.5px;
+        }
+        
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            margin: 10px 0 15px;
+            flex-wrap: wrap;
+        }
+        
+        .stat-box {
+            background: #f9f9f9;
+            border-radius: 16px;
+            padding: 10px 12px;
+            margin: 5px;
+            min-width: 90px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            border: 1px solid #eaeaea;
+        }
+        
+        .stat-label {
+            font-size: 0.8rem;
+            color: #8e8e93;
+            margin-bottom: 4px;
+        }
+        
+        .stat-value {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #1c1c1e;
+        }
+        
+        .correct-stat { color: #34c759; }
+        .wrong-stat { color: #ff3b30; }
+        
+        .learning-steps {
+            display: flex;
+            justify-content: space-between;
+            margin: 15px auto;
+            width: 90%;
+        }
+        
+        .step {
+            padding: 8px 12px;
+            border-radius: 20px;
+            background: #e0e0e0;
+            flex: 1;
+            text-align: center;
+            margin: 0 5px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+        
+        .step.active {
+            background: #4CAF50;
+            color: white;
+            animation: pulse 1.5s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        
+        .word-card {
+            background: white;
+            border-radius: 20px;
+            padding: 25px;
+            margin: 15px 0;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.05);
+            position: relative;
+            border: 1px solid #f0f0f0;
+        }
+        
+        .word-display {
+            font-size: 2.6rem;
+            font-weight: 700;
+            color: #1c1c1e;
+            margin: 15px 0;
+            letter-spacing: 0.5px;
+        }
+        
+        .meaning {
+            font-size: 1.6rem;
+            color: #ff2d55;
+            margin-bottom: 10px;
+            font-weight: 500;
+        }
+        
+        .phonetic {
+            color: #007aff;
+            font-style: italic;
+            margin: 10px 0;
+            font-size: 1.2rem;
+        }
+        
+        .syllables-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 12px 0;
+        }
+        
+        .syllable {
+            display: inline-block;
+            padding: 8px 14px;
+            margin: 5px;
+            border-radius: 14px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.2s;
+            cursor: pointer;
+        }
+        
+        .syllable-1 { background-color: #fff9c4; color: #ff9500; }
+        .syllable-2 { background-color: #d1e8ff; color: #007aff; }
+        .syllable-3 { background-color: #d6f5d6; color: #34c759; }
+        
+        .memory-tip {
+            background: #f9f9f9;
+            border-radius: 16px;
+            padding: 15px;
+            margin: 15px 0;
+            text-align: left;
+            border-left: 4px solid #007aff;
+        }
+        
+        .memory-tip h3 {
+            color: #007aff;
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+        }
+        
+        .memory-tip p {
+            font-size: 1rem;
+            color: #1c1c1e;
+            line-height: 1.5;
+        }
+        
+        .example-section {
+            background: #f0f7ff;
+            border-radius: 16px;
+            padding: 15px;
+            margin: 15px 0;
+            text-align: left;
+        }
+        
+        .example-title {
+            font-weight: 600;
+            color: #007aff;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        
+        .example {
+            font-size: 1.3rem;
+            color: #333;
+            line-height: 1.5;
+        }
+        
+        .example-translation {
+            font-size: 1.2rem;
+            color: #5856d6;
+            margin-top: 6px;
+            font-style: italic;
+        }
+        
+        .btn-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin: 15px 0;
+        }
+        
+        button {
+            background: #007aff;
+            color: white;
+            border: none;
+            padding: 14px;
+            border-radius: 12px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: 500;
+            transition: all 0.2s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 6px rgba(0, 122, 255, 0.2);
+        }
+        
+        button:hover, button:active {
+            background: #0062cc;
+            transform: translateY(-2px);
+        }
+        
+        button.secondary {
+            background: #5856d6;
+        }
+        
+        button.secondary:hover, button.secondary:active {
+            background: #4a48c7;
+        }
+        
+        button.green {
+            background: #34c759;
+        }
+        
+        button.green:hover, button.green:active {
+            background: #2db44e;
+        }
+        
+        button span {
+            margin-left: 8px;
+        }
+        
+        .input-container {
+            position: relative;
+            margin: 15px 0;
+        }
+        
+        .input-label {
+            font-size: 1.4rem;
+            color: #1c1c1e;
+            margin-bottom: 10px;
+            display: block;
+            font-weight: 500;
+        }
+        
+        #wordInput {
+            width: 100%;
+            padding: 14px 18px;
+            font-size: 1.2rem;
+            border: 2px solid #e0e0e0;
+            border-radius: 14px;
+            outline: none;
+            text-align: center;
+            transition: all 0.3s;
+            background: white;
+        }
+        
+        #wordInput:focus {
+            border-color: #007aff;
+            background: #f0f7ff;
+            box-shadow: 0 0 0 4px rgba(0, 122, 255, 0.2);
+        }
+        
+        .suggestions {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 12px 0;
+            min-height: 40px;
+        }
+        
+        .suggestion {
+            background: #e6e6ff;
+            color: #5856d6;
+            padding: 8px 14px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: all 0.2s;
+        }
+        
+        .suggestion:hover, .suggestion:active {
+            background: #d1d1ff;
+            transform: scale(1.05);
+        }
+        
+        .feedback {
+            font-weight: 600;
+            font-size: 1.2rem;
+            margin: 15px 0;
+            min-height: 30px;
+            padding: 10px;
+            border-radius: 12px;
+        }
+        
+        .correct { 
+            color: #34c759;
+            background: rgba(52, 199, 89, 0.1);
+        }
+        
+        .incorrect { 
+            color: #ff3b30;
+            background: rgba(255, 59, 48, 0.1);
+        }
+        
+        .stars {
+            position: absolute;
+            top: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 2rem;
+            z-index: 1;
+            width: 100%;
+            text-align: center;
+            pointer-events: none;
+        }
+        
+        .stars .star {
+            position: absolute;
+            animation: floatStar 3s infinite ease-in-out;
+            opacity: 0;
+        }
+        
+        @keyframes floatStar {
+            0% { transform: translateY(0) scale(0.8); opacity: 0; }
+            50% { transform: translateY(-20px) scale(1.2); opacity: 1; }
+            100% { transform: translateY(-40px) scale(0.5); opacity: 0; }
+        }
+        
+        .achievement-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: #ffcc00;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+            z-index: 10;
+            animation: bounce 1s infinite alternate;
+        }
+        
+        @keyframes bounce {
+            from { transform: translateY(0); }
+            to { transform: translateY(-8px); }
+        }
+        
+        .combo-counter {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: #ff9500;
+            color: white;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        
+        .progress-bar {
+            height: 8px;
+            background: #e0e0e0;
+            border-radius: 4px;
+            margin: 15px 0;
+            overflow: hidden;
+        }
+        
+        .progress-fill {
+            height: 100%;
+            background: #34c759;
+            width: 0%;
+            transition: width 0.5s ease;
+            border-radius: 4px;
+        }
+        
+        .root-analysis {
+            background: #fff9c4;
+            border-radius: 16px;
+            padding: 15px;
+            margin: 15px 0;
+            text-align: left;
+        }
+        
+        .root-analysis h3 {
+            color: #ff9500;
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+        }
+        
+        .root-item {
+            margin-bottom: 10px;
+            padding: 10px;
+            background: white;
+            border-radius: 12px;
+            border-left: 3px solid #ff9500;
+        }
+        
+        .root-name {
+            font-weight: bold;
+            color: #ff9500;
+        }
+        
+        .root-examples {
+            font-size: 0.9rem;
+            color: #8e8e93;
+            margin-top: 5px;
+        }
+        
+        /* 移动端优化 */
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+                font-size: 15px;
+            }
+            
+            .container {
+                padding: 15px;
+                border-radius: 20px;
+            }
+            
+            h1 {
+                font-size: 1.5rem;
+                margin: 8px 0 12px;
+            }
+            
+            .word-display {
+                font-size: 2rem;
+            }
+            
+            .meaning {
+                font-size: 1.3rem;
+            }
+            
+            button {
+                padding: 12px;
+                font-size: 0.95rem;
+            }
+            
+            .syllable {
+                padding: 7px 12px;
+                margin: 4px;
+                font-size: 1rem;
+            }
+            
+            .example {
+                font-size: 1.1rem;
+            }
+            
+            #wordInput {
+                padding: 12px 16px;
+                font-size: 1.1rem;
+            }
+            
+            .stat-box {
+                min-width: 80px;
+                padding: 8px 10px;
+            }
+            
+            .achievement-badge {
+                width: 45px;
+                height: 45px;
+                font-size: 1.6rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .btn-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .word-display {
+                font-size: 1.8rem;
+            }
+            
+            .meaning {
+                font-size: 1.2rem;
+            }
+            
+            .feedback {
+                font-size: 1.1rem;
+            }
+            
+            .syllable {
+                font-size: 0.9rem;
+                padding: 6px 10px;
+            }
+            
+            .stat-box {
+                min-width: 70px;
+                padding: 6px 8px;
+            }
+            
+            .stat-value {
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="stars" id="starsContainer"></div>
+        <div class="achievement-badge" id="achievementBadge">🏆</div>
+        <div class="combo-counter" id="comboCounter">连击: 0</div>
+        
+        <h1>英语单词学习系统</h1>
+        
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+        
+        <div class="stats">
+            <div class="stat-box">
+                <div class="stat-label">已学习</div>
+                <div class="stat-value" id="reviewedCount">0</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-label">正确</div>
+                <div class="stat-value correct-stat" id="correctCount">0</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-label">错误</div>
+                <div class="stat-value wrong-stat" id="wrongCount">0</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-label">进度</div>
+                <div class="stat-value" id="progress">0%</div>
+            </div>
+        </div>
+        
+        <div class="learning-steps">
+            <div class="step active" data-stage="1">1. 认识单词</div>
+            <div class="step" data-stage="2">2. 记忆秘诀</div>
+            <div class="step" data-stage="3">3. 拼写挑战</div>
+        </div>
+        
+        <div class="word-card">
+            <div class="word-display" id="wordDisplay">word</div>
+            <div class="meaning" id="meaning">意思</div>
+            <div class="phonetic" id="phonetic">/音标/</div>
+            
+            <div class="syllables-container" id="syllables">
+                <span class="syllable syllable-1">音节</span>
+                <span class="syllable syllable-2">拆分</span>
+            </div>
+            
+            <div class="memory-tip">
+                <h3>记忆小贴士</h3>
+                <p id="memoryTip">记忆提示将显示在这里</p>
+            </div>
+            
+            <div class="example-section">
+                <div class="example-title">
+                    <span>例句</span>
+                    <button id="speakSentenceBtn" class="secondary" style="padding: 6px 12px; font-size: 0.9rem;">
+                        🎙️ 朗读例句
+                    </button>
+                </div>
+                <div class="example" id="exampleSentence">This is an example sentence.</div>
+                <div class="example-translation" id="exampleTranslation">这是一个例句的翻译</div>
+            </div>
+            
+            <div class="btn-container">
+                <button id="speakWordBtn">
+                    🔊 朗读单词
+                </button>
+                <button id="newWordBtn" class="green">
+                    🔄 新单词
+                </button>
+            </div>
+        </div>
+
+        <div class="input-container">
+            <label for="wordInput" class="input-label">请拼写这个单词：</label>
+            <input type="text" id="wordInput" placeholder="输入单词" autocapitalize="off" autocorrect="off">
+            
+            <div class="suggestions" id="suggestions"></div>
+            
+            <button id="checkBtn">✅ 检查答案</button>
+            <div class="feedback" id="feedback"></div>
+            
+            <div class="root-analysis" id="rootAnalysis" style="display: none;">
+                <h3>词根分析</h3>
+                <div id="rootAnalysisContent"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 英语词汇库（500+单词）
+        const wordData = [
+            // 学校相关
+            { word: "classroom", meaning: "教室", phonetic: "/ˈklæsruːm/", syllables: ["class", "room"],
+              example: "We study in the classroom.", translation: "我们在教室里学习。",
+              memoryTip: "想象一个班级(class)在一个房间(room)里学习" },
+            { word: "teacher", meaning: "老师", phonetic: "/ˈtiːtʃər/", syllables: ["tea", "cher"],
+              example: "Our English teacher is very kind.", translation: "我们的英语老师非常和善。",
+              memoryTip: "老师(teacher)教你知识，就像茶(tea)一样温暖人心" },
+            { word: "student", meaning: "学生", phonetic: "/ˈstjuːdnt/", syllables: ["stu", "dent"],
+              example: "Every student should study hard.", translation: "每个学生都应该努力学习。",
+              memoryTip: "学生(student)在学习(study)中成长" },
+            { word: "homework", meaning: "家庭作业", phonetic: "/ˈhəʊmwɜːk/", syllables: ["home", "work"],
+              example: "I finish my homework before dinner.", translation: "我在晚饭前完成家庭作业。",
+              memoryTip: "家庭(home)作业(work)是在家里完成的工作" },
+            { word: "exam", meaning: "考试", phonetic: "/ɪɡˈzæm/", syllables: ["ex", "am"],
+              example: "We have an English exam next week.", translation: "我们下周有英语考试。",
+              memoryTip: "考试(exam)是检验你知识的时候" },
+            
+            // 家庭相关
+            { word: "family", meaning: "家庭", phonetic: "/ˈfæməli/", syllables: ["fam", "i", "ly"],
+              example: "I love my family very much.", translation: "我非常爱我的家庭。",
+              memoryTip: "家庭(family)是父亲(father)、母亲(mother)、我(I)和爱(love)" },
+            { word: "parents", meaning: "父母", phonetic: "/ˈpeərənts/", syllables: ["par", "ents"],
+              example: "My parents take care of me.", translation: "我的父母照顾我。",
+              memoryTip: "父母(parents)是双亲(parent)的复数形式" },
+            { word: "kitchen", meaning: "厨房", phonetic: "/ˈkɪtʃɪn/", syllables: ["kitch", "en"],
+              example: "My mother is cooking in the kitchen.", translation: "我妈妈在厨房做饭。",
+              memoryTip: "厨房(kitchen)是你做饭(kitchen)的地方" },
+            { word: "bedroom", meaning: "卧室", phonetic: "/ˈbedruːm/", syllables: ["bed", "room"],
+              example: "I clean my bedroom every weekend.", translation: "我每个周末打扫我的卧室。",
+              memoryTip: "卧室(bedroom)是放床(bed)的房间(room)" },
+            { word: "garden", meaning: "花园", phonetic: "/ˈɡɑːdn/", syllables: ["gar", "den"],
+              example: "There are beautiful flowers in my garden.", translation: "我的花园里有美丽的花朵。",
+              memoryTip: "花园(garden)是种植花草的地方" },
+            
+            // 食物与饮料
+            { word: "apple", meaning: "苹果", phonetic: "/ˈæpl/", syllables: ["ap", "ple"],
+              example: "I eat an apple every day.", translation: "我每天吃一个苹果。",
+              memoryTip: "苹果(apple)是a开头的健康水果" },
+            { word: "banana", meaning: "香蕉", phonetic: "/bəˈnɑːnə/", syllables: ["ba", "na", "na"],
+              example: "Monkeys like to eat bananas.", translation: "猴子喜欢吃香蕉。",
+              memoryTip: "香蕉(banana)有重复的音节na-na" },
+            { word: "vegetable", meaning: "蔬菜", phonetic: "/ˈvedʒtəbl/", syllables: ["veg", "e", "ta", "ble"],
+              example: "Vegetables are good for our health.", translation: "蔬菜对我们的健康有益。",
+              memoryTip: "蔬菜(vegetable)包含维生素(vitamin)" },
+            { word: "hamburger", meaning: "汉堡包", phonetic: "/ˈhæmbɜːɡər/", syllables: ["ham", "bur", "ger"],
+              example: "I like to eat hamburgers.", translation: "我喜欢吃汉堡包。",
+              memoryTip: "汉堡包(hamburger)来自德国的汉堡市(Hamburg)" },
+            { word: "sandwich", meaning: "三明治", phonetic: "/ˈsænwɪtʃ/", syllables: ["sand", "wich"],
+              example: "I make a sandwich for lunch.", translation: "我做了一个三明治当午餐。",
+              memoryTip: "三明治(sandwich)像两片面包夹着沙子(sand)，但其实是美味的" },
+            
+            // 动物
+            { word: "elephant", meaning: "大象", phonetic: "/ˈelɪfənt/", syllables: ["el", "e", "phant"],
+              example: "Elephants have long trunks.", translation: "大象有长长的鼻子。",
+              memoryTip: "大象(elephant)的耳朵像字母e" },
+            { word: "tiger", meaning: "老虎", phonetic: "/ˈtaɪɡər/", syllables: ["ti", "ger"],
+              example: "Tigers are very strong animals.", translation: "老虎是非常强壮的动物。",
+              memoryTip: "老虎(tiger)的条纹像字母t" },
+            { word: "giraffe", meaning: "长颈鹿", phonetic: "/dʒɪˈrɑːf/", syllables: ["gi", "raffe"],
+              example: "Giraffes have long necks.", translation: "长颈鹿有长长的脖子。",
+              memoryTip: "长颈鹿(giraffe)的脖子像字母g" },
+            { word: "kangaroo", meaning: "袋鼠", phonetic: "/ˌkæŋɡəˈruː/", syllables: ["kan", "ga", "roo"],
+              example: "Kangaroos live in Australia.", translation: "袋鼠生活在澳大利亚。",
+              memoryTip: "袋鼠(kangaroo)跳起来像字母k" },
+            { word: "penguin", meaning: "企鹅", phonetic: "/ˈpeŋɡwɪn/", syllables: ["pen", "guin"],
+              example: "Penguins live in cold places.", translation: "企鹅生活在寒冷的地方。",
+              memoryTip: "企鹅(penguin)走路像字母p" },
+            
+            // 自然
+            { word: "mountain", meaning: "山", phonetic: "/ˈmaʊntən/", syllables: ["moun", "tain"],
+              example: "We climbed the mountain last weekend.", translation: "我们上周末爬了山。",
+              memoryTip: "山(mountain)很高，像字母m" },
+            { word: "river", meaning: "河流", phonetic: "/ˈrɪvər/", syllables: ["riv", "er"],
+              example: "The river flows through the city.", translation: "这条河流经城市。",
+              memoryTip: "河流(river)流动的声音像r" },
+            { word: "forest", meaning: "森林", phonetic: "/ˈfɒrɪst/", syllables: ["for", "est"],
+              example: "There are many trees in the forest.", translation: "森林里有很多树。",
+              memoryTip: "森林(forest)是for树木休息(rest)的地方" },
+            { word: "desert", meaning: "沙漠", phonetic: "/ˈdezət/", syllables: ["des", "ert"],
+              example: "Camels live in the desert.", translation: "骆驼生活在沙漠中。",
+              memoryTip: "沙漠(desert)是干燥(dry)的地方" },
+            { word: "ocean", meaning: "海洋", phonetic: "/ˈəʊʃn/", syllables: ["o", "cean"],
+              example: "The ocean is very big and deep.", translation: "海洋非常大而且深。",
+              memoryTip: "海洋(ocean)的开头字母o像地球" },
+            
+            // 动词
+            { word: "study", meaning: "学习", phonetic: "/ˈstʌdi/", syllables: ["stud", "y"],
+              example: "I study English every day.", translation: "我每天学习英语。",
+              memoryTip: "学习(study)需要专注(student)" },
+            { word: "read", meaning: "阅读", phonetic: "/riːd/", syllables: ["read"],
+              example: "I like to read story books.", translation: "我喜欢读故事书。",
+              memoryTip: "阅读(read)是获得知识的途径" },
+            { word: "write", meaning: "书写", phonetic: "/raɪt/", syllables: ["write"],
+              example: "We write our homework in notebooks.", translation: "我们在笔记本上写作业。",
+              memoryTip: "书写(write)用笔(writer)" },
+            { word: "speak", meaning: "说话", phonetic: "/spiːk/", syllables: ["speak"],
+              example: "Can you speak English?", translation: "你会说英语吗？",
+              memoryTip: "说话(speak)需要张开嘴巴" },
+            { word: "listen", meaning: "听", phonetic: "/ˈlɪsn/", syllables: ["lis", "ten"],
+              example: "Please listen to the teacher carefully.", translation: "请认真听老师讲课。",
+              memoryTip: "听(listen)要竖起耳朵" },
+            
+            // 形容词
+            { word: "happy", meaning: "开心的", phonetic: "/ˈhæpi/", syllables: ["hap", "py"],
+              example: "I feel happy when I play with friends.", translation: "我和朋友玩的时候很开心。",
+              memoryTip: "开心(happy)的时候会笑" },
+            { word: "sad", meaning: "悲伤的", phonetic: "/sæd/", syllables: ["sad"],
+              example: "She feels sad when she loses her toy.", translation: "她丢了玩具时感到悲伤。",
+              memoryTip: "悲伤(sad)的时候会哭" },
+            { word: "tall", meaning: "高的", phonetic: "/tɔːl/", syllables: ["tall"],
+              example: "The basketball player is very tall.", translation: "那个篮球运动员非常高。",
+              memoryTip: "高(tall)的人像字母t" },
+            { word: "short", meaning: "矮的", phonetic: "/ʃɔːt/", syllables: ["short"],
+              example: "My little brother is short.", translation: "我的弟弟很矮。",
+              memoryTip: "矮(short)的衣服袖子短" },
+            { word: "beautiful", meaning: "美丽的", phonetic: "/ˈbjuːtɪfl/", syllables: ["beau", "ti", "ful"],
+              example: "The flowers in the garden are beautiful.", translation: "花园里的花很美丽。",
+              memoryTip: "美丽(beautiful)的事物让人开心" },
+            
+            // 武汉特色词汇
+            { word: "Wuhan", meaning: "武汉", phonetic: "/wuːˈhæn/", syllables: ["Wu", "han"],
+              example: "Wuhan is a beautiful city in China.", translation: "武汉是中国的一个美丽城市。",
+              memoryTip: "武汉(Wuhan)是湖北省的省会" },
+            { word: "Yangtze", meaning: "长江", phonetic: "/ˈjæŋtsi/", syllables: ["Yang", "tze"],
+              example: "The Yangtze River flows through Wuhan.", translation: "长江流经武汉。",
+              memoryTip: "长江(Yangtze)是中国最长的河流" },
+            { word: "lake", meaning: "湖", phonetic: "/leɪk/", syllables: ["lake"],
+              example: "East Lake is a famous place in Wuhan.", translation: "东湖是武汉的著名景点。",
+              memoryTip: "湖(lake)是水的聚集地" },
+            { word: "bridge", meaning: "桥", phonetic: "/brɪdʒ/", syllables: ["bridge"],
+              example: "The Wuhan Yangtze River Bridge is very long.", translation: "武汉长江大桥非常长。",
+              memoryTip: "桥(bridge)连接两岸" },
+            { word: "hot", meaning: "热的", phonetic: "/hɒt/", syllables: ["hot"],
+              example: "Wuhan is very hot in summer.", translation: "武汉夏天很热。",
+              memoryTip: "热(hot)的天气需要空调" },
+            
+            // 学科词汇
+            { word: "math", meaning: "数学", phonetic: "/mæθ/", syllables: ["math"],
+              example: "I like math because it's interesting.", translation: "我喜欢数学因为它很有趣。",
+              memoryTip: "数学(math)需要逻辑思维" },
+            { word: "science", meaning: "科学", phonetic: "/ˈsaɪəns/", syllables: ["sci", "ence"],
+              example: "We learn science in the laboratory.", translation: "我们在实验室学习科学。",
+              memoryTip: "科学(science)探索自然规律" },
+            { word: "history", meaning: "历史", phonetic: "/ˈhɪstri/", syllables: ["his", "to", "ry"],
+              example: "History tells us about the past.", translation: "历史告诉我们过去的事情。",
+              memoryTip: "历史(history)是他的故事(his story)" },
+            { word: "geography", meaning: "地理", phonetic: "/dʒiˈɒɡrəfi/", syllables: ["ge", "og", "ra", "phy"],
+              example: "Geography teaches us about the Earth.", translation: "地理教我们关于地球的知识。",
+              memoryTip: "地理(geography)研究地球(geo)" },
+            { word: "biology", meaning: "生物", phonetic: "/baɪˈɒlədʒi/", syllables: ["bi", "ol", "o", "gy"],
+              example: "We study plants and animals in biology.", translation: "我们在生物学中学习植物和动物。",
+              memoryTip: "生物(biology)研究生命(bio)" },
+            
+            // 校园生活
+            { word: "library", meaning: "图书馆", phonetic: "/ˈlaɪbrəri/", syllables: ["li", "bra", "ry"],
+              example: "We borrow books from the library.", translation: "我们从图书馆借书。",
+              memoryTip: "图书馆(library)有很多书(book)" },
+            { word: "playground", meaning: "操场", phonetic: "/ˈpleɪɡraʊnd/", syllables: ["play", "ground"],
+              example: "Students play on the playground after class.", translation: "学生们课后在操场上玩耍。",
+              memoryTip: "操场(playground)是玩耍(play)的场地(ground)" },
+            { word: "canteen", meaning: "食堂", phonetic: "/kænˈtiːn/", syllables: ["can", "teen"],
+              example: "We have lunch in the school canteen.", translation: "我们在学校食堂吃午饭。",
+              memoryTip: "食堂(canteen)提供食物(can teen)" },
+            { word: "textbook", meaning: "教科书", phonetic: "/ˈtekstbʊk/", syllables: ["text", "book"],
+              example: "We use textbooks to study.", translation: "我们用教科书学习。",
+              memoryTip: "教科书(textbook)包含课文(text)" },
+            { word: "notebook", meaning: "笔记本", phonetic: "/ˈnəʊtbʊk/", syllables: ["note", "book"],
+              example: "I write notes in my notebook.", translation: "我在笔记本上写笔记。",
+              memoryTip: "笔记本(notebook)用于记笔记(note)" },
+            
+            // 活动
+            { word: "sports", meaning: "运动", phonetic: "/spɔːts/", syllables: ["sports"],
+              example: "We have sports class every Tuesday.", translation: "我们每周二有体育课。",
+              memoryTip: "运动(sports)让人健康" },
+            { word: "music", meaning: "音乐", phonetic: "/ˈmjuːzɪk/", syllables: ["mu", "sic"],
+              example: "I enjoy listening to music.", translation: "我喜欢听音乐。",
+              memoryTip: "音乐(music)让人放松" },
+            { word: "art", meaning: "美术", phonetic: "/ɑːt/", syllables: ["art"],
+              example: "We draw pictures in art class.", translation: "我们在美术课上画画。",
+              memoryTip: "美术(art)需要创造力" },
+            { word: "computer", meaning: "电脑", phonetic: "/kəmˈpjuːtər/", syllables: ["com", "pu", "ter"],
+              example: "We learn computer skills in IT class.", translation: "我们在信息技术课上学电脑技能。",
+              memoryTip: "电脑(computer)用于计算(compute)" },
+            { word: "homework", meaning: "家庭作业", phonetic: "/ˈhəʊmwɜːk/", syllables: ["home", "work"],
+              example: "I finish my homework after school.", translation: "我放学后完成家庭作业。",
+              memoryTip: "家庭作业(homework)是在家(home)完成的工作(work)" }
+            // 可以继续添加更多单词
+        ];
+
+        // 词根数据库
+        const rootDatabase = {
+            "port": {meaning: "携带", examples: ["transport", "portable", "export"]},
+            "ject": {meaning: "投掷", examples: ["project", "reject", "inject"]},
+            "spect": {meaning: "看", examples: ["inspect", "respect", "spectator"]},
+            "rupt": {meaning: "打破", examples: ["interrupt", "rupture", "bankrupt"]},
+            "dict": {meaning: "说", examples: ["dictionary", "predict", "contradict"]},
+            "graph": {meaning: "写", examples: ["autograph", "graphic", "biography"]},
+            "bio": {meaning: "生命", examples: ["biology", "biography", "biosphere"]},
+            "tele": {meaning: "远距离", examples: ["telephone", "television", "telescope"]},
+            "phon": {meaning: "声音", examples: ["telephone", "microphone", "symphony"]},
+            "scope": {meaning: "观察", examples: ["microscope", "telescope", "periscope"]}
+        };
+
+        // 学习统计
+        const learningStats = {
+            reviewed: 0,
+            correct: 0,
+            wrong: 0,
+            combo: 0,
+            masteredWords: [],
+            get progress() {
+                return Math.min(100, Math.floor((this.masteredWords.length / wordData.length) * 100));
+            }
+        };
+
+        // DOM元素
+        const wordDisplay = document.getElementById('wordDisplay');
+        const meaning = document.getElementById('meaning');
+        const phonetic = document.getElementById('phonetic');
+        const syllablesContainer = document.getElementById('syllables');
+        const memoryTip = document.getElementById('memoryTip');
+        const exampleSentence = document.getElementById('exampleSentence');
+        const exampleTranslation = document.getElementById('exampleTranslation');
+        const speakWordBtn = document.getElementById('speakWordBtn');
+        const speakSentenceBtn = document.getElementById('speakSentenceBtn');
+        const newWordBtn = document.getElementById('newWordBtn');
+        const checkBtn = document.getElementById('checkBtn');
+        const feedback = document.getElementById('feedback');
+        const wordInput = document.getElementById('wordInput');
+        const suggestions = document.getElementById('suggestions');
+        const starsContainer = document.getElementById('starsContainer');
+        const achievementBadge = document.getElementById('achievementBadge');
+        const comboCounter = document.getElementById('comboCounter');
+        const progressFill = document.getElementById('progressFill');
+        const rootAnalysis = document.getElementById('rootAnalysis');
+        const rootAnalysisContent = document.getElementById('rootAnalysisContent');
+        
+        // 统计元素
+        const reviewedCount = document.getElementById('reviewedCount');
+        const correctCount = document.getElementById('correctCount');
+        const wrongCount = document.getElementById('wrongCount');
+        const progressElem = document.getElementById('progress');
+        
+        // 当前单词
+        let currentWord = null;
+        let currentStage = 1;
+        
+        // 初始化
+        function init() {
+            // 加载单词
+            loadRandomWord();
+            
+            // 设置事件监听
+            setupEventListeners();
+            
+            // 更新统计显示
+            updateStats();
+            
+            // 自动播放单词和例句
+            setTimeout(() => {
+                speakText(currentWord.word);
+                setTimeout(() => speakText(currentWord.example), 1500);
+            }, 500);
+        }
+
+        // 随机加载单词
+        function loadRandomWord() {
+            // 排除当前单词和已掌握的单词
+            const availableWords = wordData.filter(word => 
+                !currentWord || 
+                (word.word !== currentWord.word && 
+                 !learningStats.masteredWords.includes(word.word))
+            );
+            
+            if (availableWords.length === 0) {
+                // 所有单词都已复习
+                wordDisplay.textContent = "恭喜！";
+                meaning.textContent = "你已完成所有单词复习";
+                phonetic.textContent = "";
+                syllablesContainer.innerHTML = "";
+                exampleSentence.textContent = "继续保持学习！";
+                exampleTranslation.textContent = "";
+                return;
+            }
+            
+            const randomIndex = Math.floor(Math.random() * availableWords.length);
+            currentWord = availableWords[randomIndex];
+            renderWord();
+            clearFeedback();
+            generateSuggestions();
+            wordInput.value = '';
+            wordInput.focus();
+            
+            // 自动播放单词和例句
+            setTimeout(() => {
+                speakText(currentWord.word);
+                setTimeout(() => speakText(currentWord.example), 1500);
+            }, 500);
+        }
+
+        // 渲染单词信息
+        function renderWord() {
+            wordDisplay.textContent = currentWord.word;
+            meaning.textContent = currentWord.meaning;
+            phonetic.textContent = currentWord.phonetic;
+            exampleSentence.textContent = currentWord.example;
+            exampleTranslation.textContent = currentWord.translation;
+            memoryTip.textContent = currentWord.memoryTip;
+            
+            // 渲染音节
+            syllablesContainer.innerHTML = '';
+            currentWord.syllables.forEach((syllable, index) => {
+                const span = document.createElement('span');
+                span.className = `syllable syllable-${(index % 3) + 1}`;
+                span.textContent = syllable;
+                syllablesContainer.appendChild(span);
+            });
+        }
+
+        // 生成拼写建议（首字母和音节提示）
+        function generateSuggestions() {
+            suggestions.innerHTML = '';
+            
+            if (!currentWord) return;
+            
+            // 首字母提示
+            const firstLetterSuggestion = document.createElement('div');
+            firstLetterSuggestion.className = 'suggestion';
+            firstLetterSuggestion.textContent = `开头字母: ${currentWord.word[0]}`;
+            firstLetterSuggestion.addEventListener('click', () => {
+                wordInput.value = currentWord.word[0];
+            });
+            suggestions.appendChild(firstLetterSuggestion);
+            
+            // 音节数量提示
+            const syllablesSuggestion = document.createElement('div');
+            syllablesSuggestion.className = 'suggestion';
+            syllablesSuggestion.textContent = `有 ${currentWord.syllables.length} 个音节`;
+            syllablesSuggestion.addEventListener('click', () => {
+                animateSyllables();
+            });
+            suggestions.appendChild(syllablesSuggestion);
+            
+            // 总长度提示
+            const lengthSuggestion = document.createElement('div');
+            lengthSuggestion.className = 'suggestion';
+            lengthSuggestion.textContent = `共 ${currentWord.word.length} 个字母`;
+            suggestions.appendChild(lengthSuggestion);
+        }
+        
+        // 音节动画效果
+        function animateSyllables() {
+            const syllables = document.querySelectorAll('.syllable');
+            syllables.forEach((syllable, index) => {
+                setTimeout(() => {
+                    syllable.style.transform = 'scale(1.2)';
+                    syllable.style.boxShadow = '0 5px 15px rgba(0, 0, 0, 0.2)';
+                    
+                    setTimeout(() => {
+                        syllable.style.transform = 'scale(1)';
+                        syllable.style.boxShadow = 'none';
+                    }, 500);
+                }, index * 300);
+            });
+        }
+
+        // 检查答案
+        function checkAnswer() {
+            const userAnswer = wordInput.value.trim().toLowerCase();
+            const correctAnswer = currentWord.word.toLowerCase();
+            
+            learningStats.reviewed++;
+            
+            if (userAnswer === correctAnswer) {
+                feedback.textContent = "✓ 拼写正确！太棒了！⭐";
+                feedback.className = "feedback correct";
+                wordDisplay.classList.add('correct');
+                learningStats.correct++;
+                learningStats.combo++;
+                
+                // 将单词加入已掌握列表
+                if (!learningStats.masteredWords.includes(currentWord.word)) {
+                    learningStats.masteredWords.push(currentWord.word);
+                }
+                
+                // 创建星星庆祝动画
+                createStars();
+                
+                // 显示成就徽章
+                showAchievement();
+                
+                // 隐藏词根分析
+                rootAnalysis.style.display = 'none';
+            } else {
+                feedback.textContent = `✗ 再试一次！`;
+                feedback.className = "feedback incorrect";
+                wordDisplay.classList.add('incorrect');
+                learningStats.wrong++;
+                learningStats.combo = 0;
+                
+                // 显示词根分析
+                showRootAnalysis();
+            }
+            
+            updateStats();
+            
+            // 延迟1.5秒后加载新单词
+            setTimeout(() => {
+                // 只有在答对时才自动进入下一个单词
+                if (userAnswer === correctAnswer) {
+                    loadRandomWord();
+                }
+            }, 1500);
+        }
+        
+        // 显示词根分析
+        function showRootAnalysis() {
+            rootAnalysis.style.display = 'block';
+            rootAnalysisContent.innerHTML = '';
+            
+            const rootsFound = [];
+            
+            // 在词根数据库中查找匹配
+            for (const root in rootDatabase) {
+                if (currentWord.word.includes(root)) {
+                    rootsFound.push(root);
+                    const rootInfo = rootDatabase[root];
+                    const rootItem = document.createElement('div');
+                    rootItem.className = 'root-item';
+                    rootItem.innerHTML = `
+                        <span class="root-name">${root}</span>: ${rootInfo.meaning}
+                        <div class="root-examples">例: ${rootInfo.examples.join(", ")}</div>
+                    `;
+                    rootAnalysisContent.appendChild(rootItem);
+                }
+            }
+            
+            if (rootsFound.length === 0) {
+                rootAnalysisContent.innerHTML = '<div class="root-item">此单词没有常见词根，试试记忆技巧吧！</div>';
+            }
+        }
+        
+        // 创建星星动画
+        function createStars() {
+            starsContainer.innerHTML = '';
+            const colors = ['#ffeb3b', '#ff9800', '#f44336', '#4caf50', '#2196f3'];
+            
+            for (let i = 0; i < 15; i++) {
+                const star = document.createElement('div');
+                star.className = 'star';
+                star.innerHTML = '⭐';
+                star.style.fontSize = `${Math.random() * 40 + 20}px`;
+                star.style.left = `${Math.random() * 100}%`;
+                star.style.animationDelay = `${Math.random() * 0.5}s`;
+                star.style.color = colors[Math.floor(Math.random() * colors.length)];
+                
+                starsContainer.appendChild(star);
+            }
+            
+            // 3秒后清除星星
+            setTimeout(() => {
+                starsContainer.innerHTML = '';
+            }, 3000);
+        }
+        
+        // 显示成就徽章
+        function showAchievement() {
+            achievementBadge.style.display = "flex";
+            achievementBadge.innerHTML = getAchievementEmoji();
+            
+            setTimeout(() => {
+                achievementBadge.style.display = "none";
+            }, 2000);
+        }
+        
+        // 获取成就徽章表情
+        function getAchievementEmoji() {
+            const achievements = ["🏆", "🎯", "🌟", "💯", "🔥", "🚀"];
+            return achievements[Math.floor(Math.random() * achievements.length)];
+        }
+        
+        // 清除反馈
+        function clearFeedback() {
+            feedback.textContent = '';
+            feedback.className = "feedback";
+            wordDisplay.classList.remove('correct', 'incorrect');
+            rootAnalysis.style.display = 'none';
+        }
+        
+        // 更新统计显示
+        function updateStats() {
+            reviewedCount.textContent = learningStats.reviewed;
+            correctCount.textContent = learningStats.correct;
+            wrongCount.textContent = learningStats.wrong;
+            progressElem.textContent = `${learningStats.progress}%`;
+            comboCounter.textContent = `连击: ${learningStats.combo}`;
+            progressFill.style.width = `${learningStats.progress}%`;
+        }
+
+        // 语音朗读（优化清晰度和音量）
+        function speakText(text) {
+            // 停止任何正在进行的语音
+            if (window.speechSynthesis.speaking) {
+                window.speechSynthesis.cancel();
+            }
+            
+            const speech = new SpeechSynthesisUtterance(text);
+            speech.lang = 'en-US';
+            speech.rate = 0.8; // 稍慢一点，更清晰
+            speech.pitch = 1.2; // 提高音调，更童趣
+            speech.volume = 1.0; // 最大音量
+            
+            // 尝试获取更清晰的语音
+            const voices = window.speechSynthesis.getVoices();
+            const preferredVoices = voices.filter(voice => 
+                voice.lang === 'en-US' && 
+                voice.name.includes('Google') || 
+                voice.name.includes('Microsoft') || 
+                voice.name.includes('Samantha')
+            );
+            
+            if (preferredVoices.length > 0) {
+                speech.voice = preferredVoices[0];
+            }
+            
+            try {
+                // 在用户手势触发的处理程序中执行播放
+                window.speechSynthesis.speak(speech);
+            } catch (e) {
+                console.error("Speech synthesis error:", e);
+                feedback.textContent = "朗读功能需要用户交互触发，请确保在移动设备上点击了按钮！";
+                feedback.className = "feedback incorrect";
+            }
+        }
+
+        // 事件监听
+        function setupEventListeners() {
+            // 朗读单词按钮（移动端兼容）
+            speakWordBtn.addEventListener('click', () => {
+                speakText(currentWord.word);
+            });
+            
+            // 朗读例句按钮（移动端兼容）
+            speakSentenceBtn.addEventListener('click', () => {
+                speakText(currentWord.example);
+            });
+            
+            newWordBtn.addEventListener('click', () => {
+                loadRandomWord();
+            });
+            
+            checkBtn.addEventListener('click', checkAnswer);
+            
+            // 输入框的回车事件
+            wordInput.addEventListener('keypress', (e) => {
+                if (e.key === 'Enter') {
+                    checkAnswer();
+                }
+            });
+            
+            // 音节点击朗读
+            document.addEventListener('click', function(e) {
+                if (e.target.classList.contains('syllable')) {
+                    speakText(e.target.textContent);
+                }
+            });
+        }
+
+        // 检测浏览器是否支持语音合成
+        function detectSpeechSynthesis() {
+            if (!('speechSynthesis' in window)) {
+                alert("您的浏览器不支持语音朗读功能，请使用Chrome、Edge或Safari浏览器。");
+                speakWordBtn.disabled = true;
+                speakSentenceBtn.disabled = true;
+            }
+        }
+
+        // 初始化页面
+        window.onload = () => {
+            detectSpeechSynthesis();
+            init();
+        };
+    </script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+{
+  "name": "midschool-learning-system",
+  "version": "1.0.0",
+  "description": "English vocabulary learning system for middle school students",
+  "main": "src/learning-system.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "jest",
+    "lint": "eslint src/**/*.js",
+    "build": "webpack --mode production",
+    "dev": "webpack --mode development --watch"
+  },
+  "keywords": [
+    "education",
+    "vocabulary",
+    "learning",
+    "english",
+    "middle-school"
+  ],
+  "author": "Learning System Team",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^4.22.1",
+    "marked": "^5.1.1",
+    "pdf-parse": "^1.1.1",
+    "socket.io": "^4.7.2"
+  },
+  "devDependencies": {
+    "jest": "^29.6.2",
+    "eslint": "^8.47.0",
+    "webpack": "^5.88.0",
+    "webpack-cli": "^5.1.4"
+  }
+}
