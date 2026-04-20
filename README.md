@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ﻿# MidSchoolLearningSys
 
 ## 项目描述
@@ -20,3 +21,7 @@ C:\Users\Administrator\Documents\midSchoolLerningSys/
 ├── README.md
 └── ...
 \\\
+=======
+# test111
+hello 
+>>>>>>> 7b092a4fccb944c672442963b88ec3137a103f3e
