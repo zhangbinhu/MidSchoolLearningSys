@@ -13,7 +13,10 @@
         }
         
         body {
-            background: linear-gradient(135deg, #f0f8ff 0%, #e6f7ff 100%);
+            background:
+                radial-gradient(circle at top left, rgba(255, 214, 102, 0.35), transparent 28%),
+                radial-gradient(circle at top right, rgba(91, 192, 235, 0.28), transparent 30%),
+                linear-gradient(135deg, #f6fbff 0%, #eef6ff 45%, #fffdf7 100%);
             min-height: 100vh;
             padding: 12px;
             display: flex;
@@ -23,53 +26,76 @@
         }
         
         .container {
-            background: rgba(255, 255, 255, 0.95);
-            border-radius: 20px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            background: rgba(255, 255, 255, 0.92);
+            border-radius: 28px;
+            box-shadow: 0 18px 45px rgba(27, 84, 122, 0.12);
             width: 100%;
-            max-width: 500px;
-            padding: 15px;
+            max-width: 1100px;
+            padding: 20px;
             text-align: center;
             position: relative;
             overflow: hidden;
-            border: 1px solid #e0e0e0;
+            border: 1px solid rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+            z-index: 0;
+        }
+        
+        .container::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(255,255,255,0.65), transparent 45%);
+            pointer-events: none;
+            z-index: -1;
         }
         
         h1 {
-            color: #007aff;
+            color: #0f62fe;
             margin: 5px 0 10px;
-            font-size: 1.4rem;
-            font-weight: 600;
+            font-size: 1.55rem;
+            font-weight: 800;
             letter-spacing: -0.5px;
         }
         
         .stats {
-            display: flex;
-            justify-content: space-around;
-            margin: 5px 0 10px;
-            flex-wrap: wrap;
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 10px;
+            margin: 8px 0 12px;
         }
         
         .stat-box {
-            background: #f9f9f9;
-            border-radius: 12px;
-            padding: 6px 10px;
-            margin: 3px;
-            min-width: 80px;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-            border: 1px solid #eaeaea;
+            background: linear-gradient(180deg, #ffffff, #f8fbff);
+            border-radius: 16px;
+            padding: 10px 8px;
+            min-width: 0;
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.05);
+            border: 1px solid #e6eef7;
+            position: relative;
+        }
+        
+        .stat-box::after {
+            content: '';
+            position: absolute;
+            left: 12px;
+            right: 12px;
+            bottom: 8px;
+            height: 4px;
+            border-radius: 999px;
+            background: linear-gradient(90deg, rgba(15,98,254,0.2), rgba(255,196,61,0.25));
         }
         
         .stat-label {
-            font-size: 0.75rem;
-            color: #8e8e93;
+            font-size: 0.72rem;
+            color: #6b7280;
             margin-bottom: 2px;
+            font-weight: 600;
         }
         
         .stat-value {
-            font-size: 1.1rem;
-            font-weight: 600;
-            color: #1c1c1e;
+            font-size: 1.2rem;
+            font-weight: 800;
+            color: #102a43;
         }
         
         .correct-stat { color: #34c759; }
@@ -78,26 +104,30 @@
         .learning-steps {
             display: flex;
             justify-content: space-between;
-            margin: 15px auto;
-            width: 90%;
+            gap: 8px;
+            margin: 14px auto;
+            width: 100%;
+            flex-wrap: wrap;
         }
         
         .step {
-            padding: 8px 12px;
-            border-radius: 20px;
-            background: #e0e0e0;
-            flex: 1;
+            padding: 10px 12px;
+            border-radius: 999px;
+            background: #eff4fb;
+            flex: 1 1 140px;
             text-align: center;
-            margin: 0 5px;
             font-size: 0.9rem;
-            font-weight: bold;
-            transition: all 0.3s;
+            font-weight: 700;
+            transition: all 0.3s ease;
+            border: 1px solid #dbe7f5;
+            color: #475569;
         }
         
         .step.active {
-            background: #4CAF50;
+            background: linear-gradient(135deg, #16a34a, #22c55e);
             color: white;
             animation: pulse 1.5s infinite;
+            box-shadow: 0 8px 18px rgba(34, 197, 94, 0.24);
         }
         
         @keyframes pulse {
@@ -107,35 +137,66 @@
         }
         
         .word-card {
-            background: white;
-            border-radius: 16px;
-            padding: 15px;
+            background: linear-gradient(180deg, #ffffff, #fbfdff);
+            border-radius: 22px;
+            padding: 18px;
             margin: 10px 0;
-            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.05);
+            box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
             position: relative;
-            border: 1px solid #f0f0f0;
+            border: 1px solid #e6eef8;
+        }
+
+        .word-layout {
+            display: grid;
+            grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+            gap: 16px;
+            align-items: start;
+        }
+
+        .learning-panel {
+            display: grid;
+            gap: 12px;
+        }
+
+        .aux-panel {
+            display: grid;
+            gap: 12px;
+        }
+
+        .module-title {
+            text-align: left;
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: #0f172a;
+            margin-bottom: 8px;
+        }
+
+        .session-panel {
+            display: none;
         }
         
         .word-display {
-            font-size: 2.2rem;
-            font-weight: 700;
-            color: #1c1c1e;
-            margin: 10px 0;
+            font-size: clamp(2.2rem, 5vw, 3.4rem);
+            font-weight: 900;
+            color: #0f172a;
+            margin: 10px 0 6px;
             letter-spacing: 0.5px;
+            text-shadow: 0 2px 0 rgba(255,255,255,0.9);
         }
         
         .meaning {
-            font-size: 1.3rem;
-            color: #ff2d55;
+            font-size: clamp(1.2rem, 2.6vw, 1.65rem);
+            color: #ef4444;
             margin-bottom: 5px;
-            font-weight: 500;
+            font-weight: 700;
         }
         
         .phonetic {
-            color: #007aff;
+            color: #0f62fe;
             font-style: italic;
-            margin: 5px 0 10px;
+            margin: 5px 0 12px;
             font-size: 1rem;
+            font-weight: 600;
         }
         
         .syllables-container {
@@ -161,37 +222,39 @@
         .syllable-3 { background-color: #d6f5d6; color: #34c759; }
         
         .memory-tip {
-            background: #f9f9f9;
-            border-radius: 16px;
+            background: linear-gradient(135deg, #fff7e6, #fffdf4);
+            border-radius: 18px;
             padding: 15px;
             margin: 15px 0;
             text-align: left;
-            border-left: 4px solid #007aff;
+            border: 1px solid #fde68a;
+            border-left: 6px solid #f59e0b;
         }
         
         .memory-tip h3 {
-            color: #007aff;
+            color: #b45309;
             margin-bottom: 8px;
-            font-size: 1.1rem;
+            font-size: 1.05rem;
         }
         
         .memory-tip p {
             font-size: 1rem;
-            color: #1c1c1e;
-            line-height: 1.5;
+            color: #5b3410;
+            line-height: 1.6;
         }
         
         .example-section {
-            background: #f0f7ff;
-            border-radius: 16px;
+            background: linear-gradient(135deg, #eef7ff, #f8fbff);
+            border-radius: 18px;
             padding: 15px;
             margin: 15px 0;
             text-align: left;
+            border: 1px solid #dbeafe;
         }
         
         .example-title {
-            font-weight: 600;
-            color: #007aff;
+            font-weight: 700;
+            color: #0f62fe;
             margin-bottom: 8px;
             display: flex;
             align-items: center;
@@ -199,14 +262,14 @@
         }
         
         .example {
-            font-size: 1.3rem;
-            color: #333;
-            line-height: 1.5;
+            font-size: 1.18rem;
+            color: #22303f;
+            line-height: 1.6;
         }
         
         .example-translation {
-            font-size: 1.2rem;
-            color: #5856d6;
+            font-size: 1.08rem;
+            color: #6d28d9;
             margin-top: 6px;
             font-style: italic;
         }
@@ -218,24 +281,24 @@
             margin: 15px 0;
         }
         button {
-            background: #007aff;
+            background: linear-gradient(135deg, #0f62fe, #2f80ed);
             color: white;
             border: none;
-            padding: 10px;
-            border-radius: 12px;
+            padding: 11px;
+            border-radius: 14px;
             cursor: pointer;
             font-size: 0.95rem;
-            font-weight: 500;
+            font-weight: 700;
             transition: all 0.2s;
             display: flex;
             align-items: center;
             justify-content: center;
-            box-shadow: 0 4px 6px rgba(0, 122, 255, 0.2);
+            box-shadow: 0 10px 18px rgba(15, 98, 254, 0.22);
         }
         
         button:hover, button:active {
-            background: #0062cc;
-            transform: translateY(-2px);
+            background: linear-gradient(135deg, #0b53db, #2563eb);
+            transform: translateY(-2px) scale(1.01);
         }
         
         button.secondary {
@@ -489,6 +552,10 @@
             color: #15803d;
         }
 
+        .session-panel {
+            display: none;
+        }
+
         .feedback {
             font-weight: 600;
             font-size: 1.2rem;
@@ -584,30 +651,140 @@
         }
         
         .root-analysis {
-            background: #fff9c4;
-            border-radius: 16px;
-            padding: 15px;
+            background: linear-gradient(135deg, #fff8e6, #fffdf7);
+            border: 1px solid #fde68a;
+            border-radius: 20px;
+            padding: 16px;
             margin: 15px 0;
             text-align: left;
+            box-shadow: 0 10px 24px rgba(245, 158, 11, 0.10);
         }
         
         .root-analysis h3 {
-            color: #ff9500;
-            margin-bottom: 8px;
-            font-size: 1.1rem;
+            color: #92400e;
+            margin-bottom: 10px;
+            font-size: 1.05rem;
+        }
+        
+        .root-analysis-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 12px;
+            flex-wrap: wrap;
+        }
+        
+        .root-analysis-subtitle {
+            font-size: 0.86rem;
+            color: #7c2d12;
+            line-height: 1.55;
+        }
+        
+        .root-list {
+            display: grid;
+            gap: 10px;
         }
         
         .root-item {
-            margin-bottom: 10px;
-            padding: 10px;
             background: white;
-            border-radius: 12px;
-            border-left: 3px solid #ff9500;
+            border-radius: 16px;
+            border: 1px solid #fde68a;
+            border-left: 6px solid #f59e0b;
+            padding: 12px;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.04);
+        }
+        
+        .root-item-top {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+            align-items: center;
+            flex-wrap: wrap;
         }
         
         .root-name {
-            font-weight: bold;
-            color: #ff9500;
+            font-weight: 900;
+            color: #b45309;
+            font-size: 1.08rem;
+        }
+        
+        .root-meaning {
+            font-size: 0.92rem;
+            color: #475569;
+            margin-left: 8px;
+        }
+        
+        .root-breakdown {
+            margin-top: 8px;
+            font-size: 0.92rem;
+            color: #7c2d12;
+            line-height: 1.6;
+        }
+        
+        .root-label {
+            display: inline-block;
+            font-size: 0.74rem;
+            font-weight: 800;
+            color: #92400e;
+            background: #fffbeb;
+            border: 1px solid #fde68a;
+            padding: 2px 8px;
+            border-radius: 999px;
+            margin-right: 6px;
+        }
+        
+        .root-source-tag {
+            display: inline-block;
+            margin-top: 8px;
+            font-size: 0.74rem;
+            color: #92400e;
+            background: #fffbeb;
+            border: 1px solid #fde68a;
+            padding: 3px 8px;
+            border-radius: 999px;
+        }
+        
+        .root-chip-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-top: 8px;
+        }
+        
+        .root-chip {
+            background: linear-gradient(135deg, #fff7ed, #ffedd5);
+            color: #9a3412;
+            border: 1px solid #fdba74;
+            padding: 4px 10px;
+            border-radius: 999px;
+            font-size: 0.82rem;
+            font-weight: 700;
+        }
+
+        .root-family-box {
+            margin-top: 12px;
+            padding: 10px;
+            background: #fffdf7;
+            border: 1px dashed #f6c453;
+            border-radius: 14px;
+        }
+
+        .root-family-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 8px;
+        }
+
+        .root-family-pill {
+            background: linear-gradient(135deg, #fef3c7, #fde68a);
+            color: #92400e;
+            border: 1px solid #f59e0b;
+            padding: 5px 10px;
+            border-radius: 999px;
+            font-size: 0.82rem;
+            font-weight: 700;
         }
         
         .root-examples {
@@ -616,92 +793,125 @@
             margin-top: 5px;
         }
         
-        /* 移动端优化 */
+        /* 响应式优化：平板 / 手机 */
+        @media (max-width: 1024px) {
+            .word-layout {
+                grid-template-columns: 1fr;
+            }
+        }
+
         @media (max-width: 768px) {
             body {
                 padding: 10px;
                 font-size: 15px;
             }
-            
+
             .container {
                 padding: 15px;
-                border-radius: 20px;
+                border-radius: 22px;
             }
-            
+
             h1 {
-                font-size: 1.5rem;
+                font-size: 1.45rem;
                 margin: 8px 0 12px;
             }
-            
+
+            .stats {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
             .word-display {
-                font-size: 2rem;
+                font-size: 2.05rem;
             }
-            
+
             .meaning {
-                font-size: 1.3rem;
+                font-size: 1.25rem;
             }
-            
+
             button {
                 padding: 12px;
                 font-size: 0.95rem;
             }
-            
+
             .syllable {
                 padding: 7px 12px;
                 margin: 4px;
                 font-size: 1rem;
             }
-            
+
             .example {
-                font-size: 1.1rem;
+                font-size: 1.08rem;
             }
-            
+
             #wordInput {
                 padding: 12px 16px;
-                font-size: 1.1rem;
+                font-size: 1.05rem;
             }
-            
-            .stat-box {
-                min-width: 80px;
-                padding: 8px 10px;
-            }
-            
+
             .achievement-badge {
                 width: 45px;
                 height: 45px;
                 font-size: 1.6rem;
             }
+
+            .mode-tabs {
+                overflow-x: auto;
+                -webkit-overflow-scrolling: touch;
+            }
         }
-        
+
         @media (max-width: 480px) {
-            .btn-container {
-                grid-template-columns: 1fr;
+            .reverse-mode-card,
+            .root-analysis,
+            .scene-card,
+            .memory-tip,
+            .example-section,
+            .input-container {
+                padding: 10px;
+                margin: 8px 0;
             }
-            
+
+            .reverse-meaning-display {
+                font-size: 1.1rem;
+            }
+
             .word-display {
-                font-size: 1.8rem;
+                font-size: 1.85rem;
             }
-            
+
             .meaning {
-                font-size: 1.2rem;
+                font-size: 1.15rem;
             }
-            
-            .feedback {
-                font-size: 1.1rem;
+
+            .btn-container,
+            .speak-btn-row {
+                flex-direction: column;
+                align-items: stretch;
             }
-            
-            .syllable {
-                font-size: 0.9rem;
-                padding: 6px 10px;
+
+            button,
+            .mic-btn,
+            #checkBtn,
+            #speakWordBtn,
+            #newWordBtn {
+                width: 100%;
             }
-            
+
+            .suggestions {
+                justify-content: stretch;
+            }
+
+            .suggestion {
+                flex: 1 1 100%;
+                text-align: center;
+            }
+
             .stat-box {
-                min-width: 70px;
-                padding: 6px 8px;
+                padding: 8px 8px;
             }
-            
+
             .stat-value {
-                font-size: 1.1rem;
+                font-size: 1.05rem;
             }
         }
     </style>
@@ -743,69 +953,113 @@
             <div class="step" data-stage="3">3. 拼写挑战</div>
         </div>
         
-        <div style="margin: 10px 0; display: flex; justify-content: center; gap: 10px; align-items: center;">
+        <!--
+            单元训练入口：
+            - 这里保留“选择单元进行训练”，作为用户最明确的主入口。
+            - 它用于选择当前训练范围，帮助用户按单元逐步学习。
+            - 下方会话列表不再和它平级强调，而是作为辅助导航。
+
+            设计目标：
+            1) 降低“学习会话”和“单元筛选”的语义重复感。
+            2) 让用户先看到“我该练哪一单元”，再决定是否进入某个会话。
+            3) 让页面在手机和 PC 上都能清楚表达主次关系。
+        -->
+        <div class="unit-filter-row" style="margin: 10px 0; display: flex; justify-content: center; gap: 10px; align-items: center; flex-wrap: wrap;">
             <label for="unitSelect" style="font-weight: 500;">选择单元进行训练:</label>
-            <select id="unitSelect" style="padding: 6px 12px; border-radius: 8px; border: 1px solid #007aff; outline: none;">
+            <select id="unitSelect" style="padding: 6px 12px; border-radius: 8px; border: 1px solid #007aff; outline: none; min-width: 220px; max-width: 100%;">
                 <option value="all">所有单元 (All)</option>
             </select>
         </div>
+
+        <!--
+            当前学习会话由“单元选择”直接定义。
+            用户选择哪个单元，就进入哪个单元的训练上下文。
+            因此这里不再单独展示“学习会话”列表，避免与单元选择重复。
+        -->
         
-        <div class="word-card">
-            <div style="text-align: center; color: #8e8e93; font-size: 0.9rem; margin-bottom: 10px;" id="wordUnitInfo">七年级上 Starter Unit 1</div>
-            <div class="word-display" id="wordDisplay">word</div>
-            <div class="meaning" id="meaning">意思</div>
-            <div class="phonetic" id="phonetic">/音标/</div>
-            
-            <div class="syllables-container" id="syllables">
-                <span class="syllable syllable-1">音节</span>
-                <span class="syllable syllable-2">拆分</span>
-            </div>
-            
-            <!-- 短语搭配区 -->
-            <div class="collocation-section" id="collocationSection">
-                <div class="collocation-label">🔗 常见搭配</div>
-                <div class="collocation-chips" id="collocationChips"></div>
-            </div>
+        <div class="word-layout">
+            <div class="learning-panel">
+                <div class="word-card">
+                    <div style="text-align: center; color: #8e8e93; font-size: 0.9rem; margin-bottom: 10px;" id="wordUnitInfo">当前训练单元：所有单元</div>
+                    <div class="word-display" id="wordDisplay">word</div>
+                    <div class="meaning" id="meaning">意思</div>
+                    <div class="phonetic" id="phonetic">/音标/</div>
+                    
+                    <div class="syllables-container" id="syllables">
+                        <span class="syllable syllable-1">音节</span>
+                        <span class="syllable syllable-2">拆分</span>
+                    </div>
+                    
+                    <!-- 短语搭配区 -->
+                    <div class="collocation-section" id="collocationSection">
+                        <div class="collocation-label">🔗 常见搭配</div>
+                        <div class="collocation-chips" id="collocationChips"></div>
+                    </div>
 
-            <!-- 情景记忆卡片 -->
-            <div class="scene-card" id="sceneCard">
-                <div class="scene-title">🌟 情景联想</div>
-                <div class="scene-text" id="sceneText"></div>
-            </div>
+                    <!-- 情景记忆卡片 -->
+                    <div class="scene-card" id="sceneCard">
+                        <div class="scene-title">🌟 情景联想</div>
+                        <div class="scene-text" id="sceneText"></div>
+                    </div>
 
-            <div class="memory-tip">
-                <h3>记忆小贴士</h3>
-                <p id="memoryTip">记忆提示将显示在这里</p>
-            </div>
-            
-            <div class="example-section">
-                <div class="example-title">
-                    <span>例句</span>
-                    <button id="speakSentenceBtn" class="secondary" style="padding: 6px 12px; font-size: 0.9rem;">
-                        🎙️ 朗读例句
-                    </button>
+                    <div class="memory-tip">
+                        <h3>记忆小贴士</h3>
+                        <p id="memoryTip">记忆提示将显示在这里</p>
+                    </div>
+                    
+                    <div class="example-section">
+                        <div class="example-title">
+                            <span>例句</span>
+                            <button id="speakSentenceBtn" class="secondary" style="padding: 6px 12px; font-size: 0.9rem;">
+                                🎙️ 朗读例句
+                            </button>
+                        </div>
+                        <div class="example" id="exampleSentence">This is an example sentence.</div>
+                        <div class="example-translation" id="exampleTranslation">这是一个例句的翻译</div>
+                    </div>
+
+                    <!-- 跟读模式 -->
+                    <div class="speak-section" id="speakSection">
+                        <div class="collocation-label">🎤 跟读练习</div>
+                        <div class="speak-btn-row">
+                            <button class="mic-btn" id="micBtn">🎤 开始录音</button>
+                            <span style="font-size:0.8rem;color:#666">说出这个单词</span>
+                        </div>
+                        <div class="speak-result" id="speakResult"></div>
+                    </div>
+                    
+                    <div class="btn-container">
+                        <button id="speakWordBtn">
+                            🔊 朗读单词
+                        </button>
+                        <button id="newWordBtn" class="green">
+                            🔄 新单词
+                        </button>
+                    </div>
                 </div>
-                <div class="example" id="exampleSentence">This is an example sentence.</div>
-                <div class="example-translation" id="exampleTranslation">这是一个例句的翻译</div>
             </div>
 
-            <!-- 跟读模式 -->
-            <div class="speak-section" id="speakSection">
-                <div class="collocation-label">🎤 跟读练习</div>
-                <div class="speak-btn-row">
-                    <button class="mic-btn" id="micBtn">🎤 开始录音</button>
-                    <span style="font-size:0.8rem;color:#666">说出这个单词</span>
+            <div class="aux-panel">
+                <div class="input-container">
+                    <!-- 反向写作模式卡片 -->
+                    <div class="reverse-mode-card" id="reverseModeCard">
+                        <div class="reverse-mode-hint">👇 看中文意思，写出英文单词</div>
+                        <div class="reverse-meaning-display" id="reverseMeaningDisplay"></div>
+                    </div>
+
+                    <label for="wordInput" class="input-label" id="inputLabel">请拼写这个单词：</label>
+                    <input type="text" id="wordInput" placeholder="输入单词" autocapitalize="off" autocorrect="off">
+                    
+                    <div class="suggestions" id="suggestions"></div>
+                    
+                    <button id="checkBtn">✅ 检查答案</button>
+                    <div class="feedback" id="feedback"></div>
+                    
+                    <div class="root-analysis" id="rootAnalysis" style="display: none;">
+                        <h3>词根分析</h3>
+                        <div id="rootAnalysisContent"></div>
+                    </div>
                 </div>
-                <div class="speak-result" id="speakResult"></div>
-            </div>
-            
-            <div class="btn-container">
-                <button id="speakWordBtn">
-                    🔊 朗读单词
-                </button>
-                <button id="newWordBtn" class="green">
-                    🔄 新单词
-                </button>
             </div>
         </div>
 
@@ -816,6 +1070,7 @@
             <button class="mode-tab" data-mode="listen" id="tabListen">👂 听写</button>
         </div>
 
+        
         <div class="input-container">
             <!-- 反向写作模式卡片 -->
             <div class="reverse-mode-card" id="reverseModeCard">
@@ -841,26 +1096,78 @@
     <script>
         // 将原有的静态 wordData 替换为动态获取的数据容器
         let wordData = [];
+        let currentUnitSession = '';
 
-        // 词根数据库 (优化初中高频词汇)
+        // 词根数据库：前端兜底数据，优先使用 API 返回值，失败时回退到本地
         const rootDatabase = {
-            "port": {meaning: "携带", examples: ["airport", "report", "important"]},
-            "ject": {meaning: "投射", examples: ["subject", "project", "object"]},
-            "spect": {meaning: "看", examples: ["respect", "expect", "inspector"]},
-            "vis": {meaning: "看", examples: ["visit", "television", "advise"]},
-            "vid": {meaning: "看", examples: ["video", "provide"]},
-            "tract": {meaning: "拉", examples: ["attract", "tractor"]},
-            "form": {meaning: "形式", examples: ["uniform", "information"]},
-            "act": {meaning: "做", examples: ["action", "active", "actor"]},
-            "cover": {meaning: "覆盖", examples: ["discover", "recover"]},
-            "vent": {meaning: "来", examples: ["invent", "prevent"]},
-            "duc": {meaning: "引导", examples: ["education", "produce"]},
-            "press": {meaning: "压", examples: ["express", "pressure"]},
-            "sign": {meaning: "标记", examples: ["design", "signal"]},
-            "struct": {meaning: "建造", examples: ["instruction", "construction"]},
-            "dict": {meaning: "说", examples: ["dictionary", "predict"]},
-            "tele": {meaning: "远", examples: ["telephone", "television"]}
+            root: {
+                port: { meaning: "携带", examples: ["airport", "report", "important"] },
+                ject: { meaning: "投射", examples: ["subject", "project", "object"] },
+                spect: { meaning: "看", examples: ["respect", "expect", "inspector"] },
+                vis: { meaning: "看", examples: ["visit", "television", "advise"] },
+                vid: { meaning: "看", examples: ["video", "provide"] },
+                tract: { meaning: "拉", examples: ["attract", "tractor"] },
+                form: { meaning: "形式", examples: ["uniform", "information"] },
+                act: { meaning: "做", examples: ["action", "active", "actor"] },
+                cover: { meaning: "覆盖", examples: ["discover", "recover"] },
+                vent: { meaning: "来", examples: ["invent", "prevent"] },
+                duc: { meaning: "引导", examples: ["education", "produce"] },
+                press: { meaning: "压", examples: ["express", "pressure"] },
+                sign: { meaning: "标记", examples: ["design", "signal"] },
+                struct: { meaning: "建造", examples: ["instruction", "construction"] },
+                dict: { meaning: "说", examples: ["dictionary", "predict"] },
+                tele: { meaning: "远", examples: ["telephone", "television"] },
+                wonder: { meaning: "惊奇 / 惊讶", examples: ["wonder", "wonderful", "wondering"] },
+                gram: { meaning: "写、记录", examples: ["program", "diagram", "telegram"] }
+            },
+            affix: {
+                un: { meaning: "不、非", examples: ["unhappy", "unusual", "unfair"] },
+                re: { meaning: "再、重新", examples: ["review", "rewrite", "rebuild"] },
+                in: { meaning: "进入、在……里", examples: ["inside", "invite", "include"] },
+                dis: { meaning: "分开、不", examples: ["discover", "disagree", "dislike"] },
+                pre: { meaning: "在前、预先", examples: ["preview", "prepare", "predict"] },
+                mis: { meaning: "错误地", examples: ["mistake", "misunderstand", "mislead"] },
+                ful: { meaning: "充满的", examples: ["wonderful", "helpful", "careful"] },
+                less: { meaning: "没有", examples: ["homeless", "careless", "hopeless"] },
+                able: { meaning: "能……的", examples: ["readable", "comfortable", "usable"] },
+                er: { meaning: "表人或比较级后缀", examples: ["teacher", "player", "bigger"] },
+                ly: { meaning: "地；具有……地", examples: ["quickly", "safely", "friendly"] },
+                ment: { meaning: "行为或结果", examples: ["movement", "enjoyment", "development"] },
+                ness: { meaning: "状态或性质", examples: ["happiness", "kindness", "darkness"] }
+            }
         };
+
+        const WORD_FAMILY_RULES = [
+            { type: 'root', value: 'wonder' },
+            { type: 'root', value: 'tele' },
+            { type: 'root', value: 'spect' },
+            { type: 'root', value: 'struct' },
+            { type: 'root', value: 'press' },
+            { type: 'root', value: 'tract' },
+            { type: 'root', value: 'dict' },
+            { type: 'root', value: 'port' },
+            { type: 'root', value: 'vent' },
+            { type: 'root', value: 'cover' },
+            { type: 'root', value: 'duc' },
+            { type: 'root', value: 'ject' },
+            { type: 'root', value: 'form' },
+            { type: 'root', value: 'sign' },
+            { type: 'root', value: 'act' },
+            { type: 'root', value: 'gram' },
+            { type: 'affix', value: 'ment' },
+            { type: 'affix', value: 'ness' },
+            { type: 'affix', value: 'un' },
+            { type: 'affix', value: 're' },
+            { type: 'affix', value: 'dis' },
+            { type: 'affix', value: 'pre' },
+            { type: 'affix', value: 'mis' },
+            { type: 'affix', value: 'able' },
+            { type: 'affix', value: 'less' },
+            { type: 'affix', value: 'ful' },
+            { type: 'affix', value: 'ly' },
+            { type: 'affix', value: 'er' },
+            { type: 'affix', value: 'in' }
+        ];
 
         // 学习统计
         const learningStats = {
@@ -907,6 +1214,7 @@
         // 当前单词
         let currentWord = null;
         let currentStage = 1;
+        let currentMode = 'spell'; // spell | reverse | listen
         
         // 初始化
         async function init() {
@@ -921,7 +1229,6 @@
                     throw new Error('网络请求失败');
                 }
                 const serverWords = await response.json();
-                
                 // 数据映射适配：将服务器返回的 JSON 数据结构映射为前端组件需要的数据结构
                 wordData = serverWords.map(item => {
                     // 如果没有提供 syllables（音节），则根据 phonics 进行简单的拆分，或者将单词作为一个整体
@@ -959,8 +1266,10 @@
                      unitSelect.appendChild(option);
                  });
 
+                currentUnitSession = unitSelect.value;
+
                 // 加载单词
-                loadRandomWord();
+                loadNextWord(true);
                 
                 // 设置事件监听
                 setupEventListeners();
@@ -975,44 +1284,49 @@
             }
         }
 
-        // 随机加载单词
-        function loadRandomWord() {
+        function getFilteredSessionWords() {
             const selectedUnit = unitSelect.value;
-            
-            // 排除当前单词和已掌握的单词，并根据选中的单元进行过滤
-             const availableWords = wordData.filter(word => {
-                 const uName = word.unit ? word.unit : "(未分类)";
-                 const wordUnitStr = `${word.grade} - ${uName}`;
-                 const matchesUnit = selectedUnit === 'all' || wordUnitStr === selectedUnit;
-                 const isNotCurrent = !currentWord || word.word !== currentWord.word;
-                 const isNotMastered = !learningStats.masteredWords.includes(word.word);
-                 return matchesUnit && isNotCurrent && isNotMastered;
-             });
+            currentUnitSession = selectedUnit;
+            return wordData.filter(word => {
+                const uName = word.unit ? word.unit : "(未分类)";
+                const wordUnitStr = `${word.grade} - ${uName}`;
+                const matchesUnit = selectedUnit === 'all' || wordUnitStr === selectedUnit;
+                const isNotMastered = !learningStats.masteredWords.includes(word.word);
+                return matchesUnit && isNotMastered;
+            });
+        }
+
+        // 随机加载单词
+        function loadNextWord(forceCurrentSessionReset = false) {
+            if (forceCurrentSessionReset) {
+            }
+
+            const availableWords = getFilteredSessionWords();
             
             if (availableWords.length === 0) {
-                // 所有单词都已复习
                 wordDisplay.textContent = "恭喜！";
                 wordUnitInfo.textContent = "";
-                meaning.textContent = selectedUnit === 'all' ? "你已完成所有单词复习" : `你已完成【${selectedUnit}】的所有单词复习`;
+                meaning.textContent = unitSelect.value === 'all' ? "你已完成所有单词复习" : `你已完成【${unitSelect.value}】的所有单词复习`;
                 phonetic.textContent = "";
                 syllablesContainer.innerHTML = "";
                 exampleSentence.textContent = "继续保持学习！";
                 exampleTranslation.textContent = "";
+                currentWord = null;
                 return;
             }
-            
-            const randomIndex = Math.floor(Math.random() * availableWords.length);
-            currentWord = availableWords[randomIndex];
+
+            currentWord = availableWords[0];
             renderWord();
             clearFeedback();
             generateSuggestions();
             wordInput.value = '';
             wordInput.focus();
             
-            // 自动播放单词和例句
             setTimeout(() => {
                 speakText(currentWord.word);
-                setTimeout(() => speakText(currentWord.example), 1500);
+                if (currentWord.example) {
+                    setTimeout(() => speakText(currentWord.example), 1500);
+                }
             }, 500);
         }
 
@@ -1144,85 +1458,301 @@
 
         // 检查答案
         function checkAnswer() {
+            if (!currentWord) {
+                feedback.textContent = '请先选择一个单词';
+                feedback.className = 'feedback incorrect';
+                return;
+            }
+
             const userAnswer = wordInput.value.trim().toLowerCase();
             const correctAnswer = currentWord.word.toLowerCase();
+            const isCorrect = userAnswer === correctAnswer;
+            const encouragements = [
+                '太棒了，你又拿下一分！',
+                '你已经很接近正确答案啦！',
+                '真聪明，继续保持！',
+                '哇，这个单词被你记住了！',
+                '非常好，学习进步看得见！'
+            ];
+            const gentlePrompts = [
+                '没关系，我们一起再看一遍它的样子。',
+                '别着急，拆开来想一想会更容易。',
+                '再试一次，你已经找到方向了。',
+                '错了也没关系，学习就是不断发现。',
+                '让我们用词根和例词再帮你记一次。'
+            ];
             
             learningStats.reviewed++;
             
-            if (userAnswer === correctAnswer) {
-                feedback.textContent = "✓ 拼写正确！太棒了！⭐";
+            if (isCorrect) {
+                feedback.textContent = `✓ ${encouragements[Math.floor(Math.random() * encouragements.length)]}`;
                 feedback.className = "feedback correct";
                 wordDisplay.classList.add('correct');
                 learningStats.correct++;
                 learningStats.combo++;
                 
-                // 将单词加入已掌握列表
                 if (!learningStats.masteredWords.includes(currentWord.word)) {
                     learningStats.masteredWords.push(currentWord.word);
                 }
                 
-                // 创建星星庆祝动画
                 createStars();
-                
-                // 显示成就徽章
                 showAchievement();
-                
-                // 隐藏词根分析
                 rootAnalysis.style.display = 'none';
             } else {
-                feedback.textContent = `✗ 再试一次！`;
+                feedback.textContent = `✗ ${gentlePrompts[Math.floor(Math.random() * gentlePrompts.length)]} 正确答案是 ${currentWord.word}`;
                 feedback.className = "feedback incorrect";
                 wordDisplay.classList.add('incorrect');
                 learningStats.wrong++;
                 learningStats.combo = 0;
-                
-                // 显示词根分析
                 showRootAnalysis();
             }
             
             updateStats();
             
-            // 延迟1.5秒后加载新单词
             setTimeout(() => {
-                // 只有在答对时才自动进入下一个单词
-                if (userAnswer === correctAnswer) {
-                    loadRandomWord();
-                }
-            }, 1500);
+                loadNextWord();
+            }, 1200);
         }
         
-        // 显示词根分析
-        function showRootAnalysis() {
-            rootAnalysis.style.display = 'block';
-            rootAnalysisContent.innerHTML = '';
-            
-            const rootsFound = [];
-            
-            // 在词根数据库中查找匹配
-            for (const root in rootDatabase) {
-                if (currentWord.word.includes(root)) {
-                    rootsFound.push(root);
-                    const rootInfo = rootDatabase[root];
-                    
-                    const chipsHtml = rootInfo.examples.map(ex => `<span class="root-chip">${ex}</span>`).join('');
-                    
-                    const rootItem = document.createElement('div');
-                    rootItem.className = 'root-item';
-                    rootItem.innerHTML = `
-                        <div style="margin-bottom: 5px;">
-                            <span class="root-name">${root}</span> 
-                            <span style="color: #555; font-size: 0.9em;">(含义: ${rootInfo.meaning})</span>
-                        </div>
-                        <div style="font-size: 0.85em; color: #666;">同词根联想记：</div>
-                        <div class="root-chips">${chipsHtml}</div>
-                    `;
-                    rootAnalysisContent.appendChild(rootItem);
+        async function fetchRootInfo(kind, value) {
+            try {
+                const response = await fetch(`/api/roots/${encodeURIComponent(value)}`);
+                if (!response.ok) throw new Error('root api failed');
+                return await response.json();
+            } catch (error) {
+                const local = rootDatabase[kind]?.[value];
+                return local ? { root: value, source: 'local-fallback', kind, ...local } : null;
+            }
+        }
+
+        function splitWordSmart(word) {
+            const normalized = String(word || '').toLowerCase();
+            const matchedRules = WORD_FAMILY_RULES
+                .filter(rule => normalized.includes(rule.value))
+                .sort((a, b) => b.value.length - a.value.length);
+
+            if (matchedRules.length) {
+                const pieces = [];
+                let cursor = normalized;
+                matchedRules.forEach(rule => {
+                    if (cursor.includes(rule.value) && !pieces.some(p => p.value === rule.value)) {
+                        pieces.push(rule);
+                    }
+                });
+                return pieces;
+            }
+
+            const fallbackPieces = normalized.match(/[a-z]{2,}/g) || [];
+            if (!fallbackPieces.length) return [{ type: 'segment', value: normalized }];
+
+            const heuristic = fallbackPieces[0].match(/(?:tion|sion|ment|ness|ful|less|able|ly|er|est|un|re|dis|pre|mis|in|im|over|under|sub|trans|tele|port|spect|struct|press|dict|form|act|cover|vent|duc|ject|tract|gram|wonder)/g);
+            if (heuristic && heuristic.length) {
+                return heuristic.map(value => ({ type: 'heuristic', value }));
+            }
+
+            return fallbackPieces.map(value => ({ type: 'segment', value }));
+        }
+
+        function findWordAssociations(word) {
+            const normalized = String(word || '').toLowerCase();
+            const hits = [];
+            const rootHints = new Set();
+            const affixHints = new Set();
+            const familyWords = new Set([normalized]);
+
+            Object.entries(rootDatabase.root).forEach(([root, info]) => {
+                if (normalized.includes(root)) {
+                    hits.push({ kind: 'root', value: root, info });
+                    rootHints.add(root);
+                    (info.examples || []).forEach(example => familyWords.add(example.toLowerCase()));
                 }
+            });
+
+            Object.entries(rootDatabase.affix).forEach(([affix, info]) => {
+                if (normalized.startsWith(affix) || normalized.endsWith(affix) || normalized.includes(affix)) {
+                    hits.push({ kind: 'affix', value: affix, info });
+                    affixHints.add(affix);
+                    (info.examples || []).forEach(example => familyWords.add(example.toLowerCase()));
+                }
+            });
+
+            const splitPieces = splitWordSmart(word);
+            splitPieces.forEach(piece => {
+                const pieceLower = piece.value.toLowerCase();
+                Object.entries(rootDatabase.root).forEach(([root, info]) => {
+                    if (root !== pieceLower && info.examples?.some(ex => ex.toLowerCase().includes(pieceLower))) {
+                        rootHints.add(root);
+                    }
+                });
+                Object.entries(rootDatabase.affix).forEach(([affix, info]) => {
+                    if (affix !== pieceLower && info.examples?.some(ex => ex.toLowerCase().includes(pieceLower))) {
+                        affixHints.add(affix);
+                    }
+                });
+            });
+
+            return {
+                hits,
+                rootHints: Array.from(rootHints),
+                affixHints: Array.from(affixHints),
+                splitPieces,
+                familyWords: Array.from(familyWords)
+            };
+        }
+
+        function renderRootCard(rootInfo, kind = 'root') {
+            const card = document.createElement('div');
+            card.className = 'root-item';
+
+            const sourceLabel = rootInfo.source === 'local-fallback' ? '本地兜底' : (rootInfo.source || 'api');
+            const examples = rootInfo.examples || [];
+            const titleLabel = kind === 'affix' ? '词缀' : '词根';
+            const familyWords = (rootInfo.familyWords || examples).slice(0, 6);
+
+            card.innerHTML = `
+                <div class="root-item-top">
+                    <div>
+                        <span class="root-name">${rootInfo.root}</span>
+                        <span class="root-meaning">含义：${rootInfo.meaning}</span>
+                    </div>
+                    <span class="root-source-tag">${titleLabel} · ${sourceLabel}</span>
+                </div>
+                <div class="root-breakdown">
+                    <span class="root-label">拆解提示</span>${kind === 'affix' ? '这是一个常见前后缀，可帮助判断词性和语义方向。' : '当前单词中包含这个词根，可帮助快速推断词义方向。'}
+                    <br>
+                    <span class="root-label">联想记忆</span>建议把下列同源词一起记：
+                </div>
+                <div class="root-chip-list"></div>
+                <div class="root-family-box">
+                    <span class="root-label">词族扩展</span>
+                    <div class="root-family-grid"></div>
+                </div>
+            `;
+
+            const chipList = card.querySelector('.root-chip-list');
+            if (!examples.length) {
+                chipList.innerHTML = '<span class="root-chip">暂无例词</span>';
+            } else {
+                examples.forEach(example => {
+                    const chip = document.createElement('button');
+                    chip.type = 'button';
+                    chip.className = 'root-chip';
+                    chip.textContent = example;
+                    chip.title = `朗读 ${example}`;
+                    chip.addEventListener('click', () => speakText(example));
+                    chipList.appendChild(chip);
+                });
             }
+
+            const familyGrid = card.querySelector('.root-family-grid');
+            familyWords.forEach(item => {
+                const bubble = document.createElement('span');
+                bubble.className = 'root-family-pill';
+                bubble.textContent = item;
+                familyGrid.appendChild(bubble);
+            });
+
+            return card;
+        }
+
+        function renderSplitPreview(word) {
+            const pieces = splitWordSmart(word);
+            return pieces.map(piece => `<span class="root-chip">${piece.value}</span>`).join('');
+        }
+
+        // 显示词根分析
+        async function showRootAnalysis() {
+            rootAnalysis.style.display = 'block';
+            const splitPreview = renderSplitPreview(currentWord.word);
+            rootAnalysisContent.innerHTML = `
+                <div class="root-analysis-header">
+                    <div>
+                        <h3>词根分析</h3>
+                        <div class="root-analysis-subtitle">先看拆解，再看词族，最后看例词。这样孩子更容易建立“单词像一家人”的概念。</div>
+                    </div>
+                </div>
+                <div class="root-list"><div class="root-item">正在加载词根解析...</div></div>
+            `;
             
-            if (rootsFound.length === 0) {
-                rootAnalysisContent.innerHTML = '<div class="root-item">此单词没有常见词根，试试记忆技巧吧！</div>';
+            const analysis = findWordAssociations(currentWord.word);
+            const rootList = document.createElement('div');
+            rootList.className = 'root-list';
+            rootAnalysisContent.innerHTML = '';
+            rootAnalysisContent.insertAdjacentHTML('beforeend', `
+                <div class="root-item">
+                    <div class="root-item-top">
+                        <div>
+                            <span class="root-name">拆解预览</span>
+                            <span class="root-meaning">${currentWord.word}</span>
+                        </div>
+                        <span class="root-source-tag">程序拆分 + 关联扩展</span>
+                    </div>
+                    <div class="root-breakdown">
+                        <span class="root-label">拆分结果</span>${splitPreview || '<span class="root-chip">暂无拆分</span>'}
+                        <br>
+                        <span class="root-label">扩展思路</span>若本地词根识别不完整，会自动尝试关联词根、词缀和程序启发式拆分，并补充词族联想。
+                    </div>
+                </div>
+            `);
+            rootAnalysisContent.appendChild(rootList);
+
+            if (analysis.familyWords.length) {
+                const familyBox = document.createElement('div');
+                familyBox.className = 'root-item';
+                familyBox.innerHTML = `
+                    <div class="root-item-top">
+                        <div>
+                            <span class="root-name">词族花园</span>
+                            <span class="root-meaning">把单词记成一家人</span>
+                        </div>
+                        <span class="root-source-tag">联想扩展</span>
+                    </div>
+                    <div class="root-breakdown">
+                        <span class="root-label">可联想的家族词</span>这些词和当前单词有相同的词根或词缀感觉，适合一起记：
+                    </div>
+                    <div class="root-family-box">
+                        <div class="root-family-grid"></div>
+                    </div>
+                `;
+                const familyGrid = familyBox.querySelector('.root-family-grid');
+                analysis.familyWords.slice(0, 8).forEach(item => {
+                    const pill = document.createElement('span');
+                    pill.className = 'root-family-pill';
+                    pill.textContent = item;
+                    familyGrid.appendChild(pill);
+                });
+                rootList.appendChild(familyBox);
             }
+
+            if (analysis.hits.length) {
+                analysis.hits.forEach(hit => {
+                    fetchRootInfo(hit.kind, hit.value).then(info => {
+                        if (info) rootList.appendChild(renderRootCard(info, hit.kind));
+                    });
+                });
+            } else {
+                rootList.innerHTML = '<div class="root-item">未找到明确词根，已启用联想拆分，可继续结合例句和同类词记忆。</div>';
+            }
+
+            const expansion = document.createElement('div');
+            expansion.className = 'root-item';
+            expansion.innerHTML = `
+                <div class="root-item-top">
+                    <div>
+                        <span class="root-name">联想扩展</span>
+                        <span class="root-meaning">帮助孩子把单词“想成一个家族”</span>
+                    </div>
+                    <span class="root-source-tag">扩展联想</span>
+                </div>
+                <div class="root-breakdown">
+                    <span class="root-label">关联词根</span>${analysis.rootHints.length ? analysis.rootHints.map(r => `<span class="root-chip">${r}</span>`).join('') : '<span class="root-chip">暂无</span>'}
+                    <br>
+                    <span class="root-label">关联词缀</span>${analysis.affixHints.length ? analysis.affixHints.map(a => `<span class="root-chip">${a}</span>`).join('') : '<span class="root-chip">暂无</span>'}
+                    <br>
+                    <span class="root-label">词族扩展</span>${analysis.familyWords.length ? analysis.familyWords.slice(0, 8).map(w => `<span class="root-chip">${w}</span>`).join('') : '<span class="root-chip">暂无</span>'}
+                </div>
+            `;
+            rootList.appendChild(expansion);
         }
         
         // 创建星星动画
@@ -1274,12 +1804,17 @@
         
         // 更新统计显示
         function updateStats() {
+            const activeCount = getFilteredSessionWords().length || wordData.length;
             reviewedCount.textContent = learningStats.reviewed;
             correctCount.textContent = learningStats.correct;
             wrongCount.textContent = learningStats.wrong;
             progressElem.textContent = `${learningStats.progress}%`;
             comboCounter.textContent = `连击: ${learningStats.combo}`;
-            progressFill.style.width = `${learningStats.progress}%`;
+            progressFill.style.width = `${Math.min(100, Math.floor((learningStats.masteredWords.length / activeCount) * 100))}%`;
+            const unitInfo = document.getElementById('wordUnitInfo');
+            if (unitInfo) {
+                unitInfo.textContent = currentUnitSession && currentUnitSession !== 'all' ? `当前训练单元：${currentUnitSession}` : '当前训练单元：所有单元';
+            }
         }
 
         // 语音朗读（优化清晰度和音量）
@@ -1322,16 +1857,16 @@
         function setupEventListeners() {
             // 朗读单词按钮（移动端兼容）
             speakWordBtn.addEventListener('click', () => {
-                speakText(currentWord.word);
+                if (currentWord) speakText(currentWord.word);
             });
             
             // 朗读例句按钮（移动端兼容）
             speakSentenceBtn.addEventListener('click', () => {
-                speakText(currentWord.example);
+                if (currentWord?.example) speakText(currentWord.example);
             });
             
             newWordBtn.addEventListener('click', () => {
-                loadRandomWord();
+                loadNextWord();
             });
             
             checkBtn.addEventListener('click', checkAnswer);
@@ -1345,11 +1880,10 @@
             
             // 单元选择器事件
             unitSelect.addEventListener('change', () => {
-                // 当切换单元时，清除当前状态并加载新单词
                 currentWord = null;
                 clearFeedback();
                 wordInput.value = '';
-                loadRandomWord();
+                loadNextWord(true);
             });
             
             // 音节点击朗读
@@ -1360,7 +1894,6 @@
             });
 
             // ===== 模式切换 =====
-            let currentMode = 'spell'; // spell | reverse | listen
             const modeTabs = document.querySelectorAll('.mode-tab');
             const reverseModeCard = document.getElementById('reverseModeCard');
             const reverseMeaningDisplay = document.getElementById('reverseMeaningDisplay');
@@ -1374,7 +1907,6 @@
                     currentMode = tab.dataset.mode;
 
                     if (currentMode === 'reverse') {
-                        // 看意思写单词：隐藏单词，显示中文意思
                         reverseModeCard.style.display = 'block';
                         speakSection.style.display = 'none';
                         inputLabel.textContent = '根据中文意思，写出英文单词：';
@@ -1384,18 +1916,14 @@
                             phonetic.textContent = '';
                         }
                     } else if (currentMode === 'listen') {
-                        // 听写模式：隐藏单词，自动播放
                         reverseModeCard.style.display = 'none';
                         speakSection.style.display = 'block';
                         inputLabel.textContent = '听完发音后，写出你听到的单词：';
                         if (currentWord) {
-                            wordDisplay.textContent = '🔊 听音辨词';
-                            phonetic.textContent = '';
-                            meaning.textContent = '';
+                            renderWord();
                             setTimeout(() => speakText(currentWord.word), 300);
                         }
                     } else {
-                        // 普通拼写：显示全部
                         reverseModeCard.style.display = 'none';
                         speakSection.style.display = 'none';
                         inputLabel.textContent = '请拼写这个单词：';
@@ -1407,7 +1935,7 @@
             // ===== 麦克风跟读 (Web Speech Recognition) =====
             const micBtn = document.getElementById('micBtn');
             const speakResult = document.getElementById('speakResult');
-            if (micBtn && 'webkitSpeechRecognition' in window || 'SpeechRecognition' in window) {
+            if (micBtn && ('webkitSpeechRecognition' in window || 'SpeechRecognition' in window)) {
                 const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
                 let recognition = null;
 

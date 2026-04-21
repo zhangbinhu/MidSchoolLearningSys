@@ -9,6 +9,25 @@ const path = require('path');
 const dataStore = require('./data-store');
 const LearningSystem = require('./learning-system');
 
+const LOCAL_ROOT_DICTIONARY = {
+    port: { meaning: '携带', examples: ['airport', 'report', 'important'] },
+    ject: { meaning: '投射', examples: ['subject', 'project', 'object'] },
+    spect: { meaning: '看', examples: ['respect', 'expect', 'inspector'] },
+    vis: { meaning: '看', examples: ['visit', 'television', 'advise'] },
+    vid: { meaning: '看', examples: ['video', 'provide'] },
+    tract: { meaning: '拉', examples: ['attract', 'tractor'] },
+    form: { meaning: '形式', examples: ['uniform', 'information'] },
+    act: { meaning: '做', examples: ['action', 'active', 'actor'] },
+    cover: { meaning: '覆盖', examples: ['discover', 'recover'] },
+    vent: { meaning: '来', examples: ['invent', 'prevent'] },
+    duc: { meaning: '引导', examples: ['education', 'produce'] },
+    press: { meaning: '压', examples: ['express', 'pressure'] },
+    sign: { meaning: '标记', examples: ['design', 'signal'] },
+    struct: { meaning: '建造', examples: ['instruction', 'construction'] },
+    dict: { meaning: '说', examples: ['dictionary', 'predict'] },
+    tele: { meaning: '远', examples: ['telephone', 'television'] }
+};
+
 const app = express();
 app.use(cors());
 app.use(express.json());
@@ -98,20 +117,42 @@ async function bootstrap() {
         // Get all learning sessions
         app.get('/api/sessions', (req, res) => {
             const { grade } = req.query;
-            let sessions;
-            if (grade) {
-                sessions = learningSystem.getSessionsByGrade(grade);
-            } else {
-                sessions = Array.from(learningSystem.sessions.values());
-            }
+            const sessions = grade
+                ? learningSystem.getSessionsByGrade(grade)
+                : learningSystem.getAllSessions();
             res.json(sessions);
+        });
+
+        // Get root/word-family explanations from a professional-friendly local source
+        app.get('/api/roots/:root', (req, res) => {
+            const root = String(req.params.root || '').trim().toLowerCase();
+            if (!root) {
+                return res.status(400).json({ error: 'Root is required' });
+            }
+
+            const rootInfo = LOCAL_ROOT_DICTIONARY[root];
+            if (!rootInfo) {
+                return res.status(404).json({ error: 'Root not found' });
+            }
+
+            res.json({
+                root,
+                source: 'local-fallback',
+                ...rootInfo
+            });
         });
 
         // Get session by ID
         app.get('/api/sessions/:id', (req, res) => {
-            const session = learningSystem.sessions.get(req.params.id);
+            const session = learningSystem.getSession(req.params.id);
             if (!session) return res.status(404).json({ error: 'Session not found' });
             res.json(session);
+        });
+
+        app.get('/api/sessions/:id/word/:index', (req, res) => {
+            const word = learningSystem.getWordBySession(req.params.id, Number(req.params.index));
+            if (!word) return res.status(404).json({ error: 'Word not found in session' });
+            res.json(word);
         });
 
         // Get learning statistics

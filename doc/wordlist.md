@@ -352,12 +352,12 @@
 | 七年级上 | Unit 9 | lesson | /'lesn/ | n. | 课;一节课 | l-e-s-s-o-n | 🧠 画面记：课→lesson | learn a lesson；lesson plan；teach a lesson | I've got a piano lesson later today. | 今天晚些时候我有一堂钢琴课。 |
 | 七年级上 | Unit 9 | hour | /'auə/ | n. | 小时 | h-ou-r | ⏰ 小时→hour | an hour；half an hour；per hour | It took us under an hour. | 这事花了我们不到一小时。 |
 | 七年级下 | Unit 1 Can you play the guitar | guitar | /gɪ'tɑː/ | n. | .吉他 | g-u-i-t-ar | 🧠 画面记：.吉他→guitar | play the guitar；electric guitar；acoustic guitar | He played some wah-wah guitar. | 他弹了一会儿哇哇吉他。 |
-| 七年级下 | Unit 1 Can you play the guitar | join. | /dʒɒɪn/ | v. | 参加;加入 | j-o-i-n | 🧠 画面记：参加→join. | join hands；join in；join hands with | How do these two pieces join? | 这两件东西怎样接合呢？ |
-| 七年级下 | Unit 1 Can you play the guitar | dan.ce | /dɑːns/ | v. | 跳舞;舞蹈 | d-a-n-c-e | 🧠 画面记：跳舞→dan.ce |  |  |  |
+| 七年级下 | Unit 1 Can you play the guitar | join | /dʒɒɪn/ | v. | 参加;加入 | j-o-i-n | 🧠 画面记：参加→join | join hands；join in；join hands with | How do these two pieces join? | 这两件东西怎样接合呢？ |
+| 七年级下 | Unit 1 Can you play the guitar | dance | /dɑːns/ | v. | 跳舞;舞蹈 | d-a-n-c-e | 🧠 画面记：跳舞→dance |  |  |  |
 | 七年级下 | Unit 1 Can you play the guitar | swim | /swɪm/ | v. | 游泳 | s-w-i-m | 🧠 画面记：游泳→swim | in the swim；sink or swim；have a swim | I had a swim to cool down. | 我游了泳，凉快凉快。 |
-| 七年级下 | Unit 1 Can you play the guitar | sin.g | /sɪŋ/ | v. | 唱;唱歌 | s-i-ng | 🧠 画面记：唱→sin.g |  |  |  |
+| 七年级下 | Unit 1 Can you play the guitar | sing | /sɪŋ/ | v. | 唱;唱歌 | s-i-ng | 🧠 画面记：唱→sing |  |  |  |
 | 七年级下 | Unit 1 Can you play the guitar | chess | /tʃes/ | n. | 国际象棋 | ch-e-s-s | 🧠 画面记：国际象棋→chess | play chess；chinese chess；chess game | Chess is not a game of chance. | 国际象棋不是靠运气取胜的。 |
-| 七年级下 | Unit 1 Can you play the guitar | pain.t | /peɪnt/ | v. | 画画 | p-ai-n-t | 🧠 画面记：画画→pain.t |  |  |  |
+| 七年级下 | Unit 1 Can you play the guitar | paint | /peɪnt/ | v. | 画画 | p-ai-n-t | 🧠 画面记：画画→paint |  |  |  |
 | 七年级下 | Unit 1 Can you play the guitar | piano | /pɪ'ænəʊ/ | n. | 钢琴 | p-i-a-n-o | 🧠 画面记：钢琴→piano | play the piano；piano music；play piano | The piano was in good condition. | 这台钢琴状况良好。 |
 | 七年级下 | Unit 1 Can you play the guitar | drum | /drʌm/ | n. | 喇叭 | d-r-u-m | 🧠 画面记：喇叭→drum | drum up；drum tower；drum for | When you beat the drum, you feel good. | 当你击鼓时，你感觉良好。 |
 | 七年级下 | Unit 1 Can you play the guitar | violin | /vaɪə'lɪn/ | n. | 小提琴 | v-i-o-l-i-n | 🧠 画面记：小提琴→violin | violin concerto；violin concertos | Lizzie used to play the violin. | 莉齐过去常拉小提琴。 |
@@ -371,11 +371,11 @@
 | 七年级下 | Unit 1 Can you play the guitar | talk | /tɔːk/ | v. | n.说话;谈话 | t-a-l-k | 🧠 画面记：n.说话→talk | talk about；talk to oneself；talk with | They talk about it endlessly. | 他们无休止地谈论这件事情。 |
 | 七年级下 | Unit 1 Can you play the guitar | also | /'ɔːlsəʊ/ | ad. | v.也;而且 | a-l-s-o | 🧠 画面记：v.也→also | but also；as also；see also | He also trilled his r's. | 他发“r”音时，声音也抖动了一下。 |
 | 七年级下 | Unit 1 Can you play the guitar | people | /'piːp(ə)l/ | n. | .人; 人们 | p-e-o-p-l-e | 🧠 画面记：.人→people | many people；some people；other people | The people rose in revolt. | 人民奋起反抗。 |
-| 七年级下 | Unit 1 Can you play the guitar | cen.ter | /'sentə/ | n(=cen. | tre)中心，中央 | c-e-n-t-er | 🧠 画面记：tre)中心，中央→cen.ter |  |  |  |
+| 七年级下 | Unit 1 Can you play the guitar | center | /'sentə/ | n(=cen. | tre)中心，中央 | c-e-n-t-er | 🧠 画面记：tre)中心，中央→center |  |  |  |
 | 七年级下 | Unit 1 Can you play the guitar | home | /həʊm/ | n. | 家，活动本部. | h-o-m-e (magic e) | 🧠 画面记：家，活动本部.→home | at home；home and abroad；at home and abroad | He staggered home, drunk. | 他喝醉酒，踉跄着回了家。 |
 | 七年级下 | Unit 1 Can you play the guitar | today | /tə'deɪ/ | ad. | v.在今天 | t-o-d-ay | ⏰ v.在今天→today | usa today；what day is today；english today | She's much better today. | 她今天好多了。 |
 | 七年级下 | Unit 1 Can you play the guitar | make | /meɪk/ | v. | 使或为;制造 | m-a-k-e (magic e) | 🧠 画面记：使或为→make | make sure；make up；make full use of | Four quarters make a whole. | 四个四分之一构成一个整体。 |
-| 七年级下 | Unit 1 Can you play the guitar | weekend. | /wiːk'end/ | n. | 周末 | w-ee-k-e-n-d | ⏰ 周末→weekend. | last weekend；at the weekend；over the weekend | I went home for the weekend. | 我回家过周末了。 |
+| 七年级下 | Unit 1 Can you play the guitar | weekend | /wiːk'end/ | n. | 周末 | w-ee-k-e-n-d | ⏰ 周末→weekend | last weekend；at the weekend；over the weekend | I went home for the weekend. | 我回家过周末了。 |
 | 七年级下 | Unit 1 Can you play the guitar | teach | /tiːtʃ/ | v. | 教，讲授 | t-ea-ch | 🧠 画面记：教，讲授→teach | teach oneself；teach english；teach school | Could you teach me to do that? | 你能教我干那活儿吗？ |
 | 七年级下 | Unit 2 What time do you go to school | usually | /'juʒuəli/ | ad. | v.通常 | u-s-u-a-l-l-y | 🧠 画面记：v.通常→usually | 同义: [object Object],[object Object] | She usually wears long skirts. | 她通常穿长裙。 |
 | 七年级下 | Unit 2 What time do you go to school | up | /ʌp/ | ad. | v. 向上 | u-p | 📍 v. 向上→up | up with；up in；up and down | Eighty horses trotted up. | 80匹马小跑上来。 |
@@ -397,7 +397,7 @@
 | 七年级下 | Unit 2 What time do you go to school | quarter | /'kwɔːtə/ | n. | 一刻钟; 四分之一 | qu-ar-t-er | 🧠 画面记：一刻钟→quarter | first quarter；fourth quarter；a quarter of | The moon is in its first quarter. | 月亮正处于上弦。 |
 | 七年级下 | Unit 2 What time do you go to school | homework | /'həʊmwɜːk/ | n. | 家庭作业 | h-o-m-e-w-or-k | 🏫 家庭作业→homework | do my homework；do homework；do your homework | How much homework do you get? | 你有多少家庭作业？ |
 | 七年级下 | Unit 2 What time do you go to school | run | /rʌn/ | v. | 跑;奔 | r-u-n | 🧠 画面记：跑→run | in the long run；long run；run in | 'Run!' he shouted. | “跑！”他大喊一声。 |
-| 七年级下 | Unit 2 What time do you go to school | clean. | /kliːn/ | v. | 打扫;弄干净;adj.干净的 | c-l-ea-n | 🧠 画面记：打扫→clean. | clean up；clean water；clean energy | Scrub the vegetables clean. | 把蔬菜刷洗干净。 |
+| 七年级下 | Unit 2 What time do you go to school | clean | /kliːn/ | v. | 打扫;弄干净;adj.干净的 | c-l-ea-n | 🧠 画面记：打扫→clean | clean up；clean water；clean energy | Scrub the vegetables clean. | 把蔬菜刷洗干净。 |
 | 七年级下 | Unit 2 What time do you go to school | quickly | /'kwɪklɪ/ | ad. | v.很快的 | qu-i-ck-l-y | 🧠 画面记：v.很快的→quickly | as quickly as possible | The room was filling quickly. | 房间很快就挤满了人。 |
 | 七年级下 | Unit 2 What time do you go to school | either | /'aɪðə/ | ad. | v.或者;也 | e-i-th-er | 🧠 画面记：v.或者→either | either of；either or | Pete can't go and I can't either. | 皮特不能去，我也不能。 |
 | 七年级下 | Unit 2 What time do you go to school | lot | /lɒt/ | pron. | . 大量;许多 | l-o-t | 🧠 画面记：. 大量→lot | a lot of；lots of；a lot of money | Gosh, there's a lot of noise. | 天哪，有好多噪音呀。 |
@@ -405,13 +405,13 @@
 | 七年级下 | Unit 2 What time do you go to school | life | /laɪf/ | n. | 生活，生存 | l-i-f-e (magic e) | 🧠 画面记：生活，生存→life | in life；service life；daily life | The operation saved her life. | 手术挽救了她的生命。 |
 | 七年级下 | Unit 3 How do you get to school | train | /treɪn/ | 火车 2. | bus 公交车 | t-r-ai-n | 🧠 画面记：训练，培养→train | train of thought；by train；train station | The train got in late. | 火车晚点到达。 |
 | 七年级下 | Unit 3 How do you get to school | ride | /raɪd/ | v. | 骑n.旅 | r-i-d-e (magic e) | 🧠 画面记：& v. 骑，乘→ride | ride on；ride comfort；go for a ride | Do you want a ride? Jump in. | 你想搭车吗？快上来吧。 |
-| 七年级下 | Unit 3 How do you get to school | rode. | /rəʊd/ | ridden. | ['rɪdn.] | r-o-d-e (magic e) | 🧠 画面记：['rɪdn.]→rode. |  | I rode bareheaded. | 我骑车时没戴帽子。 |
+| 七年级下 | Unit 3 How do you get to school | rode | /rəʊd/ | ridden. | ['rɪdn.] | r-o-d-e (magic e) | 🧠 画面记：['rɪdn.]→rode |  | I rode bareheaded. | 我骑车时没戴帽子。 |
 | 七年级下 | Unit 3 How do you get to school | ropeway | /'rop,we/ | n. | 索道空中缆索 | r-o-p-e-w-ay | 🧠 画面记：索道空中缆索→ropeway | aerial ropeway | Welcome to take Yuping Ropeway! | 欢迎乘坐玉屏索道！ |
 | 七年级下 | Unit 3 How do you get to school | year | /jɪə/ | n. | 年;年度;岁 | y-ea-r | 🧠 画面记：年→year | last year；new year；next year | The year was 1840. | 那是1840年。 |
 | 七年级下 | Unit 4 Don’t eat in class | outside | /aʊt'saɪd/ | ad. | v.在外面adj.外面的 | ou-t-s-i-d-e | 📍 v.在外面adj.外面的→outside | outside of；inside and outside；on the outside | It's freezing cold outside. | 外面极为寒冷。 |
 | 七年级下 | Unit 4 Don’t eat in class | before | /bɪ'fɔː/ | prep. | conj在…以前ad v.以前 | b-e-f-or-e (magic e) | 🧠 画面记：conj在…以前ad v.以前→before | before and after；than before；as before | We left before daybreak. | 我们是在黎明前出发的。 |
 | 七年级下 | Unit 5 What do you like pandas | tiger | /'taɪgə/ | n. | 老虎 | t-i-g-er | 🐾 老虎→tiger | tiger woods；paper tiger；bengal tiger | The tiger is native to India. | 这种虎产于印度。 |
-| 七年级下 | Unit 5 What do you like pandas | elephan.t | /'elɪf(ə)n.t/ | n. | 大象 | e-l-e-ph-a-n-t | 🐾 大象→elephan.t |  |  |  |
+| 七年级下 | Unit 5 What do you like pandas | elephant | /'elɪf(ə)n.t/ | n. | 大象 | e-l-e-ph-a-n-t | 🐾 大象→elephant |  |  |  |
 | 七年级下 | Unit 5 What do you like pandas | koala | /kəʊ'ɑːlə/ | n. | 树袋熊 | k-oa-l-a | 🧠 画面记：树袋熊→koala | koala bear | The koala likes to fly a kite. | 无尾熊喜欢放风筝。 |
 | 七年级下 | Unit 5 What do you like pandas | panda | /'pændə/ | n. | 熊猫 | p-a-n-d-a | 🐾 熊猫→panda | giant panda | The panda is a shy creature. | 熊猫是一种胆小的动物。 |
 | 七年级下 | Unit 5 What do you like pandas | lion | /'laɪən/ | n. | 狮子 | l-i-o-n | 🐾 狮子→lion | lion dance；sea lion；great lion | A lion is a dangerous animal. | 狮子是猛兽。 |
@@ -446,7 +446,7 @@
 | 七年级下 | Unit 6 I’m watching TV | movie | /'muːvɪ/ | n. | 电影 | m-o-v-i-e | 🧠 画面记：电影→movie | movie star；movie theater；see a movie | It's a really neat movie. | 这真是一部极好的电影。 |
 | 七年级下 | Unit 6 I’m watching TV | just | /dʒʌst/ | adv. | 只是;恰好 | j-u-s-t | 🧠 画面记：只是→just | just like；just as；just because | She just won't relax. | 她就是不放松。 |
 | 七年级下 | Unit 6 I’m watching TV | house | /haʊs/ | n. | 房子 | h-ou-s-e (magic e) | 🧠 画面记：房子→house | white house；in the house；publishing house | The house faces north. | 这房子朝北。 |
-| 七年级下 | Unit 6 I’m watching TV | drin.k | /drɪŋk/ | v. | 喝 n..饮料 | d-r-i-n-k | 🧠 画面记：喝 n..饮料→drin.k |  |  |  |
+| 七年级下 | Unit 6 I’m watching TV | drink | /drɪŋk/ | v. | 喝 n..饮料 | d-r-i-n-k | 🧠 画面记：喝 n..饮料→drink |  |  |  |
 | 七年级下 | Unit 6 I’m watching TV | tea | /tiː/ | n. | 茶;茶叶 | t-ea | 🧠 画面记：茶→tea | green tea；cup of tea；black tea | There's hardly any tea left. | 没有剩什么茶了。 |
 | 七年级下 | Unit 6 I’m watching TV | tomorrow | /tə'mɒrəʊ/ | ad. | v.在明天 | t-o-m-or-r-ow | ⏰ v.在明天→tomorrow | tomorrow morning；tomorrow afternoon；tomorrow is another day | Can you call back tomorrow? | 明天你能回电话吗？ |
 | 七年级下 | Unit 6 I’m watching TV | pool | /puːl/ | n. | (复数pools) 游 泳池 | p-oo-l | 🧠 画面记：(复数pools) 游 泳池→pool | swimming pool；molten pool；oil pool | Does the hotel have a pool? | 这家旅馆有没有游泳池？ |

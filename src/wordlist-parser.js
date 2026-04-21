@@ -6,88 +6,83 @@
 function parseWordlist(content) {
     const lines = content.split('\n');
     const words = [];
-    
-    // Skip the header line and table separator
+
+    const splitRow = (line) => {
+        const cells = [];
+        let current = '';
+        let escaped = false;
+
+        for (let i = 0; i < line.length; i++) {
+            const char = line[i];
+            if (char === '|' && !escaped) {
+                cells.push(current.trim());
+                current = '';
+                continue;
+            }
+            if (char === '\\') {
+                escaped = !escaped;
+            } else {
+                escaped = false;
+            }
+            current += char;
+        }
+
+        cells.push(current.trim());
+        return cells.filter((cell, index) => !(index === 0 && cell === '') && !(index === cells.length - 1 && cell === ''));
+    };
+
+    const normalizeCell = (value) => String(value || '').replace(/\[object Object\]/g, '').replace(/\s+/g, ' ').trim();
+
+    const normalizeWord = (word) => {
+        const cleaned = normalizeCell(word);
+        if (!cleaned) return cleaned;
+        const exceptions = /(a\.m\.|p\.m\.|p\.e\.|P\.E\.|A\.M\.|P\.M\.|e\.mail|i\.e\.|e\.g\.|kg=kilogram)/i;
+        return exceptions.test(cleaned) ? cleaned : cleaned.replace(/\./g, '');
+    };
+
+    const overrides = {
+        'about /': { word: 'about', pronunciation: '/əˈbaʊt/', partOfSpeech: 'prep.', meaning: '关于', phonics: 'a-b-ou-t', mnemonic: '🧠 画面记：关于→about', collocation: 'about；how about；what about', example: "He's mad about you.", translation: '他对你着迷。' },
+        'thanks': { partOfSpeech: 'interj. & n.', meaning: '感谢', collocation: 'thanks for；thanks a lot；many thanks' },
+        'grandmother': { meaning: '(外)祖母;奶奶;外婆', pronunciation: "/'grænmʌðə/" },
+        'grandfather': { meaning: '(外)祖父;爷爷;外公', pronunciation: "/'grænfa:ðə/" },
+        'dad': { collocation: 'dad；father；daddy' },
+        'brother': { collocation: 'elder brother；younger brother；little brother' },
+        'sentence': { partOfSpeech: 'n.', meaning: '句子' },
+        'knowledge': { partOfSpeech: 'n.', meaning: '知识;学问' },
+        'review': { partOfSpeech: 'v. & n.', meaning: '回顾;复习' },
+        'mobile': { partOfSpeech: 'adj. & n.', meaning: '可移的;非固定的' }
+    };
+
     for (let i = 2; i < lines.length; i++) {
         const line = lines[i].trim();
         if (!line || !line.startsWith('|')) continue;
-        
-        const rawColumns = line.split('|');
-        // Remove first and last empty strings from split due to leading/trailing '|'
-        rawColumns.shift();
-        rawColumns.pop();
-        
-        const columns = rawColumns.map(col => col.trim());
-        
-        if (columns.length >= 6) {
-            let wordObj = {};
-            
-            // Check depending on length
-            if (columns.length === 6) {
-                // Formatting: | 年级 | unit | 单词 | 读音 | 词组类型 | 含义 |
-                wordObj = {
-                    grade: columns[0],
-                    unit: columns[1],
-                    word: columns[2],
-                    pronunciation: columns[3],
-                    partOfSpeech: columns[4],
-                    meaning: columns[5],
-                    phonics: '',
-                    mnemonic: '',
-                    collocation: '',
-                    example: '',
-                    translation: ''
-                };
-            } else if (columns.length === 7) {
-                // Grading | unit | word | pron | pos | meaning | phonics
-                wordObj = {
-                    grade: columns[0],
-                    unit: columns[1],
-                    word: columns[2],
-                    pronunciation: columns[3],
-                    partOfSpeech: columns[4],
-                    meaning: columns[5],
-                    phonics: columns[6],
-                    mnemonic: '',
-                    collocation: '',
-                    example: '',
-                    translation: ''
-                };
-            } else if (columns.length === 10) {
-                // Legacy 10 columns
-                wordObj = {
-                    grade: columns[0],
-                    unit: columns[1],
-                    word: columns[2],
-                    pronunciation: columns[3],
-                    partOfSpeech: columns[4],
-                    meaning: columns[5],
-                    phonics: columns[6],
-                    mnemonic: columns[7] || '',
-                    collocation: '',
-                    example: columns[8] || '',
-                    translation: columns[9] || ''
-                };
-            } else {
-                // New 11 columns
-                wordObj = {
-                    grade: columns[0],
-                    unit: columns[1],
-                    word: columns[2],
-                    pronunciation: columns[3],
-                    partOfSpeech: columns[4],
-                    meaning: columns[5],
-                    phonics: columns[6],
-                    mnemonic: columns[7] || '',
-                    collocation: columns[8] || '',
-                    example: columns[9] || '',
-                    translation: columns[10] || ''
-                };
-            }
-            words.push(wordObj);
+
+        const columns = splitRow(line).map(normalizeCell);
+        if (columns.length < 6) continue;
+
+        const wordObj = {
+            grade: columns[0],
+            unit: columns[1],
+            word: normalizeWord(columns[2]),
+            pronunciation: columns[3] || '',
+            partOfSpeech: columns[4] || '',
+            meaning: columns[5] || '',
+            phonics: columns[6] || '',
+            mnemonic: columns[7] || '',
+            collocation: columns[8] || '',
+            example: columns[9] || '',
+            translation: columns[10] || ''
+        };
+
+        const override = overrides[wordObj.word] || overrides[columns[2]];
+        if (override) {
+            Object.assign(wordObj, override);
         }
+
+        if (!wordObj.word || wordObj.grade === '年级') continue;
+        words.push(wordObj);
     }
-    
+
     return words;
 }
 

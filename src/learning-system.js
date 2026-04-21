@@ -20,21 +20,42 @@ class LearningSystem {
         };
     }
 
+    buildWordProfile(word) {
+        const segments = (word.phonics || '')
+            .split(/[-\s/]+/)
+            .map(part => part.trim())
+            .filter(Boolean);
+
+        const suggestions = [word.word?.[0], word.word?.slice(0, 2), String(word.word?.length || '')]
+            .filter(Boolean)
+            .map(text => ({ text }));
+
+        return {
+            ...word,
+            syllables: segments.length ? segments : [word.word],
+            memoryTip: word.mnemonic || `把 ${word.word} 和它的中文意思「${word.meaning}」联系起来。`,
+            reversePrompt: word.meaning,
+            suggestions,
+            examples: word.collocation ? word.collocation.split(/[;,；，]/).map(item => item.trim()).filter(Boolean) : []
+        };
+    }
+
     async initialize(words) {
         try {
             this.stats.totalWords = words.length;
-            this.sessions.clear(); // Clear existing if re-initializing
-            
-            const grouped = groupByGradeAndUnit(words);
-            
-            // Create learning sessions for each grade and unit
+            this.sessions.clear();
+            this.userProgress.clear();
+
+            const enrichedWords = words.map(word => this.buildWordProfile(word));
+            const grouped = groupByGradeAndUnit(enrichedWords);
+
             for (const [grade, units] of Object.entries(grouped)) {
                 for (const [unit, unitWords] of Object.entries(units)) {
                     const session = createLearningSession(unitWords, grade, unit);
                     this.sessions.set(session.id, session);
                 }
             }
-            
+
             console.log(`Learning system initialized with ${this.sessions.size} sessions`);
             return true;
         } catch (error) {
@@ -147,15 +168,32 @@ class LearningSystem {
     }
 
     getSessionStats() {
+        const totalAttempts = this.stats.correctAnswers + this.stats.wrongAnswers;
         return {
             totalSessions: this.sessions.size,
             completedSessions: this.stats.sessionsCompleted,
-            overallAccuracy: this.stats.correctAnswers / (this.stats.correctAnswers + this.stats.wrongAnswers) || 0
+            overallAccuracy: totalAttempts ? this.stats.correctAnswers / totalAttempts : 0
         };
     }
 
     getWordStats() {
         return { ...this.stats };
+    }
+
+    getSession(sessionId) {
+        return this.sessions.get(sessionId) || null;
+    }
+
+    getAllSessions() {
+        return Array.from(this.sessions.values());
+    }
+
+    getWordBySession(sessionId, wordIndex = 0) {
+        const session = this.sessions.get(sessionId);
+        if (!session || !session.words[wordIndex]) {
+            return null;
+        }
+        return session.words[wordIndex];
     }
 
     getSessionsByGrade(grade) {

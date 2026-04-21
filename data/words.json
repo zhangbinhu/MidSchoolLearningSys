@@ -1,18 +1,5 @@
 [
   {
-    "grade": "年级",
-    "unit": "unit",
-    "word": "单词",
-    "pronunciation": "读音",
-    "partOfSpeech": "词组类型",
-    "meaning": "含义",
-    "phonics": "自然拼读拆分(Phonics)",
-    "mnemonic": "符号/图像化联想",
-    "collocation": "短语搭配",
-    "example": "例句",
-    "translation": "例句翻译"
-  },
-  {
     "grade": "------",
     "unit": "------",
     "word": "------",
@@ -186,8 +173,8 @@
     "unit": "Starter Unit 1",
     "word": "thanks",
     "pronunciation": "/θæŋks/",
-    "partOfSpeech": "interj.",
-    "meaning": "&n. 感谢;",
+    "partOfSpeech": "interj. & n.",
+    "meaning": "感谢",
     "phonics": "th-a-nk-s (th=/θ/)",
     "mnemonic": "🎁 收到礼物→thanks",
     "collocation": "thanks for；thanks a lot；many thanks",
@@ -242,7 +229,7 @@
     "meaning": "这;这个",
     "phonics": "th-i-s (th=/ð/)",
     "mnemonic": "👇 指近处= this",
-    "collocation": "同义: [object Object]",
+    "collocation": "同义:",
     "example": "This tastes foul.",
     "translation": "这个味道很差。"
   },
@@ -307,7 +294,7 @@
     "meaning": "尺;直尺",
     "phonics": "r-ule-r (u=/u:/)",
     "mnemonic": "📏 直尺量长度=ruler",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "Excuse me, is this your ruler?",
     "translation": "打扰一下，这是你的尺子吗？"
   },
@@ -437,7 +424,7 @@
     "meaning": "(用于客气地请求或吩咐)请",
     "phonics": "pl-ea-se (ea=/i:/)",
     "mnemonic": "🙏 双手合十=please",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "One more, please!",
     "translation": "请再来一个！"
   },
@@ -632,7 +619,7 @@
     "meaning": "我的",
     "phonics": "m-y (y=/aɪ/)",
     "mnemonic": "🏷️ 我的标签=my",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "My sex life is my business.",
     "translation": "我的性生活是我的私事。"
   },
@@ -749,7 +736,7 @@
     "meaning": "她",
     "phonics": "sh-e (sh=/ʃ/)",
     "mnemonic": "👧 指女生=she",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "She doesn't work here, does she?",
     "translation": "她不在此地工作，对吧？"
   },
@@ -762,7 +749,7 @@
     "meaning": "他",
     "phonics": "h-e (e=/i:/)",
     "mnemonic": "👦 指男生=he",
-    "collocation": "同义: [object Object],[object Object],[object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,,,",
     "example": "He says he was framed.",
     "translation": "他说他是被诬陷的。"
   },
@@ -1097,7 +1084,7 @@
     "word": "grandmother",
     "pronunciation": "/'grænmʌðə/",
     "partOfSpeech": "n.",
-    "meaning": "(外)",
+    "meaning": "(外)祖母;奶奶;外婆",
     "phonics": "grand-moth-er (th=/ð/)",
     "mnemonic": "👵 头发花白的奶奶=grandmother",
     "collocation": "maternal grandmother",
@@ -1110,7 +1097,7 @@
     "word": "grandfather",
     "pronunciation": "/'grænfa:ðə/",
     "partOfSpeech": "n.",
-    "meaning": "(外)祖父;爷爷;",
+    "meaning": "(外)祖父;爷爷;外公",
     "phonics": "grand-fa-ther (th=/ð/)",
     "mnemonic": "👴 拄拐杖的爷爷=grandfather",
     "collocation": "grandfather clock；maternal grandfather",
@@ -1282,7 +1269,7 @@
     "meaning": "(外)祖父;爷爷;外公",
     "phonics": "grand-pa (a=/æ/)",
     "mnemonic": "👴 “grand”家族+pa=爸爸→爷爷/外公",
-    "collocation": "同义: [object Object]",
+    "collocation": "同义:",
     "example": "We'll buy Grandpa a new one.",
     "translation": "我们会给爷爷买一个新的。"
   },
@@ -1321,7 +1308,7 @@
     "meaning": "(外)祖母;奶奶;外婆;",
     "phonics": "grand-ma",
     "mnemonic": "👵 ma=妈妈→grandma=外婆/奶奶",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "Grandma was from Scotland.",
     "translation": "奶奶来自苏格兰。"
   },
@@ -1334,7 +1321,7 @@
     "meaning": "爸爸",
     "phonics": "d-a-d (a=/æ/)",
     "mnemonic": "👨 dad=爸爸的口语",
-    "collocation": "同义: [object Object],[object Object],[object Object],[object Object],[object Object]",
+    "collocation": "dad；father；daddy",
     "example": "Hi, Dad—can you put Nicky on?",
     "translation": "您好，爸爸。您让尼基接电话好吗？"
   },
@@ -1516,7 +1503,7 @@
     "meaning": "书包",
     "phonics": "school-bag",
     "mnemonic": "🎒 上学背的包=schoolbag",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "I can carry my schoolbag.",
     "translation": "我会自己背书包。"
   },
@@ -1594,7 +1581,7 @@
     "meaning": "(I的宾格)我",
     "phonics": "m-e (e=/i:/)",
     "mnemonic": "🙋‍♂️ 指自己“me”",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "They spat at me and taunted me.",
     "translation": "他们又朝我吐唾沫又嘲弄我。"
   },
@@ -1627,15 +1614,15 @@
   {
     "grade": "七年级上",
     "unit": "Unit 3",
-    "word": "about /",
-    "pronunciation": "/ə'baut/",
+    "word": "about",
+    "pronunciation": "/əˈbaʊt/",
     "partOfSpeech": "prep.",
     "meaning": "关于",
-    "phonics": "",
-    "mnemonic": "",
-    "collocation": "how about；what about；all about",
+    "phonics": "a-b-ou-t",
+    "mnemonic": "🧠 画面记：关于→about",
+    "collocation": "about；how about；what about",
     "example": "He's mad about you.",
-    "translation": "他对你疯迷。"
+    "translation": "他对你着迷。"
   },
   {
     "grade": "七年级上",
@@ -1711,7 +1698,7 @@
     "meaning": "表;手表",
     "phonics": "w-a-tch (tch=/tʃ/)",
     "mnemonic": "👀 盯着看=watch",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "They watch too much TV.",
     "translation": "他们看电视看得太多了。"
   },
@@ -1828,7 +1815,7 @@
     "meaning": "请求;要求;询问",
     "phonics": "a-sk",
     "mnemonic": "🙋 举手提问=ask",
-    "collocation": "同义: [object Object],[object Object],[object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,,,",
     "example": "Did you ask the price?",
     "translation": "你问了价钱没有？"
   },
@@ -1997,7 +1984,7 @@
     "meaning": "书架;书柜",
     "phonics": "book-case (oo=/ʊ/)",
     "mnemonic": "📚🗄️ 放书的柜子=bookcase",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "The bookcase is screwed to the wall.",
     "translation": "书架用螺丝固定在墙上了。"
   },
@@ -2153,7 +2140,7 @@
     "meaning": "是的;对",
     "phonics": "y-ea-h (ea=/eə/)",
     "mnemonic": "👍 口语“对呀”=yeah",
-    "collocation": "同义: [object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,",
     "example": "Uh, yeah, I guess so.",
     "translation": "嗯，对，我想是这样。"
   },
@@ -2439,7 +2426,7 @@
     "meaning": "嘿;喂",
     "phonics": "h-ey (ey=/eɪ/)",
     "mnemonic": "👋 大声招呼=hey",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "Hey, watch where you're going!",
     "translation": "嘿，瞧着点路！"
   },
@@ -2647,7 +2634,7 @@
     "meaning": "注视;观看",
     "phonics": "w-a-tch (tch=/tʃ/)",
     "mnemonic": "👀 盯着看=watch",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "They watch too much TV.",
     "translation": "他们看电视看得太多了。"
   },
@@ -2829,7 +2816,7 @@
     "meaning": "汉堡包",
     "phonics": "ham-bur-ger",
     "mnemonic": "🍔 汉堡=hamburger",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "A pound of hamburger, please.",
     "translation": "请给我一磅汉堡。"
   },
@@ -2855,7 +2842,7 @@
     "meaning": "冰激凌",
     "phonics": "ice-cream (i=/aɪ/)",
     "mnemonic": "🍦 冰淇淋=ice-cream",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "He had an ice-cream soda.",
     "translation": "他喝了一杯冰激凌果味汽水。"
   },
@@ -3349,7 +3336,7 @@
     "meaning": "毛衣",
     "phonics": "swea-ter (ea=/e/)",
     "mnemonic": "🧶 毛衣保暖=sweater",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "The fence snagged my sweater.",
     "translation": "栅栏把我的毛衣挂住了。"
   },
@@ -3570,7 +3557,7 @@
     "meaning": "十三",
     "phonics": "th-ir-teen (th=/θ/, ir=/ɜ:/)",
     "mnemonic": "1️⃣3️⃣ 13=thirteen",
-    "collocation": "同义: [object Object]",
+    "collocation": "同义:",
     "example": "\"Thirteen?\" he guessed wildly.",
     "translation": "“十三？”他胡乱猜道。"
   },
@@ -3752,7 +3739,7 @@
     "meaning": "(疑问副词)什么时候",
     "phonics": "wh-e-n",
     "mnemonic": "🧠 画面记：(疑问副词)什么时候→when",
-    "collocation": "同义: [object Object],[object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,,",
     "example": "When is your next appointment?",
     "translation": "你下一次预约时间是什么时候？"
   },
@@ -3778,7 +3765,7 @@
     "meaning": "一月",
     "phonics": "j-a-n-u-ar-y",
     "mnemonic": "📅 一月→January",
-    "collocation": "同义: [object Object]",
+    "collocation": "同义:",
     "example": "January is my least favourite month.",
     "translation": "一月是我最不喜欢的月份。"
   },
@@ -3791,7 +3778,7 @@
     "meaning": "二月",
     "phonics": "f-e-b-r-u-ar-y",
     "mnemonic": "📅 二月→February",
-    "collocation": "同义: [object Object]",
+    "collocation": "同义:",
     "example": "His exhibition opens on February 5.",
     "translation": "他的展览2月5日开幕。"
   },
@@ -3843,7 +3830,7 @@
     "meaning": "六月",
     "phonics": "j-u-n-e (magic e)",
     "mnemonic": "📅 六月→June",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "Ann's expecting a baby in June.",
     "translation": "安六月份要生孩子。"
   },
@@ -3869,7 +3856,7 @@
     "meaning": "八月",
     "phonics": "a-u-g-u-s-t",
     "mnemonic": "📅 八月→August",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "Grouse shooting begins in August.",
     "translation": "松鸡狩猎8月份开始。"
   },
@@ -4578,12 +4565,12 @@
   {
     "grade": "七年级下",
     "unit": "Unit 1 Can you play the guitar",
-    "word": "join.",
+    "word": "join",
     "pronunciation": "/dʒɒɪn/",
     "partOfSpeech": "v.",
     "meaning": "参加;加入",
     "phonics": "j-o-i-n",
-    "mnemonic": "🧠 画面记：参加→join.",
+    "mnemonic": "🧠 画面记：参加→join",
     "collocation": "join hands；join in；join hands with",
     "example": "How do these two pieces join?",
     "translation": "这两件东西怎样接合呢？"
@@ -4591,12 +4578,12 @@
   {
     "grade": "七年级下",
     "unit": "Unit 1 Can you play the guitar",
-    "word": "dan.ce",
+    "word": "dance",
     "pronunciation": "/dɑːns/",
     "partOfSpeech": "v.",
     "meaning": "跳舞;舞蹈",
     "phonics": "d-a-n-c-e",
-    "mnemonic": "🧠 画面记：跳舞→dan.ce",
+    "mnemonic": "🧠 画面记：跳舞→dance",
     "collocation": "",
     "example": "",
     "translation": ""
@@ -4617,12 +4604,12 @@
   {
     "grade": "七年级下",
     "unit": "Unit 1 Can you play the guitar",
-    "word": "sin.g",
+    "word": "sing",
     "pronunciation": "/sɪŋ/",
     "partOfSpeech": "v.",
     "meaning": "唱;唱歌",
     "phonics": "s-i-ng",
-    "mnemonic": "🧠 画面记：唱→sin.g",
+    "mnemonic": "🧠 画面记：唱→sing",
     "collocation": "",
     "example": "",
     "translation": ""
@@ -4643,12 +4630,12 @@
   {
     "grade": "七年级下",
     "unit": "Unit 1 Can you play the guitar",
-    "word": "pain.t",
+    "word": "paint",
     "pronunciation": "/peɪnt/",
     "partOfSpeech": "v.",
     "meaning": "画画",
     "phonics": "p-ai-n-t",
-    "mnemonic": "🧠 画面记：画画→pain.t",
+    "mnemonic": "🧠 画面记：画画→paint",
     "collocation": "",
     "example": "",
     "translation": ""
@@ -4701,7 +4688,7 @@
     "meaning": "或者",
     "phonics": "or",
     "mnemonic": "🧠 画面记：或者→or",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "I don't drink whisky or brandy or any other spirits.",
     "translation": "我不喝威士忌和白兰地，也不喝其他烈性酒。"
   },
@@ -4714,7 +4701,7 @@
     "meaning": "音乐家",
     "phonics": "m-u-s-i-c-i-a-n",
     "mnemonic": "🧠 画面记：音乐家→musician",
-    "collocation": "同义: [object Object]",
+    "collocation": "同义:",
     "example": "He was a brilliant musician.",
     "translation": "他曾是一位出色的音乐家。"
   },
@@ -4825,12 +4812,12 @@
   {
     "grade": "七年级下",
     "unit": "Unit 1 Can you play the guitar",
-    "word": "cen.ter",
+    "word": "center",
     "pronunciation": "/'sentə/",
     "partOfSpeech": "n(=cen.",
     "meaning": "tre)中心，中央",
     "phonics": "c-e-n-t-er",
-    "mnemonic": "🧠 画面记：tre)中心，中央→cen.ter",
+    "mnemonic": "🧠 画面记：tre)中心，中央→center",
     "collocation": "",
     "example": "",
     "translation": ""
@@ -4877,12 +4864,12 @@
   {
     "grade": "七年级下",
     "unit": "Unit 1 Can you play the guitar",
-    "word": "weekend.",
+    "word": "weekend",
     "pronunciation": "/wiːk'end/",
     "partOfSpeech": "n.",
     "meaning": "周末",
     "phonics": "w-ee-k-e-n-d",
-    "mnemonic": "⏰ 周末→weekend.",
+    "mnemonic": "⏰ 周末→weekend",
     "collocation": "last weekend；at the weekend；over the weekend",
     "example": "I went home for the weekend.",
     "translation": "我回家过周末了。"
@@ -4909,7 +4896,7 @@
     "meaning": "v.通常",
     "phonics": "u-s-u-a-l-l-y",
     "mnemonic": "🧠 画面记：v.通常→usually",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "She usually wears long skirts.",
     "translation": "她通常穿长裙。"
   },
@@ -4961,7 +4948,7 @@
     "meaning": "um五十",
     "phonics": "f-i-f-t-y",
     "mnemonic": "🧠 画面记：um五十→fifty",
-    "collocation": "同义: [object Object]",
+    "collocation": "同义:",
     "example": "Fifty is the new forty.",
     "translation": "四十尚未老，五十正当年。"
   },
@@ -5163,12 +5150,12 @@
   {
     "grade": "七年级下",
     "unit": "Unit 2 What time do you go to school",
-    "word": "clean.",
+    "word": "clean",
     "pronunciation": "/kliːn/",
     "partOfSpeech": "v.",
     "meaning": "打扫;弄干净;adj.干净的",
     "phonics": "c-l-ea-n",
-    "mnemonic": "🧠 画面记：打扫→clean.",
+    "mnemonic": "🧠 画面记：打扫→clean",
     "collocation": "clean up；clean water；clean energy",
     "example": "Scrub the vegetables clean.",
     "translation": "把蔬菜刷洗干净。"
@@ -5267,12 +5254,12 @@
   {
     "grade": "七年级下",
     "unit": "Unit 3 How do you get to school",
-    "word": "rode.",
+    "word": "rode",
     "pronunciation": "/rəʊd/",
     "partOfSpeech": "ridden.",
     "meaning": "['rɪdn.]",
     "phonics": "r-o-d-e (magic e)",
-    "mnemonic": "🧠 画面记：['rɪdn.]→rode.",
+    "mnemonic": "🧠 画面记：['rɪdn.]→rode",
     "collocation": "",
     "example": "I rode bareheaded.",
     "translation": "我骑车时没戴帽子。"
@@ -5345,12 +5332,12 @@
   {
     "grade": "七年级下",
     "unit": "Unit 5 What do you like pandas",
-    "word": "elephan.t",
+    "word": "elephant",
     "pronunciation": "/'elɪf(ə)n.t/",
     "partOfSpeech": "n.",
     "meaning": "大象",
     "phonics": "e-l-e-ph-a-n-t",
-    "mnemonic": "🐾 大象→elephan.t",
+    "mnemonic": "🐾 大象→elephant",
     "collocation": "",
     "example": "",
     "translation": ""
@@ -5416,7 +5403,7 @@
     "meaning": "种类",
     "phonics": "k-i-n-d",
     "mnemonic": "🧠 画面记：种类→kind",
-    "collocation": "同义: [object Object],[object Object],[object Object],[object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,,,,",
     "example": "He's in some kind of trouble.",
     "translation": "他遇到了什么麻烦。"
   },
@@ -5800,12 +5787,12 @@
   {
     "grade": "七年级下",
     "unit": "Unit 6 I’m watching TV",
-    "word": "drin.k",
+    "word": "drink",
     "pronunciation": "/drɪŋk/",
     "partOfSpeech": "v.",
     "meaning": "喝 n..饮料",
     "phonics": "d-r-i-n-k",
-    "mnemonic": "🧠 画面记：喝 n..饮料→drin.k",
+    "mnemonic": "🧠 画面记：喝 n..饮料→drink",
     "collocation": "",
     "example": "",
     "translation": ""
@@ -5949,7 +5936,7 @@
     "meaning": "任一的",
     "phonics": "a-n-y",
     "mnemonic": "🧠 画面记：任一的→any",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "Any colour will do.",
     "translation": "什么颜色都行。"
   },
@@ -6040,7 +6027,7 @@
     "meaning": "金黄色的",
     "phonics": "b-l-o-n-d-e",
     "mnemonic": "🧠 画面记：金黄色的→blonde",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "Her blonde hair framed her face.",
     "translation": "她的金发衬着面庞。"
   },
@@ -6170,7 +6157,7 @@
     "meaning": "每人;人人",
     "phonics": "e-v-er-y-o-n-e",
     "mnemonic": "🧠 画面记：每人→everyone",
-    "collocation": "同义: [object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,",
     "example": "The news astonished everyone.",
     "translation": "这消息使大家十分惊讶。"
   },
@@ -6196,7 +6183,7 @@
     "meaning": "母鸡;雌禽",
     "phonics": "h-e-n",
     "mnemonic": "🐾 母鸡→hen",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "The chickens gathered under the hen.",
     "translation": "小鸡聚集在母鸡翅膀下面。"
   },
@@ -6401,7 +6388,7 @@
     "word": "wait",
     "pronunciation": "/weɪt/",
     "partOfSpeech": "v.",
-    "meaning": "等;等待　(wait for)",
+    "meaning": "等;等待 (wait for)",
     "phonics": "w-ai-t",
     "mnemonic": "🧠 画面记：等→wait",
     "collocation": "wait for；please wait；wait until",
@@ -6560,7 +6547,7 @@
     "meaning": "一次;曾经",
     "phonics": "o-n-c-e",
     "mnemonic": "🧠 画面记：一次→once",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "He once lived in Zambia.",
     "translation": "他曾在赞比亚生活过。"
   },
@@ -6638,7 +6625,7 @@
     "meaning": "或许;也许;可能",
     "phonics": "m-ay-b-e",
     "mnemonic": "🧠 画面记：或许→maybe",
-    "collocation": "同义: [object Object],[object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,,",
     "example": "Maybe he intends to leave her.",
     "translation": "也许他打算离开她。"
   },
@@ -6648,7 +6635,7 @@
     "word": "swing dance摇摆舞 least",
     "pronunciation": "/liːst/",
     "partOfSpeech": "adj.",
-    "meaning": "最小的;最少的　 at least至少",
+    "meaning": "最小的;最少的 at least至少",
     "phonics": "s-w-i-ng- -d-a-n-c-e-摇-摆-舞- -l-ea-s-t",
     "mnemonic": "🧠 画面记：最小的→swing dance摇摆舞 least",
     "collocation": "",
@@ -6742,7 +6729,7 @@
     "meaning": "虽然;尽管;然而;可是",
     "phonics": "a-l-th-ough",
     "mnemonic": "🧠 画面记：虽然→although",
-    "collocation": "同义: [object Object],[object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,,",
     "example": "Although it is tasty, crab is very filling.",
     "translation": "螃蟹虽然好吃，但很容易让人饱。"
   },
@@ -6846,7 +6833,7 @@
     "meaning": "牙科医生",
     "phonics": "d-e-n-t-i-s-t",
     "mnemonic": "🧠 画面记：牙科医生→dentist",
-    "collocation": "同义: [object Object]",
+    "collocation": "同义:",
     "example": "I have to go to the dentist tomorrow.",
     "translation": "我明天得去看牙医。"
   },
@@ -6872,7 +6859,7 @@
     "meaning": "然而;无论如何;不管多么",
     "phonics": "h-ow-e-v-er",
     "mnemonic": "🧠 画面记：然而→however",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "On one issue, however, she was immovable.",
     "translation": "然而，就一点而言，她态度是坚决的。"
   },
@@ -6911,7 +6898,7 @@
     "meaning": "没有人;没有任何东西，毫无",
     "phonics": "n-o-n-e (magic e)",
     "mnemonic": "🧠 画面记：没有一个→none",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "None of them could sing in tune.",
     "translation": "他们中没有一个人能唱得合调。"
   },
@@ -6989,7 +6976,7 @@
     "meaning": "勤勉的;努力工作的",
     "phonics": "h-ar-d-w-or-k-i-ng",
     "mnemonic": "🧠 画面记：勤勉的→hard-working",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "He is honest, sober and hard-working.",
     "translation": "他诚实、稳重、勤奋。"
   },
@@ -7366,7 +7353,7 @@
     "meaning": "廉价地;粗俗地",
     "phonics": "ch-ea-p-l-y",
     "mnemonic": "🧠 画面记：廉价地→cheaply",
-    "collocation": "同义: [object Object]",
+    "collocation": "同义:",
     "example": "You can get there just as cheaply by plane.",
     "translation": "你坐飞机到那儿同样便宜。"
   },
@@ -7480,7 +7467,7 @@
     "word": "meal",
     "pronunciation": "/miːl/",
     "partOfSpeech": "n.",
-    "meaning": "一餐;膳食 　 so far到目前为止;迄今为止",
+    "meaning": "一餐;膳食 so far到目前为止;迄今为止",
     "phonics": "m-ea-l",
     "mnemonic": "🧠 画面记：一餐→meal",
     "collocation": "have a meal；soybean meal；fish meal",
@@ -7509,7 +7496,7 @@
     "meaning": "表演者;执行者",
     "phonics": "p-er-f-or-m-er",
     "mnemonic": "🧠 画面记：表演者→performer",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "She was a consummate performer.",
     "translation": "她是个技艺非凡的表演者。"
   },
@@ -7548,7 +7535,7 @@
     "meaning": "美丽地;完美地;",
     "phonics": "b-ea-u-t-i-f-u-l-l-y",
     "mnemonic": "🧠 画面记：美丽地→beautifully",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "The Sixers played beautifully.",
     "translation": "费城76人队打得很出色。"
   },
@@ -7574,7 +7561,7 @@
     "meaning": "获胜者",
     "phonics": "w-i-n-n-er",
     "mnemonic": "🧠 画面记：获胜者→winner",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "The winner scored 10 pts.",
     "translation": "获胜者得了10分。"
   },
@@ -7704,7 +7691,7 @@
     "meaning": "教育的;有教育意义的",
     "phonics": "e-d-u-c-a-tion-a-l",
     "mnemonic": "🧠 画面记：教育的→educational",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "We carry a range of educational software.",
     "translation": "我们出售各种教育软件。"
   },
@@ -7834,7 +7821,7 @@
     "meaning": "无意义的;不重要的",
     "phonics": "m-ea-n-i-ng-l-e-s-s",
     "mnemonic": "🧠 画面记：无意义的→meaningless",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "The essay was a meaningless jumble of ideas.",
     "translation": "这篇散文思想混乱，使人不知所云。"
   },
@@ -7990,7 +7977,7 @@
     "meaning": "倒霉的;不幸的;不吉利的",
     "phonics": "u-n-l-u-ck-y",
     "mnemonic": "🧠 画面记：倒霉的→unlucky",
-    "collocation": "同义: [object Object],[object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,,",
     "example": "He was very unlucky not to win.",
     "translation": "他不幸输了。"
   },
@@ -8133,7 +8120,7 @@
     "meaning": ".. 的时候;直到…为止",
     "phonics": "u-n-t-i-l",
     "mnemonic": "🧠 画面记：.. 的时候→until",
-    "collocation": "同义: [object Object]",
+    "collocation": "同义:",
     "example": "The car is taxed until July.",
     "translation": "这辆汽车的牌照税缴纳到了七月。"
   },
@@ -8315,7 +8302,7 @@
     "meaning": "牙痛",
     "phonics": "t-oo-th-a-ch-e",
     "mnemonic": "🧠 画面记：牙痛→toothache",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "I've got toothache.",
     "translation": "我牙疼。"
   },
@@ -8393,7 +8380,7 @@
     "meaning": "向，朝",
     "phonics": "o-n-t-o",
     "mnemonic": "🧠 画面记：向，朝→onto",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "Water splashed onto the floor.",
     "translation": "水哗的一声泼洒在地板上。"
   },
@@ -8484,7 +8471,7 @@
     "meaning": "鼻出血",
     "phonics": "n-o-s-e-b-l-ee-d",
     "mnemonic": "🧠 画面记：鼻出血→nosebleed",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "Do you have nosebleed?",
     "translation": "你流鼻血吗？"
   },
@@ -8510,7 +8497,7 @@
     "meaning": "晒伤的",
     "phonics": "s-u-n-b-ur-n-e-d",
     "mnemonic": "🧠 画面记：晒伤的→sunburned",
-    "collocation": "同义: [object Object]",
+    "collocation": "同义:",
     "example": "Her shoulders were badly sunburned.",
     "translation": "她的肩膀严重晒伤了。"
   },
@@ -9030,7 +9017,7 @@
     "meaning": "想象，设想",
     "phonics": "i-m-a-g-i-n-e",
     "mnemonic": "🧠 画面记：想象，设想→imagine",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "I can just imagine his reaction.",
     "translation": "我完全可以想象出他的反应。"
   },
@@ -9121,7 +9108,7 @@
     "meaning": "激动的，兴奋的",
     "phonics": "e-x-c-i-t-e-d",
     "mnemonic": "❤️ 激动的，兴奋的→excited",
-    "collocation": "同义: [object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,",
     "example": "She was all excited.",
     "translation": "她非常激动。"
   },
@@ -9147,7 +9134,7 @@
     "meaning": "聪明的，机灵的",
     "phonics": "c-l-e-v-er",
     "mnemonic": "🧠 画面记：聪明的，机灵的→clever",
-    "collocation": "同义: [object Object],[object Object],[object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,,,",
     "example": "He's a very clever man.",
     "translation": "他是个很聪明的人。"
   },
@@ -9368,7 +9355,7 @@
     "meaning": "杂务，乏味的工作",
     "phonics": "ch-or-e (magic e)",
     "mnemonic": "🧠 画面记：杂务，乏味的工作→chore",
-    "collocation": "同义: [object Object]",
+    "collocation": "同义:",
     "example": "Shopping's a real chore for me.",
     "translation": "对我来说，购物真是件苦差事。"
   },
@@ -9446,7 +9433,7 @@
     "meaning": "无论如何,不管怎样，而且",
     "phonics": "a-n-y-w-ay",
     "mnemonic": "🧠 画面记：无论如何,不管怎样，而且→anyway",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "It's too late now, anyway.",
     "translation": "反正现在已经太迟了。"
   },
@@ -9810,7 +9797,7 @@
     "meaning": "第二，其次",
     "phonics": "s-e-c-o-n-d-l-y",
     "mnemonic": "🧠 画面记：第二，其次→secondly",
-    "collocation": "同义: [object Object]",
+    "collocation": "同义:",
     "example": "Firstly, it's expensive, and secondly, it's too slow.",
     "translation": "首先是价格贵，其次，速度太慢。"
   },
@@ -9875,7 +9862,7 @@
     "meaning": "不再，再也不",
     "phonics": "a-n-y-m-or-e",
     "mnemonic": "🧠 画面记：不再，再也不→anymore",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "I couldn't trust him anymore.",
     "translation": "我再不能相信他了。"
   },
@@ -9914,7 +9901,7 @@
     "meaning": "比赛，竞争",
     "phonics": "c-o-m-p-e-t-e",
     "mnemonic": "🧠 画面记：比赛，竞争→compete",
-    "collocation": "同义: [object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,",
     "example": "We can't compete with them on price.",
     "translation": "我们在价格上无法与他们竞争。"
   },
@@ -10070,7 +10057,7 @@
     "meaning": "可能，大概，也许",
     "phonics": "p-er-h-a-p-s",
     "mnemonic": "🧠 画面记：可能，大概，也许→perhaps",
-    "collocation": "同义: [object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,",
     "example": "Perhaps I spoke too hastily.",
     "translation": "或许我说话太急了些。"
   },
@@ -10083,7 +10070,7 @@
     "meaning": "暴风雨",
     "phonics": "r-ai-n-s-t-or-m",
     "mnemonic": "🧠 画面记：暴风雨→rainstorm",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "When did the rainstorm come, Mr. Liu?",
     "translation": "刘老师，暴雨是什么时候来的？"
   },
@@ -10135,7 +10122,7 @@
     "meaning": "突然地",
     "phonics": "s-u-d-d-e-n-l-y",
     "mnemonic": "🧠 画面记：突然地→suddenly",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "Suddenly the car accelerated.",
     "translation": "突然车加速了。"
   },
@@ -10252,7 +10239,7 @@
     "meaning": "手电筒，火炬",
     "phonics": "f-l-a-sh-l-igh-t",
     "mnemonic": "🧠 画面记：手电筒，火炬→flashlight",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "Sam was flicking a flashlight on and off.",
     "translation": "萨姆正啪啪不停地开关着手电筒。"
   },
@@ -10356,7 +10343,7 @@
     "meaning": "覆盖着冰的，冰冷的",
     "phonics": "i-c-y",
     "mnemonic": "🧠 画面记：覆盖着冰的，冰冷的→icy",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "He gave me an icy glare.",
     "translation": "他冷冰冰地怒视着我。"
   },
@@ -10421,7 +10408,7 @@
     "meaning": "彻底地，完全地",
     "phonics": "c-o-m-p-l-e-t-e-l-y",
     "mnemonic": "🧠 画面记：彻底地，完全地→completely",
-    "collocation": "同义: [object Object],[object Object],[object Object],[object Object],[object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,,,,,",
     "example": "I'm completely exhausted.",
     "translation": "我完全筋疲力尽了。"
   },
@@ -10681,7 +10668,7 @@
     "meaning": "使激动，使兴奋",
     "phonics": "e-x-c-i-t-e (magic e)",
     "mnemonic": "❤️ 使激动，使兴奋→excite",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "Daniel's early exposure to motor racing did not excite his interest.",
     "translation": "丹尼尔早期对赛车运动的接触并没有激起他的兴趣。"
   },
@@ -10850,7 +10837,7 @@
     "meaning": "& n. 愚蠢的,傻的;傻子",
     "phonics": "s-t-u-p-i-d",
     "mnemonic": "🧠 画面记：& n. 愚蠢的,傻的→stupid",
-    "collocation": "同义: [object Object],[object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,,",
     "example": "He'll manage—he isn't stupid.",
     "translation": "他可以的—他不笨。"
   },
@@ -11461,7 +11448,7 @@
     "meaning": "激动，兴奋",
     "phonics": "e-x-c-i-t-e-m-e-n-t",
     "mnemonic": "❤️ 激动，兴奋→excitement",
-    "collocation": "同义: [object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,",
     "example": "They yelled with excitement.",
     "translation": "他们兴奋得喊叫起来。"
   },
@@ -11747,7 +11734,7 @@
     "meaning": "& adj. 食人肉者;同类相残的，凶残的",
     "phonics": "c-a-n-n-i-b-a-l",
     "mnemonic": "🧠 画面记：& adj. 食人肉者→cannibal",
-    "collocation": "同义: [object Object]",
+    "collocation": "同义:",
     "example": "Then she went to the king and accused her of being a cannibal.",
     "translation": "然后，她到国王面前去诬告王后，说她是吃人的妖怪。"
   },
@@ -11760,7 +11747,7 @@
     "meaning": "向着，朝着，对于,关于",
     "phonics": "t-ow-ar-d-s",
     "mnemonic": "🧠 画面记：向着，朝着，对于,关于→towards",
-    "collocation": "同义: [object Object],[object Object],[object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,,,",
     "example": "She pushed the cup towards me.",
     "translation": "她把杯子推向我这边。"
   },
@@ -11890,7 +11877,7 @@
     "meaning": "真实地,实际上,说实在的",
     "phonics": "a-c-t-u-a-l-l-y",
     "mnemonic": "📍 真实地,实际上,说实在的→actually",
-    "collocation": "同义: [object Object],[object Object],[object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,,,",
     "example": "They're not married, actually.",
     "translation": "他们实际上没有结婚。"
   },
@@ -12098,7 +12085,7 @@
     "meaning": "发明，创造",
     "phonics": "i-n-v-e-n-t",
     "mnemonic": "💻 发明，创造→invent",
-    "collocation": "同义: [object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,",
     "example": "What excuse did he invent this time?",
     "translation": "他这次编了什么借口？"
   },
@@ -12111,7 +12098,7 @@
     "meaning": "",
     "phonics": "u-n-b-e-l-i-e-v-a-b-l-e",
     "mnemonic": "🧠 画面记：unbelievable",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "I felt totally unbelievable, frozen.",
     "translation": "我觉得完全难以置信，呆住了。"
   },
@@ -12462,7 +12449,7 @@
     "meaning": "大多数地，主要地，通常",
     "phonics": "m-o-s-t-l-y",
     "mnemonic": "🧠 画面记：大多数地，主要地，通常→mostly",
-    "collocation": "同义: [object Object],[object Object],[object Object],[object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,,,,",
     "example": "Cars are mostly metal.",
     "translation": "汽车大多是金属制成的。"
   },
@@ -12579,7 +12566,7 @@
     "meaning": "围巾，披巾，头巾",
     "phonics": "s-c-ar-f",
     "mnemonic": "👕 围巾，披巾，头巾→scarf",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "Someone has taken my scarf.",
     "translation": "有人把我的围巾拿走了。"
   },
@@ -12605,7 +12592,7 @@
     "meaning": "& v. 餐馆账单;检查",
     "phonics": "ch-e-ck",
     "mnemonic": "🧠 画面记：& v. 餐馆账单→check",
-    "collocation": "同义: [object Object],[object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,,",
     "example": "Check whether a fuse has blown.",
     "translation": "检查一下保险丝是否烧断了。"
   },
@@ -12748,7 +12735,7 @@
     "meaning": "诚实的，真实的",
     "phonics": "t-r-u-th-f-u-l",
     "mnemonic": "🧠 画面记：诚实的，真实的→truthful",
-    "collocation": "同义: [object Object],[object Object],[object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,,,",
     "example": "Most religions teach you to be truthful.",
     "translation": "大多数宗教都教你要诚实。"
   },
@@ -12761,7 +12748,7 @@
     "meaning": "家乡，故乡",
     "phonics": "h-o-m-e-t-ow-n",
     "mnemonic": "🧠 画面记：家乡，故乡→hometown",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "To introduce her hometown.",
     "translation": "介绍她的家乡。"
   },
@@ -12774,7 +12761,7 @@
     "meaning": "现今，现在，目前",
     "phonics": "n-ow-a-d-ay-s",
     "mnemonic": "🧠 画面记：现今，现在，目前→nowadays",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "I don't see much of Tony nowadays.",
     "translation": "我现在见托尼不多。"
   },
@@ -12813,7 +12800,7 @@
     "meaning": "彩色铅笔",
     "phonics": "c-r-ay-o-n",
     "mnemonic": "🧠 画面记：彩色铅笔→crayon",
-    "collocation": "同义: [object Object]",
+    "collocation": "同义:",
     "example": "He colored the picture with crayon.",
     "translation": "他用蜡笔给画上色。"
   },
@@ -12956,7 +12943,7 @@
     "meaning": "教科书;课本",
     "phonics": "t-e-x-t-b-oo-k",
     "mnemonic": "🏫 教科书→textbook",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "I gave the textbook back to him.",
     "translation": "我把课本还给他了。"
   },
@@ -13008,7 +12995,7 @@
     "meaning": "句子",
     "phonics": "s-e-n-t-e-n-c-e",
     "mnemonic": "🧠 画面记：句子→sentence",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "What does this sentence mean?",
     "translation": "这个句子是什么意思？"
   },
@@ -13047,7 +13034,7 @@
     "meaning": "发现;发觉",
     "phonics": "d-i-s-c-o-v-er",
     "mnemonic": "🧠 画面记：发现→discover",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "Only later did she discover a talent for writing.",
     "translation": "她后来才发现自己的写作天分。"
   },
@@ -13099,7 +13086,7 @@
     "meaning": "笔记;记录 v. 注意;指出p.4",
     "phonics": "n-o-t-e (magic e)",
     "mnemonic": "🧠 画面记：笔记→note",
-    "collocation": "同义: [object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,",
     "example": "He didn't play one bum note.",
     "translation": "他一个音也没奏错。"
   },
@@ -13281,7 +13268,7 @@
     "meaning": "一夜之间;在夜间",
     "phonics": "o-v-er-n-igh-t",
     "mnemonic": "⏰ 一夜之间→overnight",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "Almost overnight I was cured.",
     "translation": "几乎在一夜之间我被治愈了。"
   },
@@ -13290,8 +13277,8 @@
     "unit": "Unit 1 How can we become good learners",
     "word": "review",
     "pronunciation": "/rivju:/",
-    "partOfSpeech": "v.",
-    "meaning": "& n. 回顾;复习",
+    "partOfSpeech": "v. & n.",
+    "meaning": "回顾;复习",
     "phonics": "r-e-v-i-e-w",
     "mnemonic": "🧠 画面记：& n. 回顾→review",
     "collocation": "literature review；judicial review；comprehensive review",
@@ -13303,8 +13290,8 @@
     "unit": "Unit 1 How can we become good learners",
     "word": "knowledge",
     "pronunciation": "/nɔlidʒ/",
-    "partOfSpeech": ", n.",
-    "meaning": "知识;学问p.6",
+    "partOfSpeech": "n.",
+    "meaning": "知识;学问",
     "phonics": "k-n-ow-l-e-d-g-e",
     "mnemonic": "🧠 画面记：知识→knowledge",
     "collocation": "knowledge of；knowledge economy；knowledge management",
@@ -13320,7 +13307,7 @@
     "meaning": "明智地;聪明地",
     "phonics": "w-i-s-e-l-y",
     "mnemonic": "🧠 画面记：明智地→wisely",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "She nodded wisely.",
     "translation": "她聪明地点了点头。"
   },
@@ -13333,7 +13320,7 @@
     "meaning": "2",
     "phonics": "a-n-n-i-e",
     "mnemonic": "🧠 画面记：2→Annie",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "Annie is a well-preserved 50-year-old.",
     "translation": "安妮50岁，保养得很好。"
   },
@@ -13541,7 +13528,7 @@
     "meaning": "款待;招待;请客",
     "phonics": "t-r-ea-t",
     "mnemonic": "🧠 画面记：款待→treat",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "None of us knew how to treat her.",
     "translation": "我们中没有任何人知道该如何对待她。"
   },
@@ -13710,7 +13697,7 @@
     "meaning": "温暖;暖和",
     "phonics": "w-ar-m-th",
     "mnemonic": "🧠 画面记：温暖→warmth",
-    "collocation": "同义: [object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,",
     "example": "These perfumes have warmth and sensuality.",
     "translation": "这些香水温暖且令人愉悦。"
   },
@@ -13736,7 +13723,7 @@
     "meaning": "10",
     "phonics": "m-a-c-a-o",
     "mnemonic": "🧠 画面记：10→Macao",
-    "collocation": "同义: [object Object]",
+    "collocation": "同义:",
     "example": "How long is the Hong Kong-Zhuhai-Macao-Bridge?",
     "translation": "港珠澳大桥有多长？"
   },
@@ -13788,7 +13775,7 @@
     "meaning": "(非正式)吝啬鬼",
     "phonics": "s-c-r-oo-g-e",
     "mnemonic": "🧠 画面记：(非正式)吝啬鬼→Scrooge",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "He's a real scrooge.",
     "translation": "他是个不折不扣的守财奴。"
   },
@@ -13801,7 +13788,7 @@
     "meaning": "(美)洗手间;公共厕所p.17",
     "phonics": "r-e-s-t-r-oo-m",
     "mnemonic": "🧠 画面记：(美)洗手间→restroom",
-    "collocation": "同义: [object Object],[object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,,",
     "example": "The girl went into the restroom with a blush.",
     "translation": "女孩红着脸走入了洗手间。"
   },
@@ -13853,7 +13840,7 @@
     "meaning": "洗手间;厕所p.18",
     "phonics": "w-a-sh-r-oo-m",
     "mnemonic": "🧠 画面记：洗手间→washroom",
-    "collocation": "同义: [object Object],[object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,,",
     "example": "Is it jokes scribbled on the washroom wall?",
     "translation": "这是在厕所墙壁上乱写的笑话吗？"
   },
@@ -13983,7 +13970,7 @@
     "meaning": "迷人的;有吸引力的p.21",
     "phonics": "f-a-s-c-i-n-a-t-i-ng",
     "mnemonic": "🧠 画面记：迷人的→fascinating",
-    "collocation": "同义: [object Object],[object Object],[object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,,,",
     "example": "He's a fascinating person.",
     "translation": "他是个魅力十足的人。"
   },
@@ -14061,7 +14048,7 @@
     "meaning": "礼貌地;客气地",
     "phonics": "p-o-l-i-t-e-l-y",
     "mnemonic": "🧠 画面记：礼貌地→politely",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "He politely skated over the issue.",
     "translation": "他礼貌地避开了那个问题。"
   },
@@ -14178,7 +14165,7 @@
     "meaning": "忠实地;忠诚地p.24",
     "phonics": "f-ai-th-f-u-l-l-y",
     "mnemonic": "🧠 画面记：忠实地→faithfully",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "The events were faithfully recorded in her diary.",
     "translation": "这些事件在她的日记中如实地记录了下来。"
   },
@@ -14230,7 +14217,7 @@
     "meaning": "有用的;有帮助的",
     "phonics": "h-e-l-p-f-u-l",
     "mnemonic": "🧠 画面记：有用的→helpful",
-    "collocation": "同义: [object Object],[object Object],[object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,,,",
     "example": "Sorry I can't be more helpful.",
     "translation": "对不起，我帮不上更多的忙。"
   },
@@ -14321,7 +14308,7 @@
     "meaning": "需要;要求",
     "phonics": "r-e-qu-ir-e",
     "mnemonic": "🧠 画面记：需要→require",
-    "collocation": "同义: [object Object],[object Object],[object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,,,",
     "example": "All decisions would require unanimity.",
     "translation": "所有决定都需要全体一致同意。"
   },
@@ -14464,7 +14451,7 @@
     "meaning": "确切地;精确地pride /praid/ n. 自豪;骄傲",
     "phonics": "e-x-a-c-t-l-y",
     "mnemonic": "🧠 画面记：确切地→exactly",
-    "collocation": "同义: [object Object],[object Object],[object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,,,",
     "example": "What exactly do you mean?",
     "translation": "你到底什么意思？"
   },
@@ -14659,7 +14646,7 @@
     "meaning": "银，银器; adj.银色的",
     "phonics": "s-l-i-v-er",
     "mnemonic": "🧠 画面记：银，银器→sliver",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "A sliver of light showed under the door.",
     "translation": "门底下现出一丝亮光。"
   },
@@ -14750,7 +14737,7 @@
     "meaning": "广泛地;普遍地",
     "phonics": "w-i-d-e-l-y",
     "mnemonic": "🧠 画面记：广泛地→widely",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "The idea is now widely accepted.",
     "translation": "这个思想现在已获得普遍接受。"
   },
@@ -14850,7 +14837,7 @@
     "unit": "Unit 5 What are the shirts makde of?",
     "word": "mobile",
     "pronunciation": "/məubail/",
-    "partOfSpeech": ", /məubl/ a.",
+    "partOfSpeech": "adj. & n.",
     "meaning": "可移的;非固定的",
     "phonics": "m-o-b-i-l-e (magic e)",
     "mnemonic": "🧠 画面记：可移的→mobile",
@@ -14893,7 +14880,7 @@
     "meaning": "邮递员",
     "phonics": "p-o-s-t-m-a-n",
     "mnemonic": "🧠 画面记：邮递员→postman",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "Has the postman been yet?",
     "translation": "邮递员来过了吗？"
   },
@@ -15023,7 +15010,7 @@
     "meaning": "(pl.) 剪刀",
     "phonics": "s-c-i-s-s-or-s",
     "mnemonic": "🧠 画面记：(pl.) 剪刀→scissors",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "Snip, snip, went the scissors.",
     "translation": "剪刀咔嚓咔嚓地剪着。"
   },
@@ -15257,7 +15244,7 @@
     "meaning": "冰箱",
     "phonics": "f-r-i-d-g-e",
     "mnemonic": "🧠 画面记：冰箱→fridge",
-    "collocation": "同义: [object Object]",
+    "collocation": "同义:",
     "example": "The fridge was completely bare.",
     "translation": "电冰箱里什么也没有。"
   },
@@ -15322,7 +15309,7 @@
     "meaning": "饼干",
     "phonics": "b-i-s-c-u-i-t",
     "mnemonic": "🧠 画面记：饼干→biscuit",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "Someone has selfishly emptied the biscuit jar.",
     "translation": "有人自私地吃光了饼干罐里的饼干。"
   },
@@ -15608,7 +15595,7 @@
     "meaning": "十几岁(十三至十九岁之间)",
     "phonics": "t-ee-n",
     "mnemonic": "🧠 画面记：十几岁(十三至十九岁之间)→teen",
-    "collocation": "同义: [object Object],[object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,,",
     "example": "Rose meets a local teen.",
     "translation": "罗斯遇到了一个当地的少年。"
   },
@@ -15725,7 +15712,7 @@
     "meaning": "教育;教导",
     "phonics": "e-d-u-c-a-t-e",
     "mnemonic": "🧠 画面记：教育→educate",
-    "collocation": "同义: [object Object],[object Object],[object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,,,",
     "example": "The object is to educate people about road safety.",
     "translation": "目的就是教育人们注意交通安全。"
   },
@@ -16050,7 +16037,7 @@
     "meaning": "接受;收到",
     "phonics": "r-e-c-e-i-v-e",
     "mnemonic": "🧠 画面记：接受→receive",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "He will receive $6,000 in back pay.",
     "translation": "他将收到$6000的欠薪。"
   },
@@ -16245,14 +16232,14 @@
     "meaning": "57",
     "phonics": "c-ar-l-a",
     "mnemonic": "🧠 画面记：57→Carla",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "Carla fears for her son.",
     "translation": "卡拉为她的儿子担心。"
   },
   {
     "grade": "九年级",
     "unit": "Unit 8 It must belong to Carla.",
-    "word": "J. K. Rowling",
+    "word": "J K Rowling",
     "pronunciation": "/rəuliŋ/",
     "partOfSpeech": "J.",
     "meaning": "K. 罗琳(英国作家)",
@@ -16362,7 +16349,7 @@
     "meaning": "推断;料想",
     "phonics": "s-u-p-p-o-s-e",
     "mnemonic": "🧠 画面记：推断→suppose",
-    "collocation": "同义: [object Object],[object Object],[object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,,,",
     "example": "Why do you suppose he resigned?",
     "translation": "你凭什么推断他辞职了呢？"
   },
@@ -16492,7 +16479,7 @@
     "meaning": "(shut, shut) 关闭;关上 superhero /su:pə(r)hiərəu/ n. 超级英雄",
     "phonics": "sh-u-t",
     "mnemonic": "📍 (shut, shut) 关闭→shut",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "The door was shut.",
     "translation": "门关着。"
   },
@@ -16518,7 +16505,7 @@
     "meaning": "惊险电影(小说、戏剧)",
     "phonics": "th-r-i-l-l-er",
     "mnemonic": "🧠 画面记：惊险电影(小说、戏剧)→thriller",
-    "collocation": "同义: [object Object]",
+    "collocation": "同义:",
     "example": "The film turned out to be a gripping thriller.",
     "translation": "这部电影原来是一部扣人心弦的惊险片。"
   },
@@ -16993,7 +16980,7 @@
   {
     "grade": "九年级",
     "unit": "Unit 10 You're supposed to shake hands.",
-    "word": "make ... feel at home 使(某人)感到宾至如归granddaughter",
+    "word": "make  feel at home 使(某人)感到宾至如归granddaughter",
     "pronunciation": "/grændɔ:tə(r)/",
     "partOfSpeech": "n.",
     "meaning": "(外)孙女",
@@ -17051,7 +17038,7 @@
     "meaning": "逐步地;渐进地",
     "phonics": "g-r-a-d-u-a-l-l-y",
     "mnemonic": "🧠 画面记：逐步地→gradually",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "My mood gradually lightened.",
     "translation": "我的心情渐渐好起来。"
   },
@@ -17441,7 +17428,7 @@
     "meaning": "使失望",
     "phonics": "d-i-s-a-p-p-o-i-n-t",
     "mnemonic": "🧠 画面记：使失望→disappoint",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "She will not disappoint them.",
     "translation": "她不会让他们失望。"
   },
@@ -17454,7 +17441,7 @@
     "meaning": "背包;旅行包",
     "phonics": "b-a-ck-p-a-ck",
     "mnemonic": "🧠 画面记：背包→backpack",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "An unattended backpack was found in a rubbish pile.",
     "translation": "在垃圾桶里发现了一个无人看管的背包。"
   },
@@ -17584,7 +17571,7 @@
     "meaning": "& prep. 到;直到",
     "phonics": "t-i-l-l",
     "mnemonic": "🧠 画面记：& prep. 到→till",
-    "collocation": "同义: [object Object]",
+    "collocation": "同义:",
     "example": "We're open till 6 o'clock.",
     "translation": "我们营业到6点钟。"
   },
@@ -17714,7 +17701,7 @@
     "meaning": "宣布;宣告",
     "phonics": "a-n-n-ou-n-c-e",
     "mnemonic": "🧠 画面记：宣布→announce",
-    "collocation": "同义: [object Object],[object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,,",
     "example": "They will announce the result of the vote tonight.",
     "translation": "今晚他们将宣布投票结果。"
   },
@@ -17727,7 +17714,7 @@
     "meaning": "骗局;恶作剧",
     "phonics": "h-oa-x",
     "mnemonic": "🧠 画面记：骗局→hoax",
-    "collocation": "同义: [object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,",
     "example": "They were the victims of a cruel hoax.",
     "translation": "他们成了一大骗局的上当受骗者。"
   },
@@ -17779,7 +17766,7 @@
     "meaning": "可相信的;可信任的",
     "phonics": "b-e-l-i-e-v-a-b-l-e",
     "mnemonic": "🧠 画面记：可相信的→believable",
-    "collocation": "同义: [object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,",
     "example": "Her explanation certainly sounded believable.",
     "translation": "她的解释听起来的确可信。"
   },
@@ -17805,7 +17792,7 @@
     "meaning": "乱扔 n. 垃圾;废弃物",
     "phonics": "l-i-t-t-er",
     "mnemonic": "🧠 画面记：乱扔 n. 垃圾→litter",
-    "collocation": "同义: [object Object],[object Object],[object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,,,",
     "example": "Animals reject the runt of the litter.",
     "translation": "动物们排斥一窝中最弱小的幼仔。"
   },
@@ -17831,7 +17818,7 @@
     "meaning": "渔民;钓鱼的人",
     "phonics": "f-i-sh-er-m-a-n",
     "mnemonic": "🧠 画面记：渔民→fisherman",
-    "collocation": "同义: [object Object]",
+    "collocation": "同义:",
     "example": "The fisherman rowed us back to the shore.",
     "translation": "渔夫划船将我们送回到岸上。"
   },
@@ -18143,7 +18130,7 @@
     "meaning": "灵感;",
     "phonics": "i-n-s-p-ir-a-tion",
     "mnemonic": "🧠 画面记：灵感→inspiration",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "Both poets drew their inspiration from the countryside.",
     "translation": "两位诗人都是从乡村得到他们的灵感。"
   },
@@ -18169,7 +18156,7 @@
     "meaning": "创造力;独创性",
     "phonics": "c-r-ea-t-i-v-i-t-y",
     "mnemonic": "🧠 画面记：创造力→creativity",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "Regulations on children stifled creativity.",
     "translation": "对孩子们制定的各种规定压制了创造力。"
   },
@@ -18429,7 +18416,7 @@
     "meaning": "口渴的; 渴望的",
     "phonics": "th-ir-s-t-y",
     "mnemonic": "🧠 画面记：口渴的→thirsty",
-    "collocation": "同义: [object Object],[object Object],[object Object],[object Object],[object Object]",
+    "collocation": "同义: ,,,,",
     "example": "When a baby is thirsty, it feeds more often.",
     "translation": "婴儿口渴时，吃奶更频繁。"
   },
@@ -18442,7 +18429,7 @@
     "meaning": "没有一个;毫无",
     "phonics": "n-o-n-e (magic e)",
     "mnemonic": "🧠 画面记：没有一个→none",
-    "collocation": "同义: [object Object],[object Object]",
+    "collocation": "同义: ,",
     "example": "None of them could sing in tune.",
     "translation": "他们中没有一个人能唱得合调。"
   },
